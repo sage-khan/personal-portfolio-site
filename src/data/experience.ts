@@ -28,12 +28,25 @@ export const experience: Experience[] = [
       "Collaborated with industry partners NADARA and Quantia to develop an efficient multi-modal database with blockchain for wind farm and solar farm data.",
       "Architected and built Project Veritas, a blockchain-powered, ontology-aware agentic polyglot persistence database processing real SCADA datasets from NADARA and Penmanshiel wind farms; introduced dual-uncertainty quality scoring (parametric + approximation uncertainty via multi-fidelity Gaussian Process fusion) as a novel data-trust contribution targeted for SIGMOD 2027 publication.",
       "Designed cross-database provenance with UUID linkage and Kafka/Saga-pattern event sync across 7 polyglot stores (PostgreSQL, Neo4j, OpenSearch, Qdrant, Redis, TimescaleDB, Hyperledger Fabric), and an agentic GraphRAG retrieval layer (Neo4j + Qdrant hybrid) with local LLM reasoning via Ollama.",
-      "Serving as System Architect on Project Cogtwins (COGTWINS26), a Spanish R&D tax-incentive project building VERITAS-WF, a neuro-symbolic Cognitive Digital Twin for wind-farm O&M; own the semantic core/federated knowledge graph, polyglot persistence layer, and trust-first governance & blockchain-anchoring workstreams, deployed at veritas.ugr.es.",
       "Designed and fielded an expert-elicitation survey (Blockchain Suitability Index, LimeSurvey) to validate blockchain-integration criteria for industrial SHM data governance with domain-expert input.",
+      "On MSCA industry secondment to Quantia Ingeniería y Consultoría, S.L. (1 Jun – 31 Dec 2026) per the IntelliWind Individual Research Plan, while retaining IPM Lab / UGR affiliation and PhD supervision throughout (secondment detailed below).",
     ],
     links: [
       { label: "Personal Page", url: "https://www.ugr.es/personal/muhammad-danyal-khan" },
       { label: "CORDIS Project", url: "https://cordis.europa.eu/project/id/101168725" },
+    ],
+  },
+  {
+    id: "quantia-secondment",
+    role: "MSCA Industry Secondment — System Architect, Project Cogtwins",
+    org: "Quantia Ingeniería y Consultoría, S.L.",
+    location: "Industry-Attached (IPM Lab/UGR affiliation continues)",
+    start: "Jun 2026",
+    end: "Dec 2026",
+    type: "Research",
+    bullets: [
+      "Serving as System Architect (OT1–OT3: semantic core, polyglot persistence, trust-first governance) on Project Cogtwins (COGTWINS26), a Spanish R&D tax-incentive project (titleholder AI 4 INFRA 2026 A.I.E., developer Quantia Ingeniería y Consultoría) building VERITAS-WF, a TRL-3→6 neuro-symbolic Cognitive Digital Twin for wind-farm O&M over a polyglot store (Neo4j, Qdrant, OpenSearch, TimescaleDB, Postgres, MinIO).",
+      "Own the federated knowledge-graph/ontology layer, a Trust Record + MCDM scoring engine, FCA/Petri-net/SAT-SMT neuro-symbolic checks, an Agent Control Center (DID/VC agent identity, Cedar-style policy gating), and a hash-chained audit ledger anchored on Hyperledger Fabric, deployed at veritas.ugr.es.",
     ],
   },
   {
