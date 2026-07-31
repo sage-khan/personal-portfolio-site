@@ -38,14 +38,14 @@ export const experience: Experience[] = [
   },
   {
     id: "quantia-secondment",
-    role: "MSCA Industry Secondment — System Architect, Project Cogtwins",
+    role: "Researcher (MSCA Industry Secondment)",
     org: "Quantia Ingeniería y Consultoría, S.L.",
     location: "Industry-Attached (IPM Lab/UGR affiliation continues)",
     start: "Jun 2026",
     end: "Dec 2026",
     type: "Research",
     bullets: [
-      "Serving as System Architect (OT1–OT3: semantic core, polyglot persistence, trust-first governance) on Project Cogtwins (COGTWINS26), a Spanish R&D tax-incentive project (titleholder AI 4 INFRA 2026 A.I.E., developer Quantia Ingeniería y Consultoría) building VERITAS-WF, a TRL-3→6 neuro-symbolic Cognitive Digital Twin for wind-farm O&M over a polyglot store (Neo4j, Qdrant, OpenSearch, TimescaleDB, Postgres, MinIO).",
+      "Serving as Researcher on Project Cogtwins (COGTWINS26), a Spanish R&D tax-incentive project (titleholder AI 4 INFRA 2026 A.I.E., developer Quantia Ingeniería y Consultoría), functioning in a de facto system-architect capacity across OT1 to OT3 (semantic core, polyglot persistence, trust-first governance) for VERITAS-WF, a TRL-3 to 6 neuro-symbolic Cognitive Digital Twin for wind-farm O&M over a polyglot store (Neo4j, Qdrant, OpenSearch, TimescaleDB, Postgres, MinIO).",
       "Own the federated knowledge-graph/ontology layer, a Trust Record + MCDM scoring engine, FCA/Petri-net/SAT-SMT neuro-symbolic checks, an Agent Control Center (DID/VC agent identity, Cedar-style policy gating), and a hash-chained audit ledger anchored on Hyperledger Fabric, deployed at veritas.ugr.es.",
     ],
   },
