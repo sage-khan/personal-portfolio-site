@@ -74,6 +74,16 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "symphysis",
+    name: "Symphysis",
+    tagline: "Config-driven agent panels for expert-elicitation surveys",
+    description:
+      "A general-purpose engine for running structured expert-elicitation surveys (Best-Worst Method, Analytic Hierarchy Process, and multi-level hierarchical variants) against a panel of real, individually configured AI agents, alongside or in place of a human panel. Grew out of the survey tooling built for Project Veritas's TrustRouter/Blockchain Suitability Index research: every agent is defined by a portable, self-certifying Agent Card (did:key identity, role, model, RAG corpus, permissions, guardrails), so an identical panel can be respawned anywhere from one JSON file per agent. Includes schema-validated and denylist-scanned responses, multiple independent samples per agent rather than one completion treated as ground truth, a QA self-verification pre-check and post-check per agent, and a tamper-evidence hash manifest over every run's full audit trail. Planned as an open-source release (Apache 2.0) alongside the TrustRouter/BSI paper's publication.",
+    tech: ["Python", "FastAPI", "React", "Ollama", "PyMC"],
+    status: "Aug 2026 – Present · not yet public",
+    category: "Independent Project",
+  },
+  {
     id: "codeguardian",
     name: "CodeGuardian",
     tagline: "AI-driven, natural-language security code review",
