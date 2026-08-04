@@ -64,9 +64,9 @@ export const projects: Project[] = [
     name: "Text2OfficeProcessor",
     tagline: "Deterministic Markdown/Text/HTML → PPTX/DOCX/XLSX rendering",
     description:
-      "A published open-source PyPI package converting Markdown, Text, and HTML into template-driven PPTX, DOCX, and XLSX documents via deterministic, non-hallucinating rendering. The LLM only normalizes and tags content — it never authors the final document — keeping every template's branding, layout, and images fully preserved and every replacement auditable. Originated from an internal EC-Council document-generation rulefile, iterated into a versioned, tested Python package (44+ automated tests) with a CLI and bundled generic templates.",
-    tech: ["Python", "python-docx", "python-pptx", "openpyxl", "PyPI"],
-    status: "Published on PyPI · Apr 2026 – Present",
+      "A published open-source PyPI package (MIT, v0.5.1) converting Markdown, Text, and HTML into template-driven PPTX, DOCX, and XLSX documents via deterministic, non-hallucinating rendering. The LLM only normalizes and tags content: it never authors the final document, keeping every template's branding, layout, and images fully preserved and every replacement auditable. Ships a Typer CLI (convert, batch, analyze, watch, serve) and an optional FastAPI REST server, a Pandoc-backed DOCX extraction pipeline, an LLM-assisted spreadsheet reorganizer, automated template structure analysis, and PPTX text-overflow handling. Originated from an internal EC-Council document-generation rulefile, iterated into a versioned Python package with 232 automated tests, CI on GitHub Actions, and a PyPI trusted-publisher release workflow.",
+    tech: ["Python", "FastAPI", "Typer", "python-docx", "python-pptx", "openpyxl", "Pandoc", "PyPI"],
+    status: "Published on PyPI (v0.5.1) · Apr 2026 – Present",
     category: "Independent Project",
     links: [
       { label: "PyPI", url: "https://pypi.org/project/text2officeprocessor/" },
@@ -78,10 +78,11 @@ export const projects: Project[] = [
     name: "Symphysis",
     tagline: "Config-driven agent panels for expert-elicitation surveys",
     description:
-      "A general-purpose engine for running structured expert-elicitation surveys (Best-Worst Method, Analytic Hierarchy Process, and multi-level hierarchical variants) against a panel of real, individually configured AI agents, alongside or in place of a human panel. Grew out of the survey tooling built for Project Veritas's TrustRouter/Blockchain Suitability Index research: every agent is defined by a portable, self-certifying Agent Card (did:key identity, role, model, RAG corpus, permissions, guardrails), so an identical panel can be respawned anywhere from one JSON file per agent. Includes schema-validated and denylist-scanned responses, multiple independent samples per agent rather than one completion treated as ground truth, a QA self-verification pre-check and post-check per agent, and a tamper-evidence hash manifest over every run's full audit trail. Planned as an open-source release (Apache 2.0) alongside the TrustRouter/BSI paper's publication.",
-    tech: ["Python", "FastAPI", "React", "Ollama", "PyMC"],
-    status: "Aug 2026 – Present · not yet public",
+      "A general-purpose engine for running structured expert-elicitation surveys (Best-Worst Method, Analytic Hierarchy Process, and multi-level hierarchical variants) against a panel of real, individually configured AI agents, alongside or in place of a human panel. Grew out of the survey tooling built for Project Veritas's TrustRouter/Blockchain Suitability Index research: every agent is defined by a portable, self-certifying Agent Card (did:key identity, role, model, RAG corpus, permissions, guardrails), so an identical panel can be respawned anywhere from one JSON file per agent. Published on PyPI as `symphysis` with a Typer CLI (new, add-agent, fix-survey, report) and a FastAPI + React web UI (survey builder, live run monitor, Analytics tab, per-agent Trace/Conversation viewer). Agents can ground answers in up to four context sources: a per-agent RAG corpus, a shared per-survey knowledge base, curated role knowledge packs, and self-hosted web search (SearXNG + Crawl4AI, no external API key required). Includes schema-validated and denylist-scanned responses, multiple independent samples per agent rather than one completion treated as ground truth, a QA self-verification pre-check and post-check per agent, and a tamper-evidence hash manifest over every run's full audit trail. Verified end to end in a live 17-agent panel run against a real deployed survey instrument. Source release (Apache 2.0) planned alongside the TrustRouter/BSI paper's publication.",
+    tech: ["Python", "FastAPI", "React", "Typer", "Ollama", "PyMC", "SearXNG"],
+    status: "Published on PyPI · Aug 2026 – Present",
     category: "Independent Project",
+    links: [{ label: "PyPI", url: "https://pypi.org/project/symphysis/" }],
   },
   {
     id: "codeguardian",
