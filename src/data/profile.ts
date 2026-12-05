@@ -6,7 +6,7 @@ export const profile = {
   photo: "/images/profile.png",
   links: {
     github: "https://github.com/sage-khan",
-    medium: "https://thesagekhan.medium.com",
+    medium: "https://sagequest.medium.com",
     linkedin: "https://linkedin.com/in/sagekhan",
     orcid: "https://orcid.org/0009-0001-5084-6122",
     linktree: "https://linktr.ee/sagekhanofficial",

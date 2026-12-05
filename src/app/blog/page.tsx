@@ -13,7 +13,7 @@ export default function BlogPage() {
       entry="05"
       kicker={`${blogs.length} Entries Logged`}
       title="Blog"
-      description="Long-form writing on AI, cybersecurity, DevOps, Pakistan policy, and philosophy — mostly published on Medium (thesagekhan.medium.com)."
+      description="Long-form writing on AI, cybersecurity, DevOps, Pakistan policy, and philosophy — mostly published on Medium (sagequest.medium.com)."
     >
       <BlogTable rows={rows} />
     </Section>

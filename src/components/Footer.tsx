@@ -41,7 +41,7 @@ export default function Footer() {
             <a href="https://linkedin.com/in/sagekhan" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="rounded-full border border-tide-2/30 p-2 hover:bg-pine-2">
               <LinkedinIcon size={16} />
             </a>
-            <a href="https://thesagekhan.medium.com" target="_blank" rel="noreferrer" aria-label="Medium blog" className="rounded-full border border-tide-2/30 p-2 hover:bg-pine-2">
+            <a href="https://sagequest.medium.com" target="_blank" rel="noreferrer" aria-label="Medium blog" className="rounded-full border border-tide-2/30 p-2 hover:bg-pine-2">
               <Rss size={16} />
             </a>
           </div>

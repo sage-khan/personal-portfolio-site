@@ -19,7 +19,7 @@ export const mediaAppearances: MediaAppearance[] = [
     type: "TV / News",
     summary: "Televised interview on Pakistan's AI and cybersecurity gaps, breach data, and policy recommendations.",
     url: "https://youtu.be/Uy4iJl4C6Jc",
-    articleUrl: "https://thesagekhan.medium.com/on-ai-cybersecurity-and-pakistans-digital-future-reflections-from-my-ntn-news-interview-8814f3674ae3",
+    articleUrl: "https://sagequest.medium.com/on-ai-cybersecurity-and-pakistans-digital-future-reflections-from-my-ntn-news-interview-8814f3674ae3",
   },
   {
     id: "wind-power",
@@ -29,7 +29,7 @@ export const mediaAppearances: MediaAppearance[] = [
     type: "TV / News",
     summary: "Discussed renewable-energy potential in Pakistan and the IntelliWind EU project improving the wind-energy sector.",
     url: "https://youtu.be/M-xRRgxfxLY",
-    articleUrl: "https://thesagekhan.medium.com/potential-of-pakistan-in-the-renewable-sector-0e7a748e95b5",
+    articleUrl: "https://sagequest.medium.com/potential-of-pakistan-in-the-renewable-sector-0e7a748e95b5",
   },
   {
     id: "brain-drain",
@@ -83,7 +83,7 @@ export const mediaAppearances: MediaAppearance[] = [
     date: "2025",
     type: "Podcast",
     summary: "Examined Anthropic's Model Context Protocol as a potential 'USB-C for AI'.",
-    articleUrl: "https://thesagekhan.medium.com/model-context-protocol-hype-or-anti-pattern-or-a-standard-0190049a6071",
+    articleUrl: "https://sagequest.medium.com/model-context-protocol-hype-or-anti-pattern-or-a-standard-0190049a6071",
   },
   {
     id: "ai-wrappers-podcast",
@@ -92,7 +92,7 @@ export const mediaAppearances: MediaAppearance[] = [
     date: "2025",
     type: "Podcast",
     summary: "Discussed how AI wrapper startups can build defensible businesses as foundation models commoditize.",
-    articleUrl: "https://thesagekhan.medium.com/beyond-chatgpt-with-a-ui-why-ai-wrapper-companies-still-matter-if-they-play-it-smart-0207ec253a97",
+    articleUrl: "https://sagequest.medium.com/beyond-chatgpt-with-a-ui-why-ai-wrapper-companies-still-matter-if-they-play-it-smart-0207ec253a97",
   },
   {
     id: "marketing-ia-podcast",
@@ -102,7 +102,7 @@ export const mediaAppearances: MediaAppearance[] = [
     type: "Podcast",
     summary: "Bilingual (Spanish/English) episode on running enterprise-grade AI on open-source stacks and spotting 'agent washing' in marketing tools.",
     url: "https://open.spotify.com/episode/4nV5vZcevivcBffxeZefTi",
-    articleUrl: "https://thesagekhan.medium.com/enterprise-ai-without-the-enterprise-bill-the-expensive-part-of-ai-was-never-the-ai-13aa6f127f5f",
+    articleUrl: "https://sagequest.medium.com/enterprise-ai-without-the-enterprise-bill-the-expensive-part-of-ai-was-never-the-ai-13aa6f127f5f",
   },
   {
     id: "cyber-kids",

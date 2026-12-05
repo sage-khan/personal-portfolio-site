@@ -49,7 +49,7 @@ export default function ContactPage() {
                 <LinkedinIcon size={16} /> linkedin.com/in/sagekhan
               </a>
               <a href={profile.links.medium} target="_blank" rel="noreferrer" className="hover:text-signal">
-                thesagekhan.medium.com
+                sagequest.medium.com
               </a>
               <a href={profile.links.linktree} target="_blank" rel="noreferrer" className="hover:text-signal">
                 linktr.ee/sagekhanofficial
