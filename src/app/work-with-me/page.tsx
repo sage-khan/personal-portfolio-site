@@ -29,9 +29,9 @@ export default function WorkWithMe() {
         }
         image={{ src: "/images/arms-wide.webp", alt: "Sage Khan with his arms open" }}
       >
-        <GroundButton href={site.calendly}>Book an intro call</GroundButton>
+        <GroundButton href={site.calendly}>Book a call</GroundButton>
         <ButtonLink href={mailto("Proposal request")} tone="ghost-light">
-          Email a brief
+          Email
         </ButtonLink>
       </PageHeader>
 
@@ -57,7 +57,7 @@ export default function WorkWithMe() {
         </Section>
       ))}
 
-      <Section title="Questions buyers ask">
+      <Section title="FAQ">
         <Faq
           items={[
             {

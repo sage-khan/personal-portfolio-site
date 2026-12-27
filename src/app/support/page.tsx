@@ -32,7 +32,7 @@ export default function Support() {
         }
       >
         {live ? (
-          <GroundButton href={site.patreon.url}>Join on Patreon</GroundButton>
+          <GroundButton href={site.patreon.url}>Join</GroundButton>
         ) : (
           <p className="rounded-md border border-line/50 px-4 py-3 text-sm text-white/85">
             The Patreon page opens soon. Subscribe to the newsletter to hear when it does.
@@ -40,7 +40,7 @@ export default function Support() {
         )}
       </PageHeader>
 
-      <Section kicker="Tiers" title="What members get">
+      <Section kicker="Membership" title="Tiers">
         <div className="grid gap-6 md:grid-cols-3">
           {tiers.map((t) => (
             <Card key={t.name}>
@@ -56,7 +56,7 @@ export default function Support() {
         </div>
       </Section>
 
-      <Section tint title="Other ways to help">
+      <Section tint title="Other Ways">
         <ul className="max-w-3xl list-disc space-y-2 pl-5 leading-relaxed">
           <li>
             Subscribe to the <TextLink href={`${links.substack}/subscribe`}>newsletter</TextLink> and the{" "}
@@ -68,7 +68,7 @@ export default function Support() {
             <TextLink href="/open-source/">open-source tools</TextLink>.
           </li>
           <li>
-            Hire me, or point someone my way. <TextLink href="/work-with-me/">See the packages</TextLink>.
+            Hire me, or point someone my way. <TextLink href="/work-with-me/">Packages</TextLink>.
           </li>
         </ul>
       </Section>

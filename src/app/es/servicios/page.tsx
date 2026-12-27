@@ -170,7 +170,7 @@ function precio(id: string, accion: Servicio["accion"]) {
 
 function boton(s: Servicio) {
   if (s.accion === "llamada") return { href: site.calendly, label: "Reservar una llamada" };
-  if (s.accion === "propuesta") return { href: mailto(`Solicitud de propuesta: ${s.titulo}`), label: "Solicitar propuesta" };
+  if (s.accion === "propuesta") return { href: mailto(`Solicitud de propuesta: ${s.titulo}`), label: "Propuesta" };
   return { href: mailto(`Consulta: ${s.titulo}`), label: "Consultar" };
 }
 

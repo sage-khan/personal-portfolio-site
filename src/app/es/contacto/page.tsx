@@ -19,27 +19,27 @@ const motivos = [
   {
     titulo: "Formación",
     texto: "Indique quién asistirá, cuántas personas y qué debería cambiar después del curso.",
-    accion: { label: "Solicitar propuesta", href: mailto("Solicitud de formación") },
+    accion: { label: "Propuesta", href: mailto("Solicitud de formación") },
   },
   {
     titulo: "Conferencias y medios",
     texto: "Congresos, eventos de empresa, pódcast y entrevistas. Indique fecha, público y formato.",
-    accion: { label: "Enviar consulta", href: mailto("Conferencia o medios") },
+    accion: { label: "Consultar", href: mailto("Conferencia o medios") },
   },
   {
     titulo: "Partners e integradores",
     texto: "Vende hardware, alojamiento o plataformas de código abierto y necesita la capa de IA, seguridad y cumplimiento.",
-    accion: { label: "Consulta de partner", href: mailto("Consulta de partner") },
+    accion: { label: "Consultar", href: mailto("Consulta de partner") },
   },
   {
     titulo: "Investigación",
     texto: "Colaboraciones sobre datos fiables, grafos de conocimiento e IA para la energía y la industria.",
-    accion: { label: "Escribirme", href: mailto("Investigación") },
+    accion: { label: "Escribir", href: mailto("Investigación") },
   },
   {
     titulo: "Otra cosa",
     texto: "Encargos de redacción, el pódcast, los libros o cualquier otra pregunta.",
-    accion: { label: "Escribirme", href: mailto("Hola") },
+    accion: { label: "Escribir", href: mailto("Hola") },
   },
 ];
 
@@ -48,7 +48,7 @@ export default function Contacto() {
     <div lang="es">
       <PageHeader
         kicker="Contacto"
-        title="Un mensaje, un lugar"
+        title="Contacto directo"
         intro={<p>Elija el motivo para que su mensaje llegue a la lista correcta. Leo todo personalmente.</p>}
       >
         <GroundButton href={site.calendly}>Reservar una llamada</GroundButton>

@@ -46,13 +46,13 @@ export default function Partners() {
           </p>
         }
       >
-        <GroundButton href={mailto("Partner enquiry")}>Partner enquiry</GroundButton>
+        <GroundButton href={mailto("Partner enquiry")}>Enquire</GroundButton>
         <ButtonLink href={site.calendly} tone="ghost-light">
           Book a call
         </ButtonLink>
       </PageHeader>
 
-      <Section kicker="What I add" title="Modules">
+      <Section kicker="Add-ons" title="Modules">
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {modules.map((m) => (
             <Card key={m.title}>
@@ -63,7 +63,7 @@ export default function Partners() {
         </div>
       </Section>
 
-      <Section tint kicker="How it works" title="Simple terms">
+      <Section tint kicker="Deal" title="Terms">
         <ul className="max-w-3xl list-disc space-y-2 pl-5 leading-relaxed">
           <li>You own the client relationship. I work as your subcontractor, under your name or mine as you prefer.</li>
           <li>Each module has a written scope and a fixed price, so you can put it in your own quote.</li>
@@ -78,7 +78,7 @@ export default function Partners() {
       <CtaBand
         title="Have a deal on the table?"
         text="Send me the client's size, sector and what they asked for. I will tell you within a few days which modules fit and what they cost."
-        primary={{ href: mailto("Partner enquiry"), label: "Partner enquiry" }}
+        primary={{ href: mailto("Partner enquiry"), label: "Enquire" }}
       />
     </>
   );

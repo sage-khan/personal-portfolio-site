@@ -54,7 +54,7 @@ export default function InfraestructuraPropia() {
         </ButtonLink>
       </PageHeader>
 
-      <Section kicker="Por qué" title="Tres problemas que resuelve">
+      <Section kicker="Por qué" title="Tres problemas">
         <div className="grid gap-6 md:grid-cols-3">
           {motivos.map((m) => (
             <Card key={m.titulo}>
@@ -103,7 +103,7 @@ export default function InfraestructuraPropia() {
         </ol>
       </Section>
 
-      <Section tint kicker="El origen del método" title="Primero un libro, después proyectos reales">
+      <Section tint kicker="Origen" title="Primero, un libro">
         <div className="prose-site max-w-3xl">
           <p>
             <em>Open for Business</em>, que escribí con mi mentor Rahim Ali para Taylor &amp; Francis, explica cómo una

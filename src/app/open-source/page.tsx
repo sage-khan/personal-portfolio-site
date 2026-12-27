@@ -16,7 +16,7 @@ export default function OpenSource() {
     <>
       <PageHeader
         kicker="Open source"
-        title="Tools I build and give away"
+        title="Built in the Open"
         intro={
           <p>
             Most of what I sell rests on open source, so I put work back. Several of them began as something I needed for my
@@ -47,7 +47,7 @@ export default function OpenSource() {
       <CtaBand
         title="More on GitHub"
         text="Smaller tools, scripts and course material."
-        primary={{ href: links.github, label: "github.com/sage-khan" }}
+        primary={{ href: links.github, label: "GitHub" }}
       />
     </>
   );

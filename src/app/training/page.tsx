@@ -35,8 +35,8 @@ function priceLine(t: TrainingItem) {
 function TrainingCard({ t }: { t: TrainingItem }) {
   const ask =
     t.kind === "workshop"
-      ? { href: mailto(`Workshop interest: ${t.title}`), label: "Register interest" }
-      : { href: mailto(`Course outline request: ${t.title}`), label: "Ask for the outline" };
+      ? { href: mailto(`Workshop interest: ${t.title}`), label: "Notify me" }
+      : { href: mailto(`Course outline request: ${t.title}`), label: "Outline" };
   return (
     <article className="flex h-full flex-col rounded-lg border border-panel-border bg-panel p-6">
       <div className="flex flex-wrap items-start justify-between gap-2">
@@ -87,7 +87,7 @@ export default function Training() {
         }
         image={{ src: "/images/teaching-lectern.webp", alt: "Sage Khan teaching a class from a lectern" }}
       >
-        <GroundButton href={mailto("Training proposal request")}>Request a proposal</GroundButton>
+        <GroundButton href={mailto("Training proposal request")}>Proposal</GroundButton>
         <ButtonLink href={site.calendly} tone="ghost-light">
           Book a call
         </ButtonLink>
@@ -125,7 +125,7 @@ export default function Training() {
         </Section>
       ))}
 
-      <Section id="self-paced" tint kicker="Training" title="Self-paced courses">
+      <Section id="self-paced" tint kicker="Training" title="Self-Paced">
         <div className="grid gap-6 md:grid-cols-2">
           {courses.map((c) => (
             <Card key={c.title} className="flex flex-col">
@@ -150,7 +150,7 @@ export default function Training() {
         </p>
       </Section>
 
-      <Section id="briefings" kicker="Packages" title="Briefings and course design">
+      <Section id="briefings" kicker="Packages" title="Briefings">
         <div className="grid gap-6 md:grid-cols-3">
           {["training-day", "exec-briefing", "course-design"].map((id) => (
             <PackageCard key={id} p={pkg(id)} hideDetails />
@@ -158,7 +158,7 @@ export default function Training() {
         </div>
       </Section>
 
-      <Section tint kicker="Formats" title="How it is delivered">
+      <Section tint kicker="Formats" title="Delivery">
         <div className="grid gap-6 md:grid-cols-3">
           {formats.map((f) => (
             <Card key={f.title}>
@@ -167,7 +167,7 @@ export default function Training() {
             </Card>
           ))}
         </div>
-        <h3 className="mt-10 font-bold">What the status on each course means</h3>
+        <h3 className="mt-10 font-bold">Status Key</h3>
         <dl className="mt-3 grid max-w-3xl gap-3 text-sm">
           {statusText.map((x) => (
             <div key={x.s}>
@@ -189,7 +189,7 @@ export default function Training() {
       <CtaBand
         title="Plan a course for your team"
         text="Tell me who will attend, what they do day to day and what should change after the course. I will send an outline and a proposal."
-        primary={{ href: mailto("Training proposal request"), label: "Request a proposal" }}
+        primary={{ href: mailto("Training proposal request"), label: "Proposal" }}
         secondary={{ href: site.calendly, label: "Book a call" }}
       />
     </>

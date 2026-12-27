@@ -35,9 +35,9 @@ export default function AiSecurityReview() {
           </p>
         }
       >
-        <GroundButton href={site.calendly}>Book an intro call</GroundButton>
+        <GroundButton href={site.calendly}>Book a call</GroundButton>
         <ButtonLink href="#package" tone="ghost-light">
-          What is included
+          Scope
         </ButtonLink>
       </PageHeader>
 
@@ -45,7 +45,7 @@ export default function AiSecurityReview() {
         <ReviewDiagram />
       </Section>
 
-      <Section tint kicker="What it usually finds" title="Problems I look for first">
+      <Section tint kicker="Findings" title="Usual Suspects">
         <div className="grid gap-8 md:grid-cols-[1.2fr_1fr]">
           <ul className="space-y-3">
             {findings.map((f) => (
@@ -55,7 +55,7 @@ export default function AiSecurityReview() {
             ))}
           </ul>
           <Card>
-            <h3 className="font-bold">Where this comes from</h3>
+            <h3 className="font-bold">Origins</h3>
             <p className="mt-3 text-sm leading-relaxed text-muted">
               I wrote <TextLink href={links.codered}>AI Algorithmic Auditing in Action</TextLink> for EC-Council Learning,
               and I write about attacks on retrieval systems and agents. I also build agent systems myself, for my research
@@ -76,7 +76,7 @@ export default function AiSecurityReview() {
         </div>
       </Section>
 
-      <Section tint title="Questions">
+      <Section tint title="FAQ">
         <Faq
           items={[
             {

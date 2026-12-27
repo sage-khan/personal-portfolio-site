@@ -44,13 +44,13 @@ export default function SovereignStack() {
           </p>
         }
       >
-        <GroundButton href={site.calendly}>Book an intro call</GroundButton>
+        <GroundButton href={site.calendly}>Book a call</GroundButton>
         <ButtonLink href="#packages" tone="ghost-light">
-          See the packages
+          Packages
         </ButtonLink>
       </PageHeader>
 
-      <Section kicker="Why companies ask for this" title="Three problems this solves">
+      <Section kicker="Why" title="Three Problems">
         <div className="grid gap-6 md:grid-cols-3">
           {reasons.map((r) => (
             <Card key={r.title}>
@@ -65,7 +65,7 @@ export default function SovereignStack() {
         </p>
       </Section>
 
-      <Section tint kicker="What you end up with" title="The stack">
+      <Section tint kicker="Result" title="The Stack">
         <div className="grid items-start gap-10 lg:grid-cols-[1.2fr_1fr]">
           <StackDiagram />
           <div className="prose-site">
@@ -86,11 +86,11 @@ export default function SovereignStack() {
         </div>
       </Section>
 
-      <Section kicker="How it runs" title="Four steps, each one optional after the first">
+      <Section kicker="Process" title="Four Steps">
         <EngagementPath />
       </Section>
 
-      <Section tint id="packages" kicker="Packages" title="Start small, then decide">
+      <Section tint id="packages" kicker="Packages" title="Start Small">
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {["sovereign-assessment", "sovereign-pilot", "private-ai", "support-retainer"].map((id) => (
             <PackageCard key={id} p={pkg(id)} hideDetails />
@@ -101,7 +101,7 @@ export default function SovereignStack() {
         </p>
       </Section>
 
-      <Section kicker="Where the method comes from" title="A book first, then real deployments">
+      <Section kicker="Origins" title="Book First">
         <div className="grid gap-8 md:grid-cols-2">
           <div className="prose-site">
             <p>
@@ -129,17 +129,17 @@ export default function SovereignStack() {
             <p className="mt-4 text-sm leading-relaxed">{book?.blurb}</p>
             {book?.url && (
               <p className="mt-5">
-                <TextLink href={book.url}>See it at Taylor &amp; Francis</TextLink>
+                <TextLink href={book.url}>Taylor &amp; Francis</TextLink>
               </p>
             )}
             <p className="mt-5 text-sm">
-              <TextLink href="/thesis/">Read the thesis behind it</TextLink>
+              <TextLink href="/thesis/">Thesis</TextLink>
             </p>
           </Card>
         </div>
       </Section>
 
-      <Section tint title="Questions">
+      <Section tint title="FAQ">
         <Faq
           items={[
             {

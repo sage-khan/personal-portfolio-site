@@ -71,7 +71,7 @@ export default function InicioEs() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={asset("/images/hero-portrait.webp")}
-            alt="Sage Khan con americana negra, explicando"
+            alt="Sage Khan con traje oscuro, mirando a la cámara"
             width={853}
             height={1100}
             className="mx-auto w-64 self-end rounded-t-xl border-x-4 border-t-4 border-line/50 object-cover sm:w-80 md:w-full md:max-w-sm"
@@ -79,7 +79,7 @@ export default function InicioEs() {
         </div>
       </section>
 
-      <Section kicker="Servicios" title="Tres formas de ayudarle">
+      <Section kicker="Para empresas" title="Servicios">
         <div className="grid gap-6 md:grid-cols-3">
           {servicios.map((s) => (
             <Card key={s.title} className="flex flex-col">

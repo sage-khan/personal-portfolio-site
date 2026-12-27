@@ -21,14 +21,14 @@ export default function Iso27001() {
         title="From gap assessment to certification audit"
         intro={
           <p>
-            A security management system that your staff actually follow, and the evidence to show it. I am a certified
-            ISO/IEC 27001 Lead Auditor, and I write the policies for how your firm works, not from a template pack.
+            A security management system that your staff actually follow, and the evidence to show it. The policies are
+            written by a certified ISO/IEC 27001 Lead Auditor around how your firm works, never lifted from a template pack.
           </p>
         }
       >
-        <GroundButton href={site.calendly}>Book an intro call</GroundButton>
+        <GroundButton href={site.calendly}>Book a call</GroundButton>
         <ButtonLink href="#packages" tone="ghost-light">
-          See the packages
+          Packages
         </ButtonLink>
       </PageHeader>
 
@@ -36,7 +36,7 @@ export default function Iso27001() {
         <IsoLadder />
       </Section>
 
-      <Section tint id="packages" kicker="Packages" title="Start with the gap assessment">
+      <Section tint id="packages" kicker="Packages" title="Gap First">
         <div className="grid gap-6 md:grid-cols-2">
           <PackageCard p={pkg("iso-gap")} hideDetails />
           <PackageCard p={pkg("iso-readiness")} hideDetails />
@@ -47,7 +47,7 @@ export default function Iso27001() {
         </p>
       </Section>
 
-      <Section title="Good to know">
+      <Section kicker="Notes" title="Fine Print">
         <div className="grid gap-6 md:grid-cols-3">
           <Card>
             <h3 className="font-bold">Suppliers and AI vendors</h3>
@@ -73,7 +73,7 @@ export default function Iso27001() {
         </div>
       </Section>
 
-      <Section tint title="Questions">
+      <Section tint title="FAQ">
         <Faq
           items={[
             {

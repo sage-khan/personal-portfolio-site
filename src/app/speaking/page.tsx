@@ -27,13 +27,13 @@ export default function Speaking() {
         }
         image={{ src: "/images/speaking-podium.webp", alt: "Sage Khan speaking at a podium" }}
       >
-        <GroundButton href={mailto("Speaking enquiry")}>Speaking enquiry</GroundButton>
+        <GroundButton href={mailto("Speaking enquiry")}>Invite</GroundButton>
         <ButtonLink href={mailto("Media request")} tone="ghost-light">
-          Media request
+          Media
         </ButtonLink>
       </PageHeader>
 
-      <Section kicker="Topics" title="What I talk about">
+      <Section kicker="Topics" title="Talks">
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {talkTopics.map((t) => (
             <Card key={t.title}>
@@ -45,7 +45,7 @@ export default function Speaking() {
         </div>
       </Section>
 
-      <Section tint kicker="Appearances" title="On air and on stage">
+      <Section tint kicker="Appearances" title="On Air">
         <ul className="divide-y divide-panel-border border-y border-panel-border">
           {appearances.map((a) => (
             <li key={a.id} className="grid gap-2 py-5 md:grid-cols-[8rem_1fr_auto] md:items-start md:gap-6">
@@ -78,7 +78,7 @@ export default function Speaking() {
       <CtaBand
         title="Invite me to speak"
         text="Send the date, the audience and what you want them to leave with. I reply with a talk outline."
-        primary={{ href: mailto("Speaking enquiry"), label: "Speaking enquiry" }}
+        primary={{ href: mailto("Speaking enquiry"), label: "Invite" }}
       />
     </>
   );
