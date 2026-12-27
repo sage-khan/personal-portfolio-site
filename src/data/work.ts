@@ -89,7 +89,7 @@ export const openSource: {
   },
   {
     name: "CD Foundation DataOps landscape",
-    what: "The map of open-source DataOps tools I lead for the Continuous Delivery Foundation: categories, inclusion criteria and governance.",
+    what: "The Continuous Delivery Foundation's map of open-source DataOps tools, with its categories, inclusion criteria and governance. I contribute as part of the DataOps Initiative.",
     status: "Community project",
     links: [{ label: "DataOps Initiative", url: links.cdf }],
   },
@@ -144,43 +144,85 @@ export const courses: { title: string; who: string; status: string; text: string
   },
 ];
 
-export const timeline: { when: string; title: string; text: string }[] = [
+// Achievement cards on the About page (Dan, 2026-12-27: cards instead of a timeline). Facts only, two or three each.
+export const achievements: { title: string; points: string[]; link?: LinkItem }[] = [
   {
-    when: "The naval years",
-    title: "At sea and in the ops room",
-    text: "I served in the Navy for more than a decade, in the cyber and maritime domain. I stood watches on ships, built and led incident response teams, and later taught young officers digital forensics, ethical hacking and security governance.",
+    title: "Navy",
+    points: [
+      "Thirteen years at sea and ashore, from bridge watches to maritime security patrols",
+      "Operations, warfare, supply chain, communication and infrastructure, learned on the job",
+      "Cyber and information warfare doctrine in the final years",
+    ],
   },
   {
-    when: "2022",
-    title: "MSc in Cyber Security",
-    text: "Finished my master's at NUST with a 4.0 CGPA and a gold medal. My thesis was a speech recognition system for noisy Urdu telephone calls.",
+    title: "Cybersecurity",
+    points: [
+      "MSc in Cyber Security from NUST with a 4.0 CGPA",
+      "ISO/IEC 27001 Lead Auditor",
+      "Security operations on Wazuh, private AI and open-source IT built for a business-process outsourcing firm",
+    ],
   },
   {
-    when: "2023 to 2024",
-    title: "Open-source infrastructure for a real company",
-    text: "For a business-process outsourcing firm in Pakistan I set up a security operations centre on Wazuh, a private language model on Ollama, ERPNext, password management and remote access, all on their own machines.",
+    title: "AI",
+    points: [
+      "Speech recognition for code-switched Urdu on noisy phone lines, published on arXiv",
+      "Senior AI developer for a US AI start-up, on image and voice pipelines",
+      "Private language models and retrieval over company documents, on the client's own machines",
+    ],
+    link: { label: "arXiv", url: "https://arxiv.org/abs/2307.12759" },
   },
   {
-    when: "2024",
-    title: "Lead auditor and lecturer",
-    text: "Qualified as an ISO/IEC 27001 Lead Auditor. Taught generative AI, incident response and digital forensics at Iqra University and Bahria University in Karachi.",
+    title: "Research",
+    points: [
+      "Marie Sk\u0142odowska-Curie doctoral researcher on IntelliWind EU at the Universidad de Granada",
+      "Industry secondment with Quantia Ingenier\u00eda y Consultor\u00eda on a cognitive digital twin",
+      "Founder of Veritas AI DB, an ontology-driven data platform with provenance on every record",
+    ],
+    link: { label: "Research", url: "/research/" },
   },
   {
-    when: "2025",
-    title: "First book, new country",
-    text: "Open for Business came out with Taylor & Francis. I became project lead of the CD Foundation's DataOps Initiative, worked as a senior AI developer for a US start-up, and moved to Granada for a Marie Sk\u0142odowska-Curie PhD.",
+    title: "Author",
+    points: [
+      "Open for Business with the late Rahim Ali, Taylor & Francis, 2025",
+      "Warrior | Philosopher: Rise of Reyes, a novel, 2025",
+      "Three more on the way with Routledge, Taylor & Francis and Business Expert Press",
+    ],
+    link: { label: "Books", url: "/books/" },
   },
   {
-    when: "2026",
-    title: "Courses, tools and a channel",
-    text: "My EC-Council course went live on CodeRed. I published Symphysis and Text2OfficeProcessor on PyPI, founded Veritas AI DB, spent the second half of the year on an industry secondment with Quantia Ingenier\u00eda y Consultor\u00eda, open-sourced FaroCast and started the SageQuest channel.",
+    title: "Educator",
+    points: [
+      "Taught generative AI, incident response and digital forensics at Iqra University and Bahria University",
+      "AI Algorithmic Auditing in Action, live with EC-Council Learning on CodeRed, three more courses in production",
+      "Corporate workshops on AI, security and open source",
+    ],
+    link: { label: "Training", url: "/training/" },
   },
-];
-
-export const languages = [
-  "English and Urdu (fluent)",
-  "Spanish (B2)",
-  "Arabic (A2)",
-  "Russian (A1)",
-  "Punjabi and Pashto (spoken)",
+  {
+    title: "Rhetorician",
+    points: [
+      "Director General of the MUNINP II Model United Nations conference, about 500 delegates",
+      "On air with Frontline (News 99), NTN News, Cloud Native FM and the TBT podcast",
+      "Talks and webinars for the CD Foundation, AI Indus Week and the AI Center of Pakistan",
+    ],
+    link: { label: "Speaking", url: "/speaking/" },
+  },
+  {
+    title: "SageQuest",
+    points: [
+      "Podcast and YouTube channel, live since December 2026",
+      "Newsletter on Substack and LinkedIn",
+      "Free course: Learn Linux with Rahim Ali",
+    ],
+    link: { label: "Podcast", url: "/podcast/" },
+  },
+  {
+    title: "Open source",
+    points: [
+      "Symphysis and Text2OfficeProcessor on PyPI, FaroCast on GitHub",
+      "Part of the CD Foundation DataOps Initiative and AI SIG",
+      "Local-first, open-source-first stacks for companies that want their data at home",
+    ],
+    link: { label: "Projects", url: "/open-source/" },
+  },
 ];

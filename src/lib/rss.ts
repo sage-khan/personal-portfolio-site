@@ -40,6 +40,9 @@ function plain(html: string, max = 220): string {
     .replace(/&#8221;|&rdquo;/g, "\u201d")
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
+    // Any other numeric entity, including ones the feed encodes twice (&amp;#8230;).
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
     .replace(/\s+/g, " ")
     // The site carries no em dashes, so feed text is normalised too.
     .replace(/\s*\u2014\s*/g, ", ")

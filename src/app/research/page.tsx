@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/meta";
 export const metadata = pageMeta({
   title: "Research",
   description:
-    "Marie Skłodowska-Curie doctoral research on a secure IT framework for autonomous wind farms (IntelliWind, Universidad de Granada), plus papers on speech recognition, IoT and AI.",
+    "Marie Skłodowska-Curie doctoral research on a secure IT framework for autonomous wind farms (IntelliWind EU, UGR), plus papers on speech recognition, IoT and AI.",
   path: "/research/",
   og: "research",
 });
@@ -19,27 +19,27 @@ export default function Research() {
         title="Secure AI for autonomous wind farms"
         intro={
           <p>
-            I am a Marie Sk&#322;odowska-Curie doctoral researcher in the IntelliWind network, based at the Universidad de
-            Granada. My thesis builds a secure IT framework for operating and maintaining wind farms with less human
-            intervention, combining AI, decentralised knowledge graphs, blockchain and smart contracts.
+            A Marie Sk&#322;odowska-Curie doctoral project in the IntelliWind EU network, based at the Universidad de
+            Granada. The thesis builds a secure IT framework for operating and maintaining wind farms with less human
+            intervention, and it brings AI, decentralised knowledge graphs, blockchain and smart contracts together.
           </p>
         }
-        image={{ src: "/images/research-turbine.webp", alt: "Sage Khan at the foot of a wind turbine in Denmark" }}
+        image={{ src: "/images/research-thinking.webp", alt: "Sage Khan deep in thought, hand on his chin" }}
       />
 
-      <Section kicker="The PhD" title="What I work on">
+      <Section kicker="Doctorate" title="Line of Research">
         <div className="grid gap-8 md:grid-cols-[1.4fr_1fr]">
           <div className="prose-site">
             <p>
               A wind farm produces a constant stream of sensor data, inspection reports and maintenance records. Decisions
               about when to repair a blade or stop a turbine rest on that data, so it has to be complete, traceable and hard
-              to tamper with. My work joins three pieces. Knowledge graphs give the data a shared meaning across companies.
+              to tamper with. The work joins three pieces. Knowledge graphs give the data a shared meaning across companies.
               A ledger records who changed what and when. AI models reason over the result and explain their suggestions.
             </p>
             <p>
-              I work under the supervision of Dr Manuel Chiach&iacute;o Ruano and Dr Juan Chiach&iacute;o Ruano at the IPM
-              Lab of the Universidad de Granada. In 2026 I spent an industry secondment with Quantia Ingenier&iacute;a y
-              Consultor&iacute;a, working on a cognitive digital twin for wind-farm operations.
+              Supervision comes from Dr Manuel Chiach&iacute;o Ruano and Dr Juan Chiach&iacute;o Ruano at the IPM Lab of the
+              Universidad de Granada. An industry secondment in 2026 with Quantia Ingenier&iacute;a y Consultor&iacute;a
+              took the same ideas into a cognitive digital twin for wind-farm operations.
             </p>
             <p>
               The doctoral network is funded by the European Union under the{" "}
@@ -50,34 +50,32 @@ export default function Research() {
             <h2 className="font-bold">Links</h2>
             <ul className="mt-3 space-y-2 text-sm">
               <li>
-                <TextLink href={links.intelliwind}>My IntelliWind profile</TextLink>
+                <TextLink href={links.intelliwind}>IntelliWind EU</TextLink>
               </li>
               <li>
-                <TextLink href={links.intelliwindLinkedin}>IntelliWind on LinkedIn</TextLink>
+                <TextLink href={links.ugr}>UGR</TextLink>
               </li>
               <li>
-                <TextLink href={links.ugr}>My page at the Universidad de Granada</TextLink>
+                <TextLink href={links.orcid}>ORCID</TextLink>
               </li>
               <li>
-                <TextLink href={links.orcid}>ORCID 0009-0001-5084-6122</TextLink>
-              </li>
-              <li>
-                <TextLink href={links.veritas}>Veritas AI DB (open specification)</TextLink>
+                <TextLink href={links.veritas}>Veritas AI DB</TextLink>
               </li>
             </ul>
           </Card>
         </div>
       </Section>
 
-      <Section tint kicker="Community" title="CD Foundation DataOps Initiative">
+      <Section tint kicker="Community" title="CD Foundation">
         <p className="max-w-3xl leading-relaxed">
-          I lead the DataOps Initiative at the Continuous Delivery Foundation, part of the Linux Foundation. We map the
-          open-source tools for building and running data pipelines, set the criteria for including a project, and run
-          webinars and workshops. <TextLink href={links.cdf}>See the initiative</TextLink>.
+          Part of the DataOps Initiative and the AI Special Interest Group at the Continuous Delivery Foundation, which sits
+          under the Linux Foundation. The initiative maps the open-source tools for building and running data pipelines,
+          sets the criteria for including a project, and runs webinars and workshops.{" "}
+          <TextLink href={links.cdf}>DataOps Initiative</TextLink>
         </p>
       </Section>
 
-      <Section kicker="Papers" title="Published work">
+      <Section kicker="Papers" title="Publication">
         <ul className="divide-y divide-panel-border border-y border-panel-border">
           {publications.map((p) => (
             <li key={p.title} className="py-5">
@@ -102,9 +100,9 @@ export default function Research() {
       </Section>
 
       <CtaBand
-        title="Research collaboration"
-        text="I am open to joint work on trustworthy data, knowledge graphs and AI for energy and industry."
-        primary={{ href: mailto("Research collaboration"), label: "Write to me" }}
+        title="Collaborate"
+        text="Joint work on trustworthy data, knowledge graphs and AI for energy and industry is always welcome."
+        primary={{ href: mailto("Research collaboration"), label: "Email" }}
       />
     </>
   );

@@ -23,11 +23,11 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Sage Khan | AI and Cybersecurity Engineer",
+    default: "Sage Khan | AI & CyS Professional",
     template: "%s | Sage Khan",
   },
   description:
-    "AI and security systems you can audit, on infrastructure you own. Consulting, training and writing by Sage Khan, AI and Cybersecurity Engineer and MSCA PhD researcher at the Universidad de Granada.",
+    "AI and security systems you can audit, on infrastructure you own. Consulting, training, research, books and the SageQuest podcast by Sage Khan, AI and cybersecurity professional and MSCA PhD researcher at the Universidad de Granada.",
   authors: [{ name: site.fullName, url: links.linkedin }],
   openGraph: {
     siteName: site.name,
@@ -46,7 +46,7 @@ const personLd = {
   "@type": "Person",
   name: "Muhammad Danyal Khan",
   alternateName: "Sage Khan",
-  jobTitle: "AI and Cybersecurity Engineer",
+  jobTitle: "AI and Cybersecurity Professional",
   url: site.url,
   image: `${site.url}/images/headshot.webp`,
   affiliation: { "@type": "CollegeOrUniversity", name: "Universidad de Granada", url: links.ugr },
