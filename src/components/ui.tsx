@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { site } from "@/data/site";
 import { asset } from "@/lib/asset";
+import { SocialIcons } from "@/components/Social";
 
 type Tone = "primary" | "secondary" | "ghost-light";
 
@@ -124,7 +125,7 @@ export function PageHeader({
   title: string;
   intro?: ReactNode;
   children?: ReactNode;
-  image?: { src: string; alt: string };
+  image?: { src: string; alt: string; credit?: string };
 }) {
   return (
     <header className="ground ground-grain">
@@ -133,15 +134,14 @@ export function PageHeader({
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-line">{kicker}</p>
           <h1 className="display mt-3 text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">{title}</h1>
           {intro && <div className="mt-5 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">{intro}</div>}
-          {children && <div className="mt-7 flex flex-wrap gap-3">{children}</div>}
+          {children && <div className="mt-7 flex flex-wrap items-center gap-3">{children}</div>}
         </div>
         {image && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={asset(image.src)}
-            alt={image.alt}
-            className="hidden w-full max-w-sm justify-self-end rounded-lg border-4 border-line/60 object-cover md:block"
-          />
+          <figure className="hidden w-full max-w-sm justify-self-end md:block">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={asset(image.src)} alt={image.alt} className="w-full rounded-lg border-4 border-line/60 object-cover" />
+            {image.credit && <figcaption className="mt-2 text-right text-xs text-white/60">Photo: {image.credit}</figcaption>}
+          </figure>
         )}
       </div>
     </header>
@@ -149,8 +149,8 @@ export function PageHeader({
 }
 
 export function CtaBand({
-  title = "Not sure where to start?",
-  text = "Book a free 20-minute call. Tell me what you run and what worries you. I will tell you honestly whether I can help, and what I would look at first.",
+  title = "Let\u2019s Talk",
+  text = "A free 20-minute call. Tell me what you run and what worries you, and you will get an honest answer on whether I can help and what to look at first.",
   primary = { href: site.calendly, label: "Book a call" },
   secondary,
 }: {
@@ -166,13 +166,16 @@ export function CtaBand({
           <h2 className="display text-3xl">{title}</h2>
           <p className="mt-3 text-white/85">{text}</p>
         </div>
-        <div className="flex flex-wrap gap-3">
-          <GroundButton href={primary.href}>{primary.label}</GroundButton>
-          {secondary && (
-            <ButtonLink href={secondary.href} tone="ghost-light">
-              {secondary.label}
-            </ButtonLink>
-          )}
+        <div className="flex flex-col items-start gap-3">
+          <div className="flex flex-wrap gap-3">
+            <GroundButton href={primary.href}>{primary.label}</GroundButton>
+            {secondary && (
+              <ButtonLink href={secondary.href} tone="ghost-light">
+                {secondary.label}
+              </ButtonLink>
+            )}
+          </div>
+          {primary.href === site.calendly && <SocialIcons />}
         </div>
       </div>
     </section>
@@ -192,5 +195,25 @@ export function Faq({ items }: { items: { q: string; a: ReactNode }[] }) {
         </details>
       ))}
     </div>
+  );
+}
+
+/** Dan's intro line: his roles, separated by thin rules. */
+export function RoleLine({ className = "" }: { className?: string }) {
+  return (
+    <p
+      className={`flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-line sm:gap-x-3 sm:gap-y-1 ${className}`}
+    >
+      {site.roles.map((r, i) => (
+        <span key={r} className="whitespace-nowrap rounded border border-line/40 px-2 py-1 sm:border-0 sm:p-0">
+          {i > 0 && (
+            <span className="mr-3 hidden text-white/40 sm:inline" aria-hidden>
+              |
+            </span>
+          )}
+          {r}
+        </span>
+      ))}
+    </p>
   );
 }

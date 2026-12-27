@@ -12,8 +12,8 @@ function priceLine(p: Package) {
 
 function action(p: Package) {
   if (p.ask === "book") return { href: site.calendly, label: "Book a call" };
-  if (p.ask === "proposal") return { href: mailto(`Proposal request: ${p.title}`), label: "Request a proposal" };
-  return { href: mailto(`Enquiry: ${p.title}`), label: "Ask about this" };
+  if (p.ask === "proposal") return { href: mailto(`Proposal request: ${p.title}`), label: "Proposal" };
+  return { href: mailto(`Enquiry: ${p.title}`), label: "Enquire" };
 }
 
 export default function PackageCard({ p, compact = false, hideDetails = false }: { p: Package; compact?: boolean; hideDetails?: boolean }) {

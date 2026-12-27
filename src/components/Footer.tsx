@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { links, site, social } from "@/data/site";
+import { links, site } from "@/data/site";
 import { asset } from "@/lib/asset";
+import { PlatformButton, SocialIcons } from "@/components/Social";
 
 const groups = [
   {
@@ -11,7 +12,7 @@ const groups = [
       { href: "/work-with-me/ai-security-review/", label: "AI security review" },
       { href: "/work-with-me/iso-27001/", label: "ISO 27001" },
       { href: "/training/", label: "Training" },
-      { href: "/partners/", label: "For integrators" },
+      { href: "/partners/", label: "Partners" },
     ],
   },
   {
@@ -21,17 +22,17 @@ const groups = [
       { href: "/books/", label: "Books" },
       { href: "/courses/", label: "Courses" },
       { href: "/podcast/", label: "Podcast" },
-      { href: "/thesis/", label: "The thesis" },
+      { href: "/thesis/", label: "Thesis" },
     ],
   },
   {
     title: "About",
     items: [
-      { href: "/about/", label: "About me" },
+      { href: "/about/", label: "About" },
       { href: "/research/", label: "Research" },
       { href: "/open-source/", label: "Open source" },
-      { href: "/speaking/", label: "Speaking and media" },
-      { href: "/support/", label: "Support my work" },
+      { href: "/speaking/", label: "Speaking" },
+      { href: "/support/", label: "Support" },
       { href: "/contact/", label: "Contact" },
     ],
   },
@@ -41,37 +42,22 @@ export default function Footer() {
   return (
     <footer className="ground mt-auto">
       <div className="mx-auto max-w-6xl px-5 py-14">
-        <div className="grid gap-10 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
+        <div className="grid gap-10 md:grid-cols-[1.6fr_1fr_1fr_1fr]">
           <div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={asset("/images/brand/sagequest-strip.png")} alt="The SageQuest" width={220} height={75} className="h-14 w-auto" />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/80">
               {site.role}. Marie Sk&#322;odowska-Curie PhD researcher on{" "}
               <a href={links.intelliwind} className="text-line hover:underline" target="_blank" rel="noreferrer">
-                IntelliWind
+                IntelliWind EU
               </a>{" "}
-              at the{" "}
+              at{" "}
               <a href={links.ugr} className="text-line hover:underline" target="_blank" rel="noreferrer">
-                Universidad de Granada
+                UGR
               </a>
-              .
+              . Host of SageQuest.
             </p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              {social.map((s) => (
-                <a
-                  key={s.key}
-                  href={s.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={s.label}
-                  title={s.label}
-                  className="rounded-md p-1.5 opacity-80 transition-opacity hover:bg-white/10 hover:opacity-100"
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={asset(`/images/icons/${s.key}.png`)} alt="" width={20} height={20} className="h-5 w-5" />
-                </a>
-              ))}
-            </div>
+            <SocialIcons size={18} className="mt-5 -ml-2" />
           </div>
           {groups.map((g) => (
             <div key={g.title}>
@@ -95,22 +81,12 @@ export default function Footer() {
             <p className="mt-1 text-sm text-white/75">Essays on AI, security, open source and the people who build them. Free.</p>
           </div>
           <div className="flex flex-wrap gap-3">
-            <a
-              href={`${links.substack}/subscribe`}
-              target="_blank"
-              rel="noreferrer"
-              className="rounded-md bg-line px-4 py-2 text-sm font-semibold text-caption hover:bg-white"
-            >
-              Subscribe on Substack
-            </a>
-            <a
-              href="https://www.linkedin.com/newsletters/sagequest-7419497749416513536"
-              target="_blank"
-              rel="noreferrer"
-              className="rounded-md border border-white/40 px-4 py-2 text-sm font-semibold hover:border-line hover:text-line"
-            >
-              On LinkedIn
-            </a>
+            <PlatformButton icon="substack" href={`${links.substack}/subscribe`}>
+              Substack
+            </PlatformButton>
+            <PlatformButton icon="linkedin" href={links.linkedinNewsletter}>
+              LinkedIn
+            </PlatformButton>
           </div>
         </div>
 

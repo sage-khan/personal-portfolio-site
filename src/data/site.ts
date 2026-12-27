@@ -3,11 +3,14 @@
 export const site = {
   name: "Sage Khan",
   fullName: "Muhammad Danyal \u201cSage\u201d Khan",
-  role: "AI and Cybersecurity Engineer",
+  role: "AI and Cybersecurity Professional",
+  // The intro line under the name (Dan, 2026-12-27). Real roles only.
+  roles: ["AI & CyS Professional", "MSCA PhD Researcher", "Published Author", "Rhetorician", "Podcaster"],
   // Public address, used for canonical links, the sitemap and Open Graph cards. No trailing slash.
   // GitHub Pages is the default. A build for Cloudflare Pages or a custom domain sets SITE_URL (see DEPLOY.md).
   url: process.env.SITE_URL || "https://sage-khan.github.io/personal-portfolio-site",
-  email: "sagekhanofficial@gmail.com",
+  // Every enquiry goes to the SageQuest inbox (Dan, 2026-12-27).
+  email: "thesagequestofficial@gmail.com",
   calendly: "https://calendly.com/sagekhan",
   location: "Granada, Spain",
 
@@ -36,11 +39,11 @@ export const links = {
   vimeo: "https://vimeo.com/sagequestofficial",
   rumble: "https://rumble.com/user/thesagequest",
   orcid: "https://orcid.org/0009-0001-5084-6122",
+  linkedinNewsletter: "https://www.linkedin.com/newsletters/sagequest-7419497749416513536",
   linktree: "https://linktr.ee/sagekhanofficial",
   farocast: "https://github.com/farocast",
   veritas: "https://github.com/veritas-aidb",
   intelliwind: "https://www.intelliwind.eu/danyalkhansage",
-  intelliwindLinkedin: "https://www.linkedin.com/company/intelliwind/",
   ugr: "https://www.ugr.es/personal/muhammad-danyal-khan",
   msca: "https://marie-sklodowska-curie-actions.ec.europa.eu/",
   cdf: "https://cd.foundation/dataops/",
@@ -54,15 +57,17 @@ export const links = {
 
 export const social = [
   { key: "linkedin", label: "LinkedIn", href: links.linkedin },
-  { key: "youtube", label: "YouTube", href: links.youtube },
+  { key: "youtube", label: "SageQuest on YouTube", href: links.youtube },
+  { key: "instagram", label: "Instagram", href: links.instagram },
+  { key: "x", label: "X", href: links.x },
   { key: "substack", label: "Substack", href: links.substack },
   { key: "medium", label: "Medium", href: links.medium },
-  { key: "x", label: "X", href: links.x },
-  { key: "instagram", label: "Instagram", href: links.instagram },
+  { key: "github", label: "GitHub", href: links.github },
   { key: "tiktok", label: "TikTok", href: links.tiktok },
   { key: "facebook", label: "Facebook", href: links.facebook },
-  { key: "github", label: "GitHub", href: links.github },
 ] as const;
+
+export type SocialItem = { key: string; label: string; href: string };
 
 export function mailto(subject: string) {
   return `mailto:${site.email}?subject=${encodeURIComponent(subject)}`;
