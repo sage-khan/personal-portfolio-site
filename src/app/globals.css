@@ -1,52 +1,65 @@
 @import "tailwindcss";
 
-:root {
-  /* Sage Force palette — derived from the TSF emblem */
-  --ink: #04211f;      /* near-black deep teal — dark base */
-  --pine: #0b3d38;     /* deep teal — panels on dark */
-  --pine-2: #0f4a43;   /* slightly lighter panel */
-  --signal: #00807c;   /* primary brand teal (emblem) */
-  --tide: #14c3b4;     /* bright teal accent */
-  --tide-2: #5fe2d3;   /* lighter bright accent for dark bg */
-  --mint: #cdf0ea;     /* pale mint surface */
-  --mint-2: #e3f7f2;   /* paler mint */
-  --paper: #f6fcfa;    /* near-white mint paper */
+@custom-variant dark (&:where(.dark, .dark *));
 
-  --background: var(--paper);
-  --foreground: var(--ink);
+/*
+  SageQuest palette, read from the SageQuest podcast poster:
+  ground #103945 / #163E43 / #113034, line #58B8D0, logo #0098B5 / #1E7BAD,
+  text #FFFFFF / #D8D8D8, caption box #081E25. No gold, no plain navy.
+*/
+:root {
+  --ground-1: #103945;
+  --ground-2: #163e43;
+  --ground-3: #113034;
+  --line: #58b8d0;
+  --swirl: #0098b5;
+  --ring: #1e7bad;
+  --caption: #081e25;
+
+  --background: #f4f8f9;
+  --foreground: #0b2a33;
   --panel: #ffffff;
-  --panel-border: #cfe9e2;
-  --muted: #4b6b66;
+  --panel-border: #d3e3e8;
+  --muted: #45626b;
+  --accent: #1e7bad;
+  --accent-strong: #155f87;
+  --on-accent: #ffffff;
+  --soft: #e6f1f4;
 }
 
 .dark {
-  --background: var(--ink);
-  --foreground: var(--mint-2);
-  --panel: var(--pine);
-  --panel-border: #16554d;
-  --muted: #9fd3cb;
+  --background: #0c2a32;
+  --foreground: #e9f2f4;
+  --panel: #133c45;
+  --panel-border: #24535d;
+  --muted: #a8c3ca;
+  --accent: #58b8d0;
+  --accent-strong: #7fcbdd;
+  --on-accent: #081e25;
+  --soft: #163e47;
 }
 
 @theme inline {
-  --color-ink: var(--ink);
-  --color-pine: var(--pine);
-  --color-pine-2: var(--pine-2);
-  --color-signal: var(--signal);
-  --color-tide: var(--tide);
-  --color-tide-2: var(--tide-2);
-  --color-mint: var(--mint);
-  --color-mint-2: var(--mint-2);
-  --color-paper: var(--paper);
+  --color-ground: var(--ground-1);
+  --color-ground-2: var(--ground-2);
+  --color-ground-3: var(--ground-3);
+  --color-line: var(--line);
+  --color-swirl: var(--swirl);
+  --color-ring: var(--ring);
+  --color-caption: var(--caption);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-panel: var(--panel);
   --color-panel-border: var(--panel-border);
   --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-on-accent: var(--on-accent);
+  --color-soft: var(--soft);
 
-  --font-display: var(--font-fraunces);
-  --font-sans: var(--font-inter);
-  --font-mono: var(--font-jetbrains);
+  --font-display: var(--font-antonio);
+  --font-sans: var(--font-montserrat);
 }
 
 * {
@@ -60,18 +73,74 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans);
+  font-family: var(--font-montserrat), system-ui, sans-serif;
 }
 
-/* Faint watermark texture used behind hero / dossier headers */
-.deck-texture {
+/* The dark SageQuest ground used for the hero, page headers and call-to-action bands */
+.ground {
+  background: linear-gradient(180deg, var(--ground-1) 0%, var(--ground-2) 55%, var(--ground-3) 100%);
+  color: #ffffff;
+}
+
+/* Grain on top of the ground gradient: both layers must be set together, or the grain replaces the gradient. */
+.ground.ground-grain {
   background-image:
-    radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--signal) 18%, transparent) 1px, transparent 1px);
-  background-size: 22px 22px;
+    radial-gradient(circle at 1px 1px, rgba(88, 184, 208, 0.12) 1px, transparent 1px),
+    linear-gradient(180deg, var(--ground-1) 0%, var(--ground-2) 55%, var(--ground-3) 100%);
+  background-size:
+    22px 22px,
+    100% 100%;
 }
 
-.manifest-row {
-  transition: background-color 150ms ease, transform 150ms ease;
+.display {
+  font-family: var(--font-antonio), "Arial Narrow", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-weight: 700;
+}
+
+.prose-site p {
+  margin-top: 1rem;
+  line-height: 1.75;
+}
+.prose-site > p:first-child {
+  margin-top: 0;
+}
+.prose-site h2 {
+  margin-top: 2.5rem;
+  font-family: var(--font-antonio), "Arial Narrow", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.15;
+}
+.prose-site h3 {
+  margin-top: 1.75rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+.prose-site ul {
+  margin-top: 1rem;
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.prose-site ol {
+  margin-top: 1rem;
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+.prose-site li {
+  margin-top: 0.4rem;
+  line-height: 1.65;
+}
+.prose-site a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose-site a:hover {
+  color: var(--accent-strong);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -82,24 +151,15 @@ body {
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
-    scroll-behavior: auto !important;
   }
 }
 
 ::selection {
-  background: var(--tide);
-  color: var(--ink);
+  background: var(--line);
+  color: var(--caption);
 }
 
-/* Scrollbar tuning for the dossier feel */
-::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
-}
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-::-webkit-scrollbar-thumb {
-  background: color-mix(in srgb, var(--signal) 45%, transparent);
-  border-radius: 6px;
+:focus-visible {
+  outline: 2px solid var(--line);
+  outline-offset: 2px;
 }

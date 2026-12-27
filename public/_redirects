@@ -1,0 +1,12 @@
+# Cloudflare Pages redirects: old paths of the first site version to the new ones.
+/services        /work-with-me/  301
+/services/       /work-with-me/  301
+/projects        /open-source/   301
+/projects/       /open-source/   301
+/publications    /research/      301
+/publications/   /research/      301
+/blog            /writing/       301
+/blog/           /writing/       301
+/service-record  /about/         301
+/service-record/ /about/         301
+/resume.pdf      https://www.linkedin.com/in/sagekhan  302

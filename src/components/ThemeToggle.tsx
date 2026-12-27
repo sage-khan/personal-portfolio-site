@@ -4,17 +4,12 @@ import { useSyncExternalStore } from "react";
 import { Moon, Sun } from "lucide-react";
 
 function subscribe(callback: () => void) {
-  window.addEventListener("sageforce-themechange", callback);
-  return () => window.removeEventListener("sageforce-themechange", callback);
+  window.addEventListener("site-themechange", callback);
+  return () => window.removeEventListener("site-themechange", callback);
 }
 
-function getSnapshot() {
-  return document.documentElement.classList.contains("dark");
-}
-
-function getServerSnapshot() {
-  return false;
-}
+const getSnapshot = () => document.documentElement.classList.contains("dark");
+const getServerSnapshot = () => false;
 
 export default function ThemeToggle() {
   const dark = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
@@ -22,15 +17,18 @@ export default function ThemeToggle() {
   function toggle() {
     const next = !document.documentElement.classList.contains("dark");
     document.documentElement.classList.toggle("dark", next);
-    localStorage.setItem("theme", next ? "dark" : "light");
-    window.dispatchEvent(new Event("sageforce-themechange"));
+    try {
+      localStorage.setItem("theme", next ? "dark" : "light");
+    } catch {}
+    window.dispatchEvent(new Event("site-themechange"));
   }
 
   return (
     <button
-      aria-label="Toggle dark mode"
+      type="button"
+      aria-label={dark ? "Switch to light theme" : "Switch to dark theme"}
       onClick={toggle}
-      className="rounded p-2 text-foreground/80 hover:bg-mint hover:text-ink dark:hover:bg-pine-2 transition-colors"
+      className="rounded-md p-2 text-white/80 transition-colors hover:bg-white/10 hover:text-white"
     >
       {dark ? <Sun size={18} /> : <Moon size={18} />}
     </button>

@@ -1,73 +1,112 @@
-import type { Metadata } from "next";
-import Image from "next/image";
-import Section from "@/components/Section";
-import Card from "@/components/Card";
-import Badge from "@/components/Badge";
-import { LanguageTable, SkillsTable } from "@/components/tables/AboutTables";
-import { profile } from "@/data/profile";
-import { skillGroups } from "@/data/skills";
+import { ButtonLink, Card, CtaBand, GroundButton, PageHeader, Section, TextLink } from "@/components/ui";
+import { languages, timeline } from "@/data/work";
+import { links, site } from "@/data/site";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = { title: "About — Dan Sage Khan" };
+export const metadata = pageMeta({
+  title: "About",
+  description:
+    "Sage Khan (Muhammad Danyal Khan): AI and Cybersecurity Engineer, MSCA PhD researcher at the Universidad de Granada on IntelliWind, author and trainer. Former naval officer.",
+  path: "/about/",
+  og: "about",
+});
 
-const langRows = profile.languages.map((l, i) => ({ id: String(i), ...l }));
-const skillRows = skillGroups.map((g, i) => ({ id: String(i), category: g.category, items: g.items.join(", ") }));
-
-export default function AboutPage() {
+export default function About() {
   return (
     <>
-      <Section entry="01" kicker="Ship's Log — Personal" title="About Dan Sage Khan" description={profile.heroTagline}>
-        <div className="grid gap-8 lg:grid-cols-[220px_1fr]">
-          <div className="mx-auto lg:mx-0">
-            <Image src={profile.photo} alt={profile.shortName} width={220} height={220} className="w-[200px] drop-shadow-lg" />
+      <PageHeader
+        kicker="About"
+        title="Engineer, researcher, author and trainer"
+        intro={
+          <p>
+            I am Muhammad Danyal Khan. Most people call me Sage, or Dan. I build and check AI and security systems, and I
+            teach people to do the same.
+          </p>
+        }
+        image={{ src: "/images/headshot.webp", alt: "Portrait of Sage Khan smiling" }}
+      >
+        <GroundButton href={site.calendly}>Book a call</GroundButton>
+        <ButtonLink href={links.linkedin} tone="ghost-light">
+          Full CV on LinkedIn
+        </ButtonLink>
+      </PageHeader>
+
+      <Section>
+        <div className="grid gap-10 md:grid-cols-[1.4fr_1fr]">
+          <div className="prose-site">
+            <p>
+              I started in uniform. For more than a decade I served in the Navy, in the cyber and maritime domain. I stood
+              watches at sea, built incident response teams, and later taught young officers how attacks work and how to
+              investigate them.
+            </p>
+            <p>
+              Alongside the service I studied. A bachelor&apos;s in information systems, then a master&apos;s in cyber
+              security at NUST, which I finished with a 4.0 and a gold medal. My thesis taught a machine to transcribe noisy
+              Urdu phone calls. I qualified as an ISO/IEC 27001 Lead Auditor and taught at two universities in Karachi.
+            </p>
+            <p>
+              Then came the private sector. I set up open-source infrastructure and a private AI model for a business
+              outsourcing firm, built image and voice pipelines for a US AI start-up, and designed AI agents for a
+              construction group in the UAE. My mentor Rahim Ali and I wrote <em>Open for Business</em>{" "}for Taylor &amp;
+              Francis. He has since passed away, and I carry his work forward where I can.
+            </p>
+            <p>
+              In 2025 I moved to Granada for a Marie Sk&#322;odowska-Curie PhD on{" "}
+              <TextLink href={links.intelliwind}>IntelliWind</TextLink> at the{" "}
+              <TextLink href={links.ugr}>Universidad de Granada</TextLink>. I research how to make the data behind
+              autonomous wind farms trustworthy. I also lead the DataOps Initiative at the CD Foundation and write courses
+              for EC-Council Learning.
+            </p>
+            <p>
+              What ties it together is a simple belief. A company should own its tools and its data, and it should be able
+              to check what its AI does. That is what I build for clients, what I teach, and what I write about.
+            </p>
           </div>
-          <div>
-            <p className="text-base leading-relaxed">{profile.summary}</p>
-            <div className="mt-5 flex flex-wrap gap-2">
-              {profile.titles.map((t) => (
-                <Badge key={t}>{t}</Badge>
-              ))}
-            </div>
+          <div className="space-y-6">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/portrait-bw.webp"
+              alt="Black and white portrait of Sage Khan"
+              width={832}
+              height={1000}
+              className="w-full rounded-lg object-cover"
+            />
+            <Card>
+              <h2 className="font-bold">Languages</h2>
+              <ul className="mt-3 space-y-1 text-sm text-muted">
+                {languages.map((l) => (
+                  <li key={l}>{l}</li>
+                ))}
+              </ul>
+            </Card>
           </div>
         </div>
       </Section>
 
-      <Section entry="02" kicker="Base of Operations" title={`${profile.location}`}>
-        <Card>
-          <p className="text-sm">
-            Based in Granada, Spain as a Marie Skłodowska-Curie PhD Scholar, having relocated from Karachi,
-            Pakistan after more than a decade of service in the Navy, in the cyber and maritime domain. Fluent across a working set of seven languages —
-            the product of a Navy career, a research life across Europe, and a genuine polyglot streak.
-          </p>
-          <p className="mt-3 font-mono text-xs uppercase tracking-wide text-signal">
-            {profile.ielts.title} — {profile.ielts.breakdown}
-          </p>
-        </Card>
-      </Section>
-
-      <Section entry="03" kicker="Linguistic Manifest" title="Languages">
-        <LanguageTable rows={langRows} />
-      </Section>
-
-      <Section entry="04" kicker="Full Capability Set" title="Skills & Tooling" description="A cross-domain stack spanning AI/ML, cybersecurity, DevOps, data, and audio engineering.">
-        <SkillsTable rows={skillRows} />
-      </Section>
-
-      <Section entry="05" kicker="Off Duty" title="Hobbies & Interests">
-        <div className="flex flex-wrap gap-2">
-          {profile.hobbies.map((h) => (
-            <Badge key={h} tone="mint">
-              {h}
-            </Badge>
+      <Section tint kicker="Timeline" title="How I got here">
+        <ol className="relative space-y-8 border-l-2 border-accent/40 pl-6">
+          {timeline.map((t) => (
+            <li key={t.title} className="relative">
+              <span className="absolute -left-[33px] top-1 h-4 w-4 rounded-full border-4 border-background bg-accent" aria-hidden />
+              <p className="text-sm font-semibold text-accent">{t.when}</p>
+              <p className="mt-1 text-lg font-bold">{t.title}</p>
+              <p className="mt-1 max-w-3xl leading-relaxed text-muted">{t.text}</p>
+            </li>
           ))}
+        </ol>
+      </Section>
+
+      <Section kicker="Beyond work" title="The rest of me">
+        <div className="max-w-3xl leading-relaxed">
+          <p>
+            I write fiction, play guitar and piano, and produce music now and then. My novel{" "}
+            <em>Warrior | Philosopher</em>{" "}came out in 2025. For a few years I also taught speed reading, memory techniques
+            and meditation online. I read history and Stoic philosophy, and I swim and play chess when I get the time.
+          </p>
         </div>
       </Section>
 
-      <Section entry="06" kicker="The Movement" title={profile.sageForce.name} description={profile.sageForce.strapline}>
-        <Card className="flex flex-col items-center gap-6 text-center sm:flex-row sm:text-left">
-          <Image src="/images/logo.png" alt="Sage Force emblem" width={120} height={120} className="shrink-0 rounded-full" />
-          <p className="text-sm leading-relaxed">{profile.sageForce.description}</p>
-        </Card>
-      </Section>
+      <CtaBand />
     </>
   );
 }

@@ -1,66 +1,84 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import ThemeToggle from "@/components/ThemeToggle";
+import { site } from "@/data/site";
 
-const LINKS = [
-  { href: "/about", label: "About" },
-  { href: "/projects", label: "Projects" },
-  { href: "/books", label: "Books" },
-  { href: "/blog", label: "Blog" },
-  { href: "/publications", label: "Publications & Media" },
-  { href: "/services", label: "Services" },
-  { href: "/contact", label: "Contact" },
+const EN = [
+  { href: "/work-with-me/", label: "Work with me" },
+  { href: "/training/", label: "Training" },
+  { href: "/writing/", label: "Writing" },
+  { href: "/podcast/", label: "Podcast" },
+  { href: "/research/", label: "Research" },
+  { href: "/about/", label: "About" },
+];
+
+const ES = [
+  { href: "/es/servicios/", label: "Servicios" },
+  { href: "/es/infraestructura-propia/", label: "Infraestructura propia" },
+  { href: "/es/contacto/", label: "Contacto" },
 ];
 
 export default function Navbar() {
-  const pathname = usePathname();
+  const pathname = usePathname() || "/";
   const [open, setOpen] = useState(false);
+  const spanish = pathname.startsWith("/es");
+  const items = spanish ? ES : EN;
+  const isActive = (href: string) => pathname === href || pathname.startsWith(href);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-panel-border bg-background/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-ground/95 text-white backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
-        <Link href="/" className="flex items-center gap-3 shrink-0" onClick={() => setOpen(false)}>
-          <Image src="/images/logo.png" alt="Sage Force emblem" width={38} height={38} className="rounded-full" priority />
-          <span className="flex flex-col leading-tight">
-            <span className="font-display text-lg font-semibold tracking-tight">Dan Sage Khan</span>
-            <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">Sage Force // Personal Dossier</span>
-          </span>
+        <Link href={spanish ? "/es/" : "/"} className="flex shrink-0 items-center gap-3" onClick={() => setOpen(false)}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/brand/horse-light.png" alt="" width={40} height={30} className="h-8 w-auto" />
+          <span className="display text-xl tracking-wide">Sage Khan</span>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-1 font-mono text-xs uppercase tracking-wide">
-          {LINKS.map((link) => {
-            const active = pathname === link.href;
-            return (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={`rounded px-3 py-2 transition-colors ${
-                  active
-                    ? "bg-signal text-white"
-                    : "text-foreground/80 hover:bg-mint hover:text-ink dark:hover:bg-pine-2"
-                }`}
-              >
-                {link.label}
-              </Link>
-            );
-          })}
+        <nav aria-label="Main" className="hidden items-center gap-1 text-sm font-medium lg:flex">
+          {items.map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              className={`rounded-md px-3 py-2 transition-colors ${
+                isActive(l.href) ? "text-line" : "text-white/85 hover:text-white"
+              }`}
+            >
+              {l.label}
+            </Link>
+          ))}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-2">
+        <div className="hidden items-center gap-2 lg:flex">
+          <Link
+            href={spanish ? "/" : "/es/"}
+            className="rounded-md px-2 py-2 text-xs font-semibold text-white/70 hover:text-white"
+            lang={spanish ? "en" : "es"}
+          >
+            {spanish ? "EN" : "ES"}
+          </Link>
           <ThemeToggle />
+          <a
+            href={site.calendly}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-md bg-line px-4 py-2 text-sm font-semibold text-caption transition-colors hover:bg-white"
+          >
+            {spanish ? "Reservar llamada" : "Book a call"}
+          </a>
         </div>
 
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-1 lg:hidden">
           <ThemeToggle />
           <button
+            type="button"
             aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
-            className="rounded p-2 hover:bg-mint dark:hover:bg-pine-2"
+            className="rounded-md p-2 hover:bg-white/10"
           >
             {open ? <X size={22} /> : <Menu size={22} />}
           </button>
@@ -68,19 +86,28 @@ export default function Navbar() {
       </div>
 
       {open && (
-        <nav className="lg:hidden border-t border-panel-border bg-background px-5 py-3 flex flex-col gap-1 font-mono text-sm uppercase tracking-wide">
-          {LINKS.map((link) => (
+        <nav aria-label="Main" className="flex flex-col gap-1 border-t border-white/10 px-5 py-3 lg:hidden">
+          {items.map((l) => (
             <Link
-              key={link.href}
-              href={link.href}
+              key={l.href}
+              href={l.href}
               onClick={() => setOpen(false)}
-              className={`rounded px-3 py-2 ${
-                pathname === link.href ? "bg-signal text-white" : "hover:bg-mint dark:hover:bg-pine-2"
-              }`}
+              className={`rounded-md px-3 py-2 ${isActive(l.href) ? "text-line" : "text-white/90"}`}
             >
-              {link.label}
+              {l.label}
             </Link>
           ))}
+          <Link href={spanish ? "/" : "/es/"} onClick={() => setOpen(false)} className="rounded-md px-3 py-2 text-white/70">
+            {spanish ? "English" : "Espa\u00f1ol"}
+          </Link>
+          <a
+            href={site.calendly}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-2 rounded-md bg-line px-4 py-2 text-center font-semibold text-caption"
+          >
+            {spanish ? "Reservar llamada" : "Book a call"}
+          </a>
         </nav>
       )}
     </header>

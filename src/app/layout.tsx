@@ -1,52 +1,78 @@
-import type { Metadata } from "next";
-import { Fraunces, Inter, JetBrains_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
+import { Montserrat } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { site, links } from "@/data/site";
 import "./globals.css";
 
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
-  subsets: ["latin"],
-  axes: ["opsz", "SOFT", "WONK"],
+// Antonio is the lettering of the SageQuest logo (SIL Open Font License, see src/fonts/Antonio-OFL.txt).
+const antonio = localFont({
+  src: "../fonts/Antonio-wght.ttf",
+  variable: "--font-antonio",
+  weight: "100 700",
+  display: "swap",
 });
 
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains",
-  subsets: ["latin"],
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
+  subsets: ["latin", "latin-ext"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Dan Sage Khan — Marie Curie PhD Scholar, AI & Cybersecurity",
+  metadataBase: new URL(site.url),
+  title: {
+    default: "Sage Khan | AI and Cybersecurity Engineer",
+    template: "%s | Sage Khan",
+  },
   description:
-    "Personal dossier of Dan Sage Khan — Marie Curie PhD Scholar, AI & Cybersecurity researcher, ex-Naval Officer, published author, and founder of Veritas AI DB.",
+    "AI and security systems you can audit, on infrastructure you own. Consulting, training and writing by Sage Khan, AI and Cybersecurity Engineer and MSCA PhD researcher at the Universidad de Granada.",
+  authors: [{ name: site.fullName, url: links.linkedin }],
+  openGraph: {
+    siteName: site.name,
+    type: "website",
+    images: [{ url: "/images/og/default.jpg", width: 1200, height: 630 }],
+  },
+  twitter: { card: "summary_large_image", creator: "@TheSageKhan", images: ["/images/og/default.jpg"] },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  themeColor: "#103945",
+};
+
+const personLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Muhammad Danyal Khan",
+  alternateName: "Sage Khan",
+  jobTitle: "AI and Cybersecurity Engineer",
+  url: site.url,
+  image: `${site.url}/images/headshot.webp`,
+  affiliation: { "@type": "CollegeOrUniversity", name: "Universidad de Granada", url: links.ugr },
+  sameAs: [links.linkedin, links.github, links.orcid, links.youtube, links.substack, links.medium, links.x],
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      className={`${fraunces.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
-    >
+    <html lang="en" suppressHydrationWarning className={`${antonio.variable} ${montserrat.variable} h-full antialiased`}>
       <head>
         <script
-          // Avoid flash-of-wrong-theme: apply saved/preferred theme before paint.
+          // Apply the saved or preferred theme before paint, so the page does not flash.
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark')}}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark')}if(location.pathname.indexOf('/es')===0){document.documentElement.lang='es'}}catch(e){}})();`,
           }}
         />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
       </head>
-      <body className="min-h-full flex flex-col bg-background text-foreground">
+      <body className="flex min-h-full flex-col bg-background text-foreground">
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-caption">
+          Skip to content
+        </a>
         <Navbar />
-        <main className="flex-1">{children}</main>
+        <main id="main" className="flex-1">
+          {children}
+        </main>
         <Footer />
       </body>
     </html>
