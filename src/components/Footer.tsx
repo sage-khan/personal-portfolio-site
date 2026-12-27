@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { links, site, social } from "@/data/site";
+import { asset } from "@/lib/asset";
 
 const groups = [
   {
@@ -43,7 +44,7 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/brand/sagequest-strip.png" alt="The SageQuest" width={220} height={75} className="h-14 w-auto" />
+            <img src={asset("/images/brand/sagequest-strip.png")} alt="The SageQuest" width={220} height={75} className="h-14 w-auto" />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/80">
               {site.role}. Marie Sk&#322;odowska-Curie PhD researcher on{" "}
               <a href={links.intelliwind} className="text-line hover:underline" target="_blank" rel="noreferrer">
@@ -67,7 +68,7 @@ export default function Footer() {
                   className="rounded-md p-1.5 opacity-80 transition-opacity hover:bg-white/10 hover:opacity-100"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`/images/icons/${s.key}.png`} alt="" width={20} height={20} className="h-5 w-5" />
+                  <img src={asset(`/images/icons/${s.key}.png`)} alt="" width={20} height={20} className="h-5 w-5" />
                 </a>
               ))}
             </div>

@@ -2,6 +2,7 @@ import { ButtonLink, Card, CtaBand, GroundButton, PageHeader, Section, TextLink 
 import { languages, timeline } from "@/data/work";
 import { links, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
+import { asset } from "@/lib/asset";
 
 export const metadata = pageMeta({
   title: "About",
@@ -65,7 +66,7 @@ export default function About() {
           <div className="space-y-6">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/portrait-bw.webp"
+              src={asset("/images/portrait-bw.webp")}
               alt="Black and white portrait of Sage Khan"
               width={832}
               height={1000}

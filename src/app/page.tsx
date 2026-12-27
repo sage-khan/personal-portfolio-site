@@ -7,6 +7,7 @@ import { links, site } from "@/data/site";
 import { featuredOutlets } from "@/data/media";
 import { pkg, formatPrice } from "@/data/packages";
 import { pageMeta } from "@/lib/meta";
+import { asset } from "@/lib/asset";
 
 export const metadata = {
   ...pageMeta({
@@ -81,7 +82,7 @@ export default function Home() {
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/hero-portrait.webp"
+            src={asset("/images/hero-portrait.webp")}
             alt="Sage Khan in a black blazer, mid-explanation"
             width={853}
             height={1100}
@@ -150,7 +151,7 @@ export default function Home() {
         <div className="grid items-center gap-10 md:grid-cols-[1fr_1.2fr]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/research-offshore.webp"
+            src={asset("/images/research-offshore.webp")}
             alt="Offshore wind turbines seen from a plane over Denmark"
             width={1400}
             height={788}
@@ -201,7 +202,7 @@ export default function Home() {
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/speaking-podium.webp"
+            src={asset("/images/speaking-podium.webp")}
             alt="Sage Khan speaking at a podium"
             width={1400}
             height={891}

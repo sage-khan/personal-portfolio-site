@@ -4,6 +4,7 @@ import { ButtonLink, Card, CtaBand, GroundButton, Section, TextLink } from "@/co
 import { StackDiagram } from "@/components/Diagrams";
 import { links, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
+import { asset } from "@/lib/asset";
 
 export const metadata = {
   ...pageMeta({
@@ -69,7 +70,7 @@ export default function InicioEs() {
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/hero-portrait.webp"
+            src={asset("/images/hero-portrait.webp")}
             alt="Sage Khan con americana negra, explicando"
             width={853}
             height={1100}

@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import ThemeToggle from "@/components/ThemeToggle";
 import { site } from "@/data/site";
+import { asset } from "@/lib/asset";
 
 const EN = [
   { href: "/work-with-me/", label: "Work with me" },
@@ -34,7 +35,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
         <Link href={spanish ? "/es/" : "/"} className="flex shrink-0 items-center gap-3" onClick={() => setOpen(false)}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/brand/horse-light.png" alt="" width={40} height={30} className="h-8 w-auto" />
+          <img src={asset("/images/brand/horse-light.png")} alt="" width={40} height={30} className="h-8 w-auto" />
           <span className="display text-xl tracking-wide">Sage Khan</span>
         </Link>
 

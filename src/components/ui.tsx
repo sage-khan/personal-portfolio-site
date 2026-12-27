@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { site } from "@/data/site";
+import { asset } from "@/lib/asset";
 
 type Tone = "primary" | "secondary" | "ghost-light";
 
@@ -137,7 +138,7 @@ export function PageHeader({
         {image && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={image.src}
+            src={asset(image.src)}
             alt={image.alt}
             className="hidden w-full max-w-sm justify-self-end rounded-lg border-4 border-line/60 object-cover md:block"
           />
