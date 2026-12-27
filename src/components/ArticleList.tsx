@@ -33,7 +33,11 @@ export default async function ArticleList({
   compact?: boolean;
   source?: FeedItem["source"];
 }) {
-  const all = (await loadArticles()).filter((a) => !source || a.source === source);
+  const loaded = await loadArticles();
+  // Substack refuses some build machines (GitHub's runners among them). When the asked-for source is missing,
+  // show the latest essays from the other feed, which carries the same pieces, rather than an empty block.
+  const bySource = loaded.filter((a) => !source || a.source === source);
+  const all = bySource.length > 0 ? bySource : loaded;
   // The same essay often appears on both Substack and Medium; keep the first copy of each title.
   const seen = new Set<string>();
   const items = all.filter((a) => {
