@@ -129,45 +129,18 @@ export const courses: { title: string; who: string; status: string; text: string
     text: "Tracing transactions, attributing wallets and investigating smart-contract exploits with open-source tools and public chain data.",
   },
   {
+    title: "Build Enterprise Private Blockchain Apps with Hyperledger Besu",
+    who: "EC-Council Learning",
+    status: "In production",
+    text: "A permissioned Ethereum network on Besu with QBFT consensus, privacy groups, smart contracts, hardening and monitoring, ending in a supply-chain provenance network.",
+  },
+  {
     title: "Learn Linux with Rahim Ali",
     who: "SageQuest, free",
     status: "Free",
     text: "Linux from the first command upwards, from the classes of my late mentor Rahim Ali. Lesson notes and labs are on GitHub; videos go up on the SageQuest channel.",
     url: links.linuxCourse,
     cta: "Open the course",
-  },
-];
-
-export const trainingCourses: { title: string; format: string; text: string; topics: string[] }[] = [
-  {
-    title: "Grounded AI for Project Managers",
-    format: "Two-day accelerator or six-week bootcamp",
-    text: "For project and programme managers who want AI to help with planning, reporting and risk without handing over their judgement. The two-day version ran its first cohort in November 2026.",
-    topics: ["Where AI helps a project and where it misleads", "Prompting with your own documents", "Checking AI output before it reaches a client", "Data protection rules for project teams"],
-  },
-  {
-    title: "Evidence First: incident response and digital forensics",
-    format: "One day to five days, or a one-month bootcamp",
-    text: "Linux-first and built on open-source tools. From the first 24 hours of an incident to a full forensic examination, with AI agents used carefully as helpers.",
-    topics: ["The first 24 hours", "Evidence handling (ISO/IEC 27037)", "Linux forensics", "Writing a report that holds up"],
-  },
-  {
-    title: "Private AI on your own servers",
-    format: "One or two days",
-    text: "For IT teams that want to run language models and document search in-house. Hardware sizing, serving, access control and evaluation.",
-    topics: ["Choosing a model for your hardware", "Ollama and vLLM", "Search over your documents with citations", "Measuring answer quality"],
-  },
-  {
-    title: "ISO 27001 and supplier risk in practice",
-    format: "One or two days",
-    text: "How to build an information security management system that people use, and how to assess suppliers, including AI vendors.",
-    topics: ["Risk assessment and the Statement of Applicability", "Internal audit", "Third-party and AI vendor risk", "Evidence for the certification body"],
-  },
-  {
-    title: "Auditing AI systems",
-    format: "One or two days",
-    text: "Built on my EC-Council course. How to test an AI system for bias, drift and failure, and what the EU AI Act expects.",
-    topics: ["Audit planning for AI", "Bias and fairness tests", "Explainability", "EU AI Act duties"],
   },
 ];
 

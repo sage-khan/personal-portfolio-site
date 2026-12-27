@@ -4,14 +4,15 @@ export const site = {
   name: "Sage Khan",
   fullName: "Muhammad Danyal \u201cSage\u201d Khan",
   role: "AI and Cybersecurity Engineer",
-  // TODO(Dan): confirm the domain before launch. Used for canonical links, the sitemap and Open Graph cards.
-  url: "https://sagekhan.com",
+  // Public address, used for canonical links, the sitemap and Open Graph cards. No trailing slash.
+  // GitHub Pages is the default. A build for Cloudflare Pages or a custom domain sets SITE_URL (see DEPLOY.md).
+  url: process.env.SITE_URL || "https://sage-khan.github.io/personal-portfolio-site",
   email: "sagekhanofficial@gmail.com",
   calendly: "https://calendly.com/sagekhan",
   location: "Granada, Spain",
 
-  // PRICES. Off until Dan approves them. Set to true to show the "from" prices stored in src/data/packages.ts.
-  showPrices: false,
+  // PRICES. Approved by Dan on 2026-12-27. Shows the "from" prices in src/data/packages.ts and src/data/training.ts.
+  showPrices: true,
   priceNote: "Prices exclude VAT. Fixed prices are agreed in writing before work starts.",
 
   // Patreon. TODO(Dan): put the page URL here and set live to true once the Patreon page is published.

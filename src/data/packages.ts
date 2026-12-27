@@ -1,8 +1,9 @@
-// Service packages. "from" prices are shown only when site.showPrices is true (src/data/site.ts).
-// Prices stay out of this public repo until Dan approves them; the proposed ones are in his private notes.
+// Service packages. "from" prices are shown when site.showPrices is true (src/data/site.ts).
+// Each "from" is the lower end of the package, approved by Dan on 2026-12-27. The final price is agreed in writing.
 // All amounts exclude VAT. Currency codes only, never symbols.
 
-export type Price = { eur: number; usd?: number; unit?: string };
+// unit and unitEs follow the amount, in English and in Spanish ("a day for the group", "al día para el grupo").
+export type Price = { eur: number; usd?: number; unit?: string; unitEs?: string };
 
 export type Package = {
   id: string;
@@ -34,7 +35,7 @@ export const groups: { id: GroupId; title: string; intro: string }[] = [
   {
     id: "training",
     title: "Training",
-    intro: "Corporate courses with labs, delivered on site or online. Sold per day for the group.",
+    intro: "Corporate courses with labs, delivered on site or online. Sold per day for the group. The full catalogue is on the training page.",
   },
   {
     id: "advice",
@@ -69,7 +70,7 @@ export const packages: Package[] = [
       "A 90-day plan and a two-hour workshop with your management team",
     ],
     length: "2 to 3 weeks",
-    from: null,
+    from: { eur: 4500, usd: 6000 },
     ask: "book",
     page: "/work-with-me/sovereign-stack",
   },
@@ -86,7 +87,7 @@ export const packages: Package[] = [
       "Optional private AI module",
     ],
     length: "4 to 8 weeks",
-    from: null,
+    from: { eur: 12000, usd: 15000 },
     ask: "proposal",
     page: "/work-with-me/sovereign-stack",
   },
@@ -103,7 +104,7 @@ export const packages: Package[] = [
       "A cost sheet and a runbook",
     ],
     length: "3 to 4 weeks",
-    from: null,
+    from: { eur: 6000, usd: 7500 },
     ask: "book",
     page: "/work-with-me/sovereign-stack",
   },
@@ -118,7 +119,7 @@ export const packages: Package[] = [
       "A monthly report and a fixed number of change hours",
     ],
     length: "Monthly, six-month minimum",
-    from: null,
+    from: { eur: 750, unit: "a month", unitEs: "al mes" },
     ask: "enquiry",
   },
   {
@@ -134,7 +135,7 @@ export const packages: Package[] = [
       "A ranked fix list, with an optional retest",
     ],
     length: "1 to 3 weeks",
-    from: null,
+    from: { eur: 3500, usd: 4500 },
     ask: "book",
     page: "/work-with-me/ai-security-review",
   },
@@ -149,7 +150,7 @@ export const packages: Package[] = [
       "A ranked plan with effort for each step",
     ],
     length: "About 1 week",
-    from: null,
+    from: { eur: 2500, usd: 3000 },
     ask: "book",
     page: "/work-with-me/iso-27001",
   },
@@ -164,7 +165,7 @@ export const packages: Package[] = [
       "An internal audit and an evidence pack for the certification body",
     ],
     length: "3 to 6 months, part-time",
-    from: null,
+    from: { eur: 7000 },
     ask: "proposal",
     page: "/work-with-me/iso-27001",
   },
@@ -180,7 +181,7 @@ export const packages: Package[] = [
       "A review process and a board briefing",
     ],
     length: "2 to 3 weeks",
-    from: null,
+    from: { eur: 4000, usd: 5000 },
     ask: "book",
   },
   {
@@ -190,7 +191,7 @@ export const packages: Package[] = [
     forWho: "Groups of up to 15. Courses on AI for project managers, incident response and forensics, private AI, and ISO 27001 in practice.",
     includes: ["Live delivery on site or online", "Workbook and hands-on labs", "Certificate of attendance"],
     length: "Per day; online half days possible",
-    from: null,
+    from: { eur: 1500, unit: "a day for the group", unitEs: "al día para el grupo" },
     ask: "proposal",
     page: "/training",
   },
@@ -201,7 +202,7 @@ export const packages: Package[] = [
     forWho: "Boards and leadership teams that need a clear view of AI and security risk.",
     includes: ["Two to three hours, built around your sector and your systems", "A short written summary afterwards"],
     length: "Half a day",
-    from: null,
+    from: { eur: 1200, usd: 1500 },
     ask: "enquiry",
     page: "/training",
   },
@@ -212,7 +213,7 @@ export const packages: Package[] = [
     forWho: "Training firms and in-house academies that need a course built for them.",
     includes: ["Outline, slides, labs and assessments", "Recorded video lessons with quizzes, if needed"],
     length: "Quoted per finished hour",
-    from: null,
+    from: { eur: 3000, unit: "per finished hour of material", unitEs: "por hora de material terminado" },
     ask: "proposal",
     page: "/training",
   },
@@ -227,7 +228,7 @@ export const packages: Package[] = [
       "A one-page note with next steps within two working days",
     ],
     length: "60 minutes",
-    from: null,
+    from: { eur: 150, usd: 175 },
     ask: "book",
   },
   {
@@ -237,7 +238,7 @@ export const packages: Package[] = [
     forWho: "Founders and leads who want to ask questions as they come up.",
     includes: ["5 or 10 hours, used within three months", "Email and calls, with written answers"],
     length: "Up to 3 months",
-    from: null,
+    from: { eur: 450, usd: 525, unit: "for 5 hours", unitEs: "por 5 horas" },
     ask: "enquiry",
   },
   {
@@ -247,7 +248,7 @@ export const packages: Package[] = [
     forWho: "Companies and publications that want a sourced piece on AI, security or open source.",
     includes: ["1,500 to 2,500 words with sources", "Diagrams where they help", "Two rounds of edits; bylined or ghostwritten"],
     length: "Per article",
-    from: null,
+    from: { eur: 600, usd: 700 },
     ask: "enquiry",
   },
   {
@@ -257,7 +258,7 @@ export const packages: Package[] = [
     forWho: "Vendors and consultancies that need a long, sourced guide.",
     includes: ["4,000 to 8,000 words", "Diagrams and a review round with your experts"],
     length: "Per paper",
-    from: null,
+    from: { eur: 2500, usd: 3000 },
     ask: "enquiry",
   },
   {
@@ -267,7 +268,7 @@ export const packages: Package[] = [
     forWho: "Conferences, companies and universities.",
     includes: ["A talk built for your audience", "Q&A or a panel seat", "Online or in person"],
     length: "Per talk",
-    from: null,
+    from: { eur: 500, unit: "for an online talk (in person from EUR 1,500 plus travel)", unitEs: "por una charla en línea (presencial desde EUR 1.500 más viaje)" },
     ask: "enquiry",
     page: "/speaking",
   },
@@ -282,7 +283,7 @@ export const packages: Package[] = [
       "Backlog oversight and a monthly report",
     ],
     length: "2 to 8 days a month, three-month minimum",
-    from: null,
+    from: { eur: 1800, usd: 2500, unit: "a month for 2 days", unitEs: "al mes por 2 días" },
     ask: "enquiry",
   },
 ];

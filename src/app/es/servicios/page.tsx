@@ -162,7 +162,7 @@ const grupos: { id: string; titulo: string; intro: string; items: Servicio[] }[]
 function precio(id: string, accion: Servicio["accion"]) {
   const p = pkg(id);
   if (site.showPrices && p.from) {
-    return `Desde EUR ${p.from.eur.toLocaleString("es-ES")}${p.from.unit ? " al día" : ""}, IVA no incluido`;
+    return `Desde EUR ${p.from.eur.toLocaleString("es-ES")}${p.from.unitEs ? ` ${p.from.unitEs}` : ""}, IVA no incluido`;
   }
   if (accion === "propuesta") return "Precio en propuesta escrita";
   return p.from ? "Precio cerrado, acordado antes de empezar" : "Precio a consultar";
