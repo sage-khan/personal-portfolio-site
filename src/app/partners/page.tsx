@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/meta";
 export const metadata = pageMeta({
   title: "For integrators and hosting partners",
   description:
-    "For Nextcloud partners, hardware integrators, hosting firms and MSPs: the private AI, security and compliance layer for your deal, delivered under your contract.",
+    "For Nextcloud partners, hardware integrators, hosting firms and MSPs who need the private AI, security and compliance layer for a deal, delivered under their contract.",
   path: "/partners/",
   og: "partners",
 });

@@ -22,7 +22,7 @@ export default function Speaking() {
         intro={
           <p>
             I speak to conferences, companies and universities about AI, security and open source, in English, Urdu and
-            Spanish. I keep it concrete: real systems, real failures and what to do on Monday.
+            Spanish. I keep it concrete, with real systems, real failures and what to do on Monday.
           </p>
         }
         image={{ src: "/images/speaking-podium.webp", alt: "Sage Khan speaking at a podium" }}

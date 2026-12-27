@@ -123,6 +123,10 @@ def build_brand(brand):
         tile.alpha_composite(h, ((size - h.width) // 2, (size - h.height) // 2))
         tile.convert("RGB").save(path, optimize=True)
         print(path)
+    # favicon.ico for browsers that ask for it before reading the page head
+    fav = os.path.join(ROOT, "src", "app", "favicon.ico")
+    Image.open(os.path.join(ROOT, "src", "app", "icon.png")).save(fav, sizes=[(16, 16), (32, 32), (48, 48)])
+    print(fav)
 
 
 def build_og(brand, montserrat, headshot_src):
