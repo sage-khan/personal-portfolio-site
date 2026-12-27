@@ -71,7 +71,7 @@ export const publications: Publication[] = [
     date: "Oct 2022",
     type: "Thesis",
     abstract:
-      "Master's thesis developing a Hybrid HMM-CNN-TDNN Urdu Speech-to-Text system with Lattice-Free MMI, practically implemented in the CPLC call center and achieving 95% transcription accuracy on noisy telephonic Urdu.",
+      "Master's thesis developing a Hybrid HMM-CNN-TDNN Urdu Speech-to-Text system with Lattice-Free MMI, tested on real call-centre audio and achieving 95% transcription accuracy on noisy telephonic Urdu.",
     links: [{ label: "ResearchGate", url: "https://www.researchgate.net/publication/365349074_Automatic_Speech_Recognition_to_Detect_MaliciousMal-intended_Speech" }],
   },
 ];

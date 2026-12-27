@@ -25,7 +25,7 @@ export const education: Education[] = [
   {
     id: "mscys",
     degree: "Master of Science in Cyber Security",
-    org: "National University of Science & Technology — Pak Navy Engineering College",
+    org: "National University of Sciences and Technology (NUST), Karachi",
     location: "Karachi, Pakistan",
     start: "Sep 2020",
     end: "Oct 2022",
@@ -35,7 +35,7 @@ export const education: Education[] = [
   {
     id: "bsmis",
     degree: "Bachelor of Science in Management Information Systems",
-    org: "National University of Science & Technology — Pak Navy Engineering College",
+    org: "National University of Sciences and Technology (NUST), Karachi",
     location: "Karachi, Pakistan",
     start: "Jan 2012",
     end: "Dec 2018",

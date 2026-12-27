@@ -20,7 +20,6 @@ export default function Footer() {
           <p className="text-tide-2 mb-3">Dossier</p>
           <ul className="space-y-2 text-mint-2/90 normal-case font-sans text-sm">
             <li><Link href="/about" className="hover:text-tide-2">About</Link></li>
-            <li><Link href="/service-record" className="hover:text-tide-2">Service Record</Link></li>
             <li><Link href="/projects" className="hover:text-tide-2">Projects</Link></li>
             <li><Link href="/books" className="hover:text-tide-2">Books</Link></li>
             <li><Link href="/blog" className="hover:text-tide-2">Blog</Link></li>

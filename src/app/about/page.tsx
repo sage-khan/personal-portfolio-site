@@ -35,7 +35,7 @@ export default function AboutPage() {
         <Card>
           <p className="text-sm">
             Based in Granada, Spain as a Marie Skłodowska-Curie PhD Scholar, having relocated from Karachi,
-            Pakistan after 13 years in the Pakistan Navy. Fluent across a working set of seven languages —
+            Pakistan after more than a decade of service in the Navy, in the cyber and maritime domain. Fluent across a working set of seven languages —
             the product of a Navy career, a research life across Europe, and a genuine polyglot streak.
           </p>
           <p className="mt-3 font-mono text-xs uppercase tracking-wide text-signal">

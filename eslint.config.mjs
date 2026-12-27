@@ -12,9 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
-    // Standalone microservices — separate Node/CommonJS codebases, not
+    // Old server code kept for reference only (see legacy/README.md), not
     // part of the Next.js app this config targets.
-    "services/**",
+    "legacy/**",
   ]),
 ]);
 

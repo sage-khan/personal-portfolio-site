@@ -1,16 +1,11 @@
 import type { NextConfig } from "next";
 
+// Fully static export: `npm run build` writes plain HTML, CSS and JS to `out/`,
+// which any static host can serve (Cloudflare Pages is the target, see DEPLOY.md).
 const nextConfig: NextConfig = {
-  output: "standalone",
-  async rewrites() {
-    // Lets `npm run dev` talk to a contact-api running outside of the gateway
-    // (e.g. `docker compose up contact-api`) without needing the Nginx gateway.
-    // In production behind the gateway this rewrite is unused — the gateway
-    // already routes /api/* to contact-api at the network edge.
-    const contactApiUrl = process.env.CONTACT_API_URL;
-    if (!contactApiUrl) return [];
-    return [{ source: "/api/:path*", destination: `${contactApiUrl}/:path*` }];
-  },
+  output: "export",
+  trailingSlash: true,
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

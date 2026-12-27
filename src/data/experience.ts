@@ -136,7 +136,7 @@ export const experience: Experience[] = [
   {
     id: "cplc",
     role: "AI-ASR Engineer (Volunteer Member)",
-    org: "Citizen Police Liaison Committee (CPLC)",
+    org: "A public-safety call centre",
     location: "Part-Time",
     start: "Oct 2021",
     end: "Dec 2022",
@@ -149,10 +149,9 @@ export const experience: Experience[] = [
   },
   {
     id: "pak-navy",
-    role: "Lieutenant Commander",
-    org: "Pakistan Navy",
-    orgUrl: "https://www.paknavy.gov.pk/",
-    location: "Pakistan",
+    role: "Naval Officer, Cyber and Information Warfare",
+    org: "The Navy",
+    location: "At sea and ashore",
     start: "Jan 2012",
     end: "May 2025",
     type: "Military",
@@ -368,7 +367,7 @@ export const teachingRoles: TeachingRole[] = [
     start: "Sep 2020",
     end: "Dec 2022",
     bullets: [
-      "Appointed by the Pakistan Navy to train newly commissioned naval officers in academic and technical disciplines.",
+      "Appointed to train newly commissioned naval officers in academic and technical disciplines.",
       "Designed and established cybersecurity laboratories; contributed to Cyber Warfare and AI doctrine development.",
       "Taught postgraduate courses in Digital Forensics, Ethical Hacking, and Information Security Governance.",
     ],

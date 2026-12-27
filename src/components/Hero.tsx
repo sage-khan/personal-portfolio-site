@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { profile } from "@/data/profile";
 
 export default function Hero() {
@@ -42,14 +42,6 @@ export default function Hero() {
               >
                 Reach the Bridge
               </Link>
-              <a
-                href="/resume.pdf"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded border border-panel-border px-5 py-3 font-mono text-sm uppercase tracking-wide hover:bg-mint dark:hover:bg-pine-2"
-              >
-                <Download size={16} /> Resume
-              </a>
             </div>
           </div>
 

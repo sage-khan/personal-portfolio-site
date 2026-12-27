@@ -107,7 +107,7 @@ export const mediaAppearances: MediaAppearance[] = [
   {
     id: "cyber-kids",
     title: "Cyber Security for Kids",
-    outlet: "Pakistan Navy",
+    outlet: "Online session for families",
     date: "20 Feb 2024",
     type: "Workshop",
     summary: "Delivered an online session on cybersecurity awareness tailored for children and parents.",

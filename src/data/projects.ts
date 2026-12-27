@@ -132,9 +132,9 @@ export const projects: Project[] = [
     name: "Speech-to-Text for Urdu (Hybrid HMM-DNN)",
     tagline: "95% accuracy Urdu ASR on noisy telephonic audio",
     description:
-      "A Hybrid HMM-DNN Speech-to-Text system trained from scratch on a customized dataset as part of Dan's Master's thesis, practically deployed inside the CPLC call center. Automated the full pipeline with Linux services, cron jobs and Bash, using Kaldi, DeepSpeech and Vosk — achieving 95% transcription accuracy on noisy, code-switched Urdu.",
+      "A Hybrid HMM-DNN Speech-to-Text system trained from scratch on a customized dataset as part of Dan's Master's thesis, tested on real call-centre audio. Automated the full pipeline with Linux services, cron jobs and Bash, using Kaldi, DeepSpeech and Vosk — achieving 95% transcription accuracy on noisy, code-switched Urdu.",
     tech: ["Bash", "Python", "Perl", "C++", "Kaldi", "DeepSpeech", "Vosk"],
-    status: "Oct 2021 – Dec 2022 · deployed in production (CPLC)",
+    status: "Oct 2021 – Dec 2022 · tested on call-centre audio",
     category: "Independent Project",
     links: [{ label: "GitHub", url: "https://github.com/sage-khan/code-switched-noisy-urdu-asr" }],
   },

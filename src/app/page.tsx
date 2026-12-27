@@ -13,7 +13,6 @@ import { experience } from "@/data/experience";
 
 const dossier = [
   { href: "/about", entry: "01", title: "About", desc: "The full journey — Navy, PhD, and everything between." },
-  { href: "/service-record", entry: "02", title: "Service Record", desc: "Employment, teaching, education, certifications & awards." },
   { href: "/projects", entry: "03", title: "Projects", desc: "Veritas AI DB, CogTwins, CodeGuardian, Ascon & more." },
   { href: "/books", entry: "04", title: "Books", desc: "Warrior | Philosopher, Open for Business, AEON & more." },
   { href: "/blog", entry: "05", title: "Blog", desc: "60+ articles on AI, cybersecurity, Pakistan & philosophy." },
@@ -28,7 +27,7 @@ export default function Home() {
       <Hero />
       <StatStrip
         stats={[
-          { label: "Years of Service", value: "13+" },
+          { label: "Books", value: "2" },
           { label: "Languages Spoken", value: "7" },
           { label: "Published Books", value: "2" },
           { label: "Articles Written", value: "60+" },
