@@ -36,6 +36,15 @@ terms say Pages is not meant for a site run mainly as an online business or for 
 takes no payments and works as a portfolio and price list, but move to Cloudflare Pages once there is paid work
 through it.
 
+## Cloudflare Pages (live since 28 Dec 2026)
+
+Project `sagekhan` on Dan's Cloudflare account, live at https://sagekhan.pages.dev/. It was made by Direct Upload: the
+site was built with `SITE_URL=https://sagekhan.pages.dev` and no `BASE_PATH`, and `out/` was uploaded as a zip in the
+dashboard. A Direct Upload project does not rebuild on a push. To update it, either upload a new build the same way
+(Workers & Pages, sagekhan, Create deployment), or run `npx wrangler pages deploy out --project-name sagekhan` after a
+`wrangler login`. A Git-connected project, made with the steps below, rebuilds on every push but needs a new name
+(Direct Upload projects cannot be switched to Git).
+
 ## Cloudflare Pages, first time
 
 1. Sign in at https://dash.cloudflare.com, then go to Workers & Pages, Create, Pages, Connect to Git.
