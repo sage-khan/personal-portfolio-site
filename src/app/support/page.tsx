@@ -12,9 +12,9 @@ export const metadata = pageMeta({
 
 // Patreon tiers as planned. The monthly amounts are shown only when site.showPrices is true.
 const tiers = [
-  { name: "Supporter", eur: 3, gets: ["Early access to new videos", "Your name in the credits"] },
-  { name: "Inner circle", eur: 7, gets: ["Everything above", "A monthly live Q&A", "Behind-the-scenes notes on research and writing"] },
-  { name: "Small group", eur: 15, gets: ["Everything above", "A small-group session every quarter", "Discounts on courses"] },
+  { name: "Reader", eur: 5, gets: ["Every paid article as it goes out", "Uncut recordings, slides and notes", "Videos 48 hours early", "The members' chat"] },
+  { name: "Sitting", eur: 15, gets: ["Everything in Reader", "The weekly live sitting and its replays", "One question of yours answered each month"] },
+  { name: "Circle", eur: 60, gets: ["Everything in Sitting", "A monthly small-group call, ten members at most", "A written review of one piece of your work each month"] },
 ];
 
 export default function Support() {
