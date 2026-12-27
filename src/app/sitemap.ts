@@ -15,6 +15,7 @@ const paths = [
   "/writing/",
   "/books/",
   "/podcast/",
+  "/podcast/apply/",
   "/research/",
   "/open-source/",
   "/about/",
