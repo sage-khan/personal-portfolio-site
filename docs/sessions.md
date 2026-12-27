@@ -2,6 +2,12 @@
 
 Standing rules (Dan, 2026-12-04): keep sessions, memory and TODO up to date; write Dan's words shortened and without swearing; edit logs before anything goes public; save every source in this repo's `references/` before reading it.
 
+## 2026-12-27 (site rework after Dan's review)
+
+- Asked (shortened): no recent photos; a serious suit photo on home, a writing or laptop photo on Writing, a better photoshoot photo on Research; About rewritten in his own framing with achievement cards instead of a timeline and no languages; a catchier role line; short punchy headings everywhere; part of the CDF DataOps Initiative and AI SIG, not leading it; plain link names (IntelliWind EU, UGR, ORCID); platform icons instead of wordy buttons; SageQuest on home and about; podcast tagline "Exploring and understanding the digital and physical world"; a guest application page modelled on what the TBT podcast pages do; contact to the SageQuest inbox; a DESIGN.md.
+- Done: new photos from the 2021 studio shoot and older pictures; About, Research, Writing, Podcast, Contact rewritten; new `/podcast/apply/`; headings and buttons shortened on every page, Spanish pages included; SVG platform icons (Simple Icons, CC0) in headers, closing band and footer; contact email and every mailto now go to the SageQuest inbox; feed summaries decode numeric entities; Open Graph cards redone; `DESIGN.md` added.
+- Open: guest terms page, photo review by Dan, header photos on phones (see TODO).
+
 ## 2026-12-04 (file started)
 
 - State on 2026-12-04: branch `main`, 2 uncommitted or untracked paths, 2 behind and 0 ahead of the remote (last fetched state).
