@@ -63,3 +63,12 @@ Installed globally in `~/.claude/skills`, so they work in this repo too:
 - `/awesome-design-md`: before any UI, page or dashboard work, read this repo's `DESIGN.md` (write one from the skill first if
   there is none), borrow rules from the reference systems, never a company's identity, and check by screenshots.
 - `/watch`: watch a YouTube video or a local film (frames plus captions, read locally).
+
+## Coding and video skills (Dan, 2026-12-27)
+
+- **ponytail** (DietrichGebert/ponytail): write the least code that does the job; `/ponytail-review` before a commit. JetBrains measured about 15 % less code and 10 % lower cost on real tasks.
+- **Matt Pocock skills** (mattpocock/skills): engineering skills (diagnosing bugs, TDD, planning, PRDs); run `/setup-matt-pocock-skills` once per repo.
+- **skill-inspector** with the `skillspector` CLI (NVIDIA): scan any new skill before installing it (`skillspector scan <dir> --no-llm`).
+- **watch**: watch a YouTube video or a local film (frames plus transcript) before writing about it or cutting it.
+
+The first two are enabled for this repo in `.claude/settings.json`; all four are installed for the user on the laptop.
