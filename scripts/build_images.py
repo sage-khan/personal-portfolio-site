@@ -13,22 +13,26 @@ under 400 KB. Run from the repo root:
 """
 import argparse
 import os
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "public", "images")
 
 # name in public/images -> (source file, crop box as fractions (l, t, r, b), max long side)
 PHOTOS = {
-    "hero-portrait": ("2021-04-xx-studio-blazer-gesture-01.jpg", (0.0, 0.0, 1.0, 0.86), 1100),
+    # Dan's choice of 2026-12-27: photoshoot and older pictures only, no recent photos, no wind-farm shots.
+    "hero-portrait": ("2021-04-05-studio-suit-to-camera-IMG_0858.jpg", (0.03, 0.02, 0.97, 0.80), 1100),
     "headshot": ("2021-04-05-studio-smiling-headshot-01.jpg", (0.34, 0.0, 0.94, 0.9), 800),
-    "headshot-white": ("2021-04-05-studio-headshot-white-tee-01.jpg", (0.12, 0.0, 0.88, 0.89), 800),
+    "headshot-white": ("2021-04-05-studio-linkedin-portrait-white-tee-cv.jpg", (0.16, 0.0, 0.84, 1.0), 900),
     "portrait-bw": ("xxxx-xx-bw-portrait-01.jpg", (0.0, 0.08, 1.0, 0.86), 1000),
     "arms-wide": ("2021-04-xx-studio-arms-wide-01.jpg", (0.0, 0.0, 0.88, 1.0), 1400),
     "speaking-podium": ("2015-11-12-muninp-ii-podium-02.jpg", (0.05, 0.0, 0.95, 0.86), 1400),
     "teaching-lectern": ("2015-xx-bahria-college-counselling-session-01.jpg", (0.0, 0.0, 1.0, 1.0), 1400),
-    "research-turbine": ("2025-09-23-dtu-wind-turbine-selfie-01.jpg", (0.0, 0.12, 1.0, 0.86), 1100),
-    "research-offshore": ("2025-09-14-flight-offshore-wind-farm-01.jpg", (0.0, 0.0, 1.0, 1.0), 1400),
+    "naval-dress": ("2018-07-20-portsmouth-museum-ship-uniform-01.jpg", (0.31, 0.30, 0.72, 0.97), 900),
+    "research-thinking": ("2021-04-05-studio-thinking-IMG_0927-2.jpg", (0.38, 0.0, 0.90, 0.92), 1100),
+    "looking-up": ("2021-04-05-studio-long-coat-looking-up-IMG_0945-2.jpg", (0.0, 0.04, 1.0, 0.66), 1400),
+    "looking-back": ("2021-04-05-studio-long-coat-looking-back-IMG_0940-2.jpg", (0.06, 0.20, 1.0, 0.90), 1100),
+    "writing-laptop": ("2015-xx-laptop-whiteboard-11173413.jpg", (0.0, 0.0, 1.0, 0.94), 960),
 }
 
 GROUND = [(16, 57, 69), (22, 62, 67), (17, 48, 52)]  # #103945 #163E43 #113034
@@ -38,7 +42,7 @@ SOFT = (216, 216, 216)
 
 # Open Graph cards: file -> (kicker, title lines)
 OG = {
-    "default": ("AI and Cybersecurity Engineer", ["AI and security", "you can audit,", "on infrastructure you own"]),
+    "default": ("AI & CyS Professional", ["AI and security", "you can audit,", "on infrastructure you own"]),
     "work-with-me": ("Work with me", ["Packages for", "AI, security", "and private infrastructure"]),
     "sovereign-stack": ("Sovereign stack", ["Run the company", "on open source.", "Keep data and AI at home."]),
     "ai-security-review": ("AI security review", ["Threat-model your", "agents before", "someone else does"]),
@@ -48,12 +52,12 @@ OG = {
     "speaking": ("Speaking and media", ["Talks, panels", "and interviews"]),
     "writing": ("Writing", ["Essays on AI,", "security and", "open source"]),
     "books": ("Books", ["Open for Business", "and the books", "that follow it"]),
-    "podcast": ("The SageQuest Podcast", ["Technology,", "philosophy and", "the people behind them"]),
+    "podcast": ("The SageQuest Podcast", ["Exploring and", "understanding the digital", "and physical world"]),
     "research": ("Research", ["Secure AI for", "autonomous", "wind farms"]),
-    "open-source": ("Open source", ["Tools I build", "and give away"]),
-    "about": ("About", ["Engineer, researcher,", "author and trainer"]),
+    "open-source": ("Open source", ["Built", "in the open"]),
+    "about": ("About", ["AI & CyS professional,", "researcher, author,", "rhetorician, podcaster"]),
     "support": ("Support", ["Keep the", "free work", "coming"]),
-    "contact": ("Contact", ["One message,", "one place"]),
+    "contact": ("Contact", ["Get in touch"]),
     "partners": ("Partners", ["The private AI", "and security layer", "for your deal"]),
     "thesis": ("The thesis", ["Own your stack.", "Own your data.", "Own your AI."]),
     "es": ("Ingeniero de IA y ciberseguridad", ["IA y seguridad", "auditables, en", "infraestructura propia"]),
@@ -99,7 +103,7 @@ def antonio(brand, size):
 
 def build_photos(photos):
     for name, (src, box, side) in PHOTOS.items():
-        im = Image.open(os.path.join(photos, src))
+        im = ImageOps.exif_transpose(Image.open(os.path.join(photos, src)))
         im.info.pop("exif", None)
         w, h = im.size
         l, t, r, b = box
@@ -169,8 +173,10 @@ if __name__ == "__main__":
     ap.add_argument("--photos", required=True)
     ap.add_argument("--brand", required=True)
     ap.add_argument("--montserrat", required=True)
+    ap.add_argument("--skip-brand", action="store_true", help="leave the logo files and icons as they are")
     a = ap.parse_args()
     os.makedirs(os.path.join(OUT, "brand"), exist_ok=True)
     build_photos(a.photos)
-    build_brand(a.brand)
+    if not a.skip_brand:
+        build_brand(a.brand)
     build_og(a.brand, a.montserrat, os.path.join(a.photos, "2021-04-05-studio-smiling-headshot-01.jpg"))
