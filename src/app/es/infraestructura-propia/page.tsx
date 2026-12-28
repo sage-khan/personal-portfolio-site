@@ -1,4 +1,5 @@
-import { ButtonLink, Card, CtaBand, Faq, GroundButton, PageHeader, Section, TextLink } from "@/components/ui";
+import { ButtonLink, Card, CtaBand, Faq, GroundButton, PageHeader, Section } from "@/components/ui";
+import { ActionCard } from "@/components/ui";
 import { StackDiagram } from "@/components/Diagrams";
 import { links, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
@@ -72,21 +73,19 @@ export default function InfraestructuraPropia() {
       <Section tint kicker="El resultado" title="La infraestructura">
         <div className="grid items-start gap-10 lg:grid-cols-[1.2fr_1fr]">
           <StackDiagram lang="es" />
-          <div className="prose-site">
-            <p>
-              Todo funciona en sus servidores o en un proveedor de la UE que usted elige. El personal inicia sesión una sola
-              vez. Archivos, documentos, chat y contraseñas quedan en herramientas cuyo código se puede leer y cuyos datos se
-              pueden llevar a otro sitio.
-            </p>
-            <p>
-              El módulo de IA local ejecuta un modelo de lenguaje en su propio hardware. Busca en sus documentos, cita la
-              página que usó y respeta los mismos permisos que el servidor de archivos. Nada sale hacia un servicio de IA
-              público.
-            </p>
-            <p>
-              La monitorización, el bastionado y las copias con restauración probada forman parte de la base. Un manual de
-              operación y dos días de formación permiten que su equipo lo mantenga cuando yo me vaya.
-            </p>
+          <div className="grid gap-4">
+            <ActionCard title="En su terreno">
+              En sus servidores o en un proveedor de la UE que usted elige. Un solo inicio de sesión para archivos,
+              documentos, chat y contraseñas, con código que se puede leer y datos que se pueden llevar a otro sitio.
+            </ActionCard>
+            <ActionCard title="IA local">
+              Un modelo de lenguaje en su propio hardware busca en sus documentos, cita la página que usó y respeta los
+              permisos del servidor de archivos. Nada sale hacia un servicio de IA público.
+            </ActionCard>
+            <ActionCard title="En manos de su equipo">
+              Monitorización, bastionado y copias con restauración probada, con un manual de operación y dos días de
+              formación.
+            </ActionCard>
           </div>
         </div>
       </Section>
@@ -104,22 +103,32 @@ export default function InfraestructuraPropia() {
       </Section>
 
       <Section tint kicker="Origen" title="Primero, un libro">
-        <div className="prose-site max-w-3xl">
-          <p>
-            <em>Open for Business</em>, que escribí con mi mentor Rahim Ali para Taylor &amp; Francis, explica cómo una
-            empresa puede funcionar sobre código abierto y dónde ha fallado el control corporativo de proyectos abiertos.{" "}
-            <TextLink href="https://www.taylorfrancis.com/books/mono/10.1201/9781003536314/open-business-muhammad-danyal-khan-rahim-ali">
-              Ver el libro
-            </TextLink>
-            .
-          </p>
-          <p>
-            Para una empresa de externalización de procesos en Pakistán monté un centro de operaciones de seguridad con
-            Wazuh, un modelo de lenguaje sin conexión con búsqueda documental en Ollama, ERPNext, gestión de contraseñas y
-            gestión remota de equipos, todo en sus propias máquinas. Mis herramientas, como{" "}
-            <TextLink href={links.veritas}>Veritas AI DB</TextLink> y <TextLink href={links.farocast}>FaroCast</TextLink>,
-            siguen la misma idea.
-          </p>
+        <div className="grid gap-6 md:grid-cols-3">
+          <ActionCard
+            title="Open for Business"
+            actions={[
+              {
+                label: "Ver el libro",
+                href: "https://www.taylorfrancis.com/books/mono/10.1201/9781003536314/open-business-muhammad-danyal-khan-rahim-ali",
+              },
+            ]}
+          >
+            Escrito con mi mentor Rahim Ali para Taylor &amp; Francis. Explica cómo una empresa puede funcionar sobre código
+            abierto y dónde ha fallado el control corporativo de proyectos abiertos.
+          </ActionCard>
+          <ActionCard title="Externalización de procesos, Pakistán">
+            Un centro de operaciones de seguridad con Wazuh, un modelo de lenguaje sin conexión con búsqueda documental en
+            Ollama, ERPNext, gestión de contraseñas y gestión remota de equipos, todo en sus propias máquinas.
+          </ActionCard>
+          <ActionCard
+            title="Mis herramientas"
+            actions={[
+              { label: "Veritas AI DB", href: links.veritas },
+              { label: "FaroCast", href: links.farocast },
+            ]}
+          >
+            Siguen la misma idea, con los datos en equipos propios.
+          </ActionCard>
         </div>
       </Section>
 
@@ -148,7 +157,7 @@ export default function InfraestructuraPropia() {
 
       <CtaBand
         title="Vea primero sus cifras"
-        text="Una llamada de 20 minutos basta para saber si una evaluación le compensaría."
+        text="Una llamada breve de 20 minutos para repasar juntos sus sistemas y ver qué le aportaría una evaluación."
         primary={{ href: site.calendly, label: "Reservar una llamada" }}
         secondary={{ href: "/es/contacto/", label: "Contacto" }}
       />

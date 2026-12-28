@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import { Card, CtaBand, GroundButton, PageHeader, RoleLine, Section, TextLink } from "@/components/ui";
+import { ArrowRight, BookOpen, Brain, Music, Waves } from "lucide-react";
+import { ActionCard, Card, CtaBand, GroundButton, PageHeader, RoleLine, Section, TextLink } from "@/components/ui";
 import { SocialIcons } from "@/components/Social";
 import { achievements } from "@/data/work";
 import { links, site } from "@/data/site";
@@ -124,13 +124,19 @@ export default function About() {
       </Section>
 
       <Section kicker="Beyond work" title="Off Duty">
-        <div className="max-w-3xl leading-relaxed">
-          <p>
-            Off the clock there is fiction to write, a guitar and a piano to play, and music to produce now and then. The
-            novel <em>Warrior | Philosopher</em>{" "}came out in 2025. For a few years I also taught speed reading, memory
-            techniques and meditation online. History and Stoic philosophy fill the reading list, and swimming and chess
-            fill whatever time is left.
-          </p>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <ActionCard icon={BookOpen} title="Fiction" actions={[{ label: "Books", href: "/books/" }]}>
+            The novel <em>Warrior | Philosopher</em> came out in 2025.
+          </ActionCard>
+          <ActionCard icon={Music} title="Music">
+            A guitar and a piano to play, and music to produce now and then.
+          </ActionCard>
+          <ActionCard icon={Brain} title="Mind">
+            For a few years I taught speed reading, memory techniques and meditation online.
+          </ActionCard>
+          <ActionCard icon={Waves} title="Rest">
+            History and Stoic philosophy on the reading list, then swimming and chess.
+          </ActionCard>
         </div>
       </Section>
 

@@ -25,8 +25,8 @@ export default function WorkWithMe() {
               train their teams to keep it running.
             </p>
             <p className="mt-3">
-              Each package below has a clear scope, a length and a written result. Not sure where to start? A free
-              20-minute call will tell us both.
+              Each package below has a clear scope, a length and a written result. Not sure where to start? Take
+              a quick 20-minute call and we will work it out together.
             </p>
             <p className="mt-3 text-white/70">{site.priceNote}</p>
           </>

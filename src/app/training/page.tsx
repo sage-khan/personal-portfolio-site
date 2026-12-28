@@ -1,9 +1,8 @@
-import { Check } from "lucide-react";
-import { ButtonLink, Card, CtaBand, GroundButton, PageHeader, Section, Tag, TextLink } from "@/components/ui";
+import { ButtonLink, Card, CtaBand, GroundButton, PageHeader, Section, Tag } from "@/components/ui";
 import PackageCard from "@/components/PackageCard";
 import { courses } from "@/data/work";
-import { formatPrice, pkg } from "@/data/packages";
-import { kinds, trainingIn, type TrainingItem } from "@/data/training";
+import { pkg } from "@/data/packages";
+import { kinds, trainingIn, trainingPrice, type TrainingItem } from "@/data/training";
 import { mailto, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
 
@@ -19,48 +18,27 @@ const formats = [
   { title: "On site", text: "At your office, for groups of up to 15 unless a course says otherwise. Travel is agreed in the proposal." },
   { title: "Online, live", text: "Half days work better than full days on a screen. Labs run in the browser or on your own machines." },
   { title: "Built for you", text: "Your sector, your tools and your own projects or incidents as the worked examples." },
+  { title: "Planning", text: "Each course is fitted to your group first, so allow two to three weeks before the first session." },
+  { title: "Certificate", text: "Each participant gets a certificate of attendance with the dates, hours and topics. It is not a vendor certification." },
+  { title: "FUNDAE", text: "Companies in Spain can often fund training through their FUNDAE credit. Ask for the course documents the scheme needs." },
 ];
 
-function priceLine(t: TrainingItem) {
-  if (site.showPrices && t.from) return `${formatPrice(t.from)}, excl. VAT`;
-  return t.kind === "workshop" ? "Per seat" : "Priced in a written proposal";
-}
-
 function TrainingCard({ t }: { t: TrainingItem }) {
-  const ask =
-    t.kind === "workshop"
-      ? { href: mailto(`Workshop interest: ${t.title}`), label: "Notify me" }
-      : { href: mailto(`Course outline request: ${t.title}`), label: "Outline" };
   return (
     <article className="flex h-full flex-col rounded-lg border border-panel-border bg-panel p-6">
       <div className="flex flex-wrap items-start justify-between gap-2">
         <h3 className="text-lg font-bold leading-snug">{t.title}</h3>
         {t.status === "Ready to run" && <Tag>Open for booking</Tag>}
       </div>
-      <p className="mt-2 text-sm leading-relaxed text-muted">{t.audience}</p>
-      <ul className="mt-4 space-y-2 text-sm">
-        {t.outcomes.map((o) => (
-          <li key={o} className="flex gap-2">
-            <Check size={16} className="mt-0.5 shrink-0 text-accent" aria-hidden />
-            <span>{o}</span>
-          </li>
-        ))}
-      </ul>
-      {t.note && <p className="mt-4 text-sm italic text-muted">{t.note}</p>}
-      <div className="mt-auto pt-5">
-        <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm">
-          <dt className="font-semibold">Length</dt>
-          <dd className="text-muted">{t.editions.join(", ")}</dd>
-          <dt className="font-semibold">Format</dt>
-          <dd className="text-muted">{t.delivery}</dd>
-          <dt className="font-semibold">Price</dt>
-          <dd className="text-muted">{priceLine(t)}</dd>
-        </dl>
-        <div className="mt-5">
-          <ButtonLink href={ask.href} tone={t.kind === "workshop" ? "primary" : "secondary"}>
-            {ask.label}
-          </ButtonLink>
-        </div>
+      <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{t.audience}</p>
+      <dl className="mt-5 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm">
+        <dt className="font-semibold">Length</dt>
+        <dd className="text-muted">{t.editions.join("; ")}</dd>
+        <dt className="font-semibold">Price</dt>
+        <dd className="text-muted">{trainingPrice(t)}</dd>
+      </dl>
+      <div className="mt-5">
+        <ButtonLink href={`/training/${t.id}/`}>Learn more</ButtonLink>
       </div>
     </article>
   );
@@ -152,7 +130,7 @@ export default function Training() {
       </Section>
 
       <Section tint kicker="Formats" title="Delivery">
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {formats.map((f) => (
             <Card key={f.title}>
               <h3 className="font-bold">{f.title}</h3>
@@ -160,17 +138,7 @@ export default function Training() {
             </Card>
           ))}
         </div>
-        <p className="mt-8 max-w-3xl text-sm leading-relaxed text-muted">
-          Each course is fitted to your group before booking, so allow two to three weeks for the outline.
-        </p>
-        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted">
-          Each participant gets a certificate of attendance with the dates, hours and topics. These are not vendor
-          certifications. Companies in Spain can often fund training through their FUNDAE credit, so ask me about the
-          course documents the scheme needs. {site.priceNote}
-        </p>
-        <p className="mt-3 text-sm">
-          Recorded courses are on the <TextLink href="/courses/">courses</TextLink> page.
-        </p>
+        <p className="mt-6 text-sm text-muted">{site.priceNote}</p>
       </Section>
 
       <CtaBand

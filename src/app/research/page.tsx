@@ -1,4 +1,5 @@
-import { Card, CtaBand, PageHeader, Section, TextLink } from "@/components/ui";
+import { Bot, Database, GraduationCap, Workflow } from "lucide-react";
+import { ActionCard, Card, CtaBand, PageHeader, Section, TextLink } from "@/components/ui";
 import { publications } from "@/data/work";
 import { books } from "@/data/books";
 import { links, mailto } from "@/data/site";
@@ -63,53 +64,41 @@ export default function Research() {
             </Card>
           ))}
         </div>
-        <div className="mt-10 grid gap-8 md:grid-cols-[1.4fr_1fr]">
-          <div className="prose-site">
-            <p>
-              The doctorate is part of <TextLink href={links.intelliwind}>IntelliWind EU</TextLink>, funded by the{" "}
-              <TextLink href={links.msca}>Marie Sk&#322;odowska-Curie Actions</TextLink>, at{" "}
-              <TextLink href={links.ugr}>UGR</TextLink>{" "}under Dr Juan Chiach&iacute;o Ruano and Dr Manuel Chiach&iacute;o
-              Ruano.
-            </p>
-            <p>
-              It includes an industrial secondment at Quantia Ingenier&iacute;a y Consultor&iacute;a and academic
-              secondments at the University of Ljubljana and ETH Zurich. Much of the engineering lives in{" "}
-              <TextLink href={links.veritas}>Veritas AI DB</TextLink>.
-            </p>
-          </div>
-          <Card>
-            <h2 className="font-bold">Links</h2>
-            <ul className="mt-3 space-y-2 text-sm">
-              <li>
-                <TextLink href={links.intelliwind}>IntelliWind EU</TextLink>
-              </li>
-              <li>
-                <TextLink href={links.ugr}>UGR</TextLink>
-              </li>
-              <li>
-                <TextLink href={links.orcid}>ORCID</TextLink>
-              </li>
-              <li>
-                <TextLink href={links.veritas}>Veritas AI DB</TextLink>
-              </li>
-            </ul>
-          </Card>
+        <div className="mt-6 grid gap-6 md:grid-cols-2">
+          <ActionCard
+            icon={GraduationCap}
+            title="The doctorate"
+            actions={[
+              { label: "IntelliWind EU", href: links.intelliwind },
+              { label: "UGR", href: links.ugr },
+              { label: "ORCID", href: links.orcid },
+            ]}
+          >
+            Funded by the <TextLink href={links.msca}>Marie Sk&#322;odowska-Curie Actions</TextLink>, under Dr Juan
+            Chiach&iacute;o Ruano and Dr Manuel Chiach&iacute;o Ruano at the Universidad de Granada.
+          </ActionCard>
+          <ActionCard icon={Database} title="Engineering and secondments" actions={[{ label: "Veritas AI DB", href: links.veritas }]}>
+            Much of the engineering lives in Veritas AI DB. Secondments are at Quantia Ingenier&iacute;a y
+            Consultor&iacute;a, the University of Ljubljana and ETH Zurich.
+          </ActionCard>
         </div>
       </Section>
 
-      <Section tint kicker="Community" title="CD Foundation">
-        <div className="max-w-3xl space-y-4 leading-relaxed">
-          <p>
-            Actively working with the DataOps Initiative and the AI Special Interest Group of the Continuous Delivery
-            Foundation (Linux Foundation).
-          </p>
-          <p>
-            The <TextLink href={links.cdf}>DataOps Initiative</TextLink> writes open guides for taking data and machine
-            learning applications from development to production, and runs workshops such as DevOps for Data, on Spark and
-            Kubernetes. The <TextLink href="https://github.com/cdfoundation/AI">AI SIG</TextLink> is building a
-            vendor-neutral guide to bringing AI into CI/CD, covering data pipelines, model registries, inference, agent
+      <Section
+        tint
+        kicker="Community"
+        title="CD Foundation"
+        intro="Actively working with the DataOps Initiative and the AI Special Interest Group of the Continuous Delivery Foundation (Linux Foundation)."
+      >
+        <div className="grid gap-6 md:grid-cols-2">
+          <ActionCard icon={Workflow} title="DataOps Initiative" actions={[{ label: "Learn more", href: links.cdf }]}>
+            Open guides for taking data and machine learning applications from development to production, and workshops such
+            as DevOps for Data, on Spark and Kubernetes.
+          </ActionCard>
+          <ActionCard icon={Bot} title="AI SIG" actions={[{ label: "GitHub", href: "https://github.com/cdfoundation/AI" }]}>
+            A vendor-neutral guide to bringing AI into CI/CD, covering data pipelines, model registries, inference, agent
             harnesses and the security controls around them.
-          </p>
+          </ActionCard>
         </div>
       </Section>
 

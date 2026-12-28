@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import type { LucideIcon } from "lucide-react";
 import { site } from "@/data/site";
 import { asset } from "@/lib/asset";
 import { SocialIcons } from "@/components/Social";
@@ -106,6 +107,40 @@ export function Card({ children, className = "" }: { children: ReactNode; classN
   return <div className={`rounded-lg border border-panel-border bg-panel p-6 ${className}`}>{children}</div>;
 }
 
+/** A card that leads somewhere: icon, short title, one or two sentences, then its buttons at the foot. */
+export function ActionCard({
+  icon: Icon,
+  title,
+  children,
+  actions = [],
+}: {
+  icon?: LucideIcon;
+  title: string;
+  children: ReactNode;
+  actions?: { label: string; href: string }[];
+}) {
+  return (
+    <Card className="flex h-full flex-col">
+      {Icon && (
+        <span className="mb-4 self-start rounded-md bg-soft p-3 text-accent">
+          <Icon size={24} aria-hidden />
+        </span>
+      )}
+      <h3 className="text-lg font-bold leading-snug">{title}</h3>
+      <div className="mt-2 flex-1 text-sm leading-relaxed text-muted">{children}</div>
+      {actions.length > 0 && (
+        <div className="mt-5 flex flex-wrap gap-3">
+          {actions.map((a, i) => (
+            <ButtonLink key={a.label} href={a.href} tone={i === 0 ? "primary" : "secondary"}>
+              {a.label}
+            </ButtonLink>
+          ))}
+        </div>
+      )}
+    </Card>
+  );
+}
+
 export function Tag({ children }: { children: ReactNode }) {
   return (
     <span className="inline-block rounded-full border border-panel-border px-2.5 py-0.5 text-xs font-semibold text-muted">
@@ -150,7 +185,7 @@ export function PageHeader({
 
 export function CtaBand({
   title = "Let\u2019s Talk",
-  text = "A free 20-minute call. Tell me what you run and what worries you, and you will get an honest answer on whether I can help and what to look at first.",
+  text = "A quick 20-minute call where we explore the problems in front of you and work out how to solve them together, through logic, sound procedures and the right tactics, techniques, tools and technology.",
   primary = { href: site.calendly, label: "Book a call" },
   secondary,
 }: {

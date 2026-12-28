@@ -90,7 +90,7 @@ export default function Thesis() {
       </Section>
       <CtaBand
         title="What Would This Mean for Your Company?"
-        text="Start with a 20-minute call. If an assessment makes sense, you will get a fixed price before anything starts."
+        text="Take a quick 20-minute call. We look at how your company runs today and work out together which layers to own first."
       />
     </>
   );

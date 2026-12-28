@@ -2,7 +2,8 @@
 // Each "from" is the lowest variant of the item. All amounts exclude VAT. Currency codes only, never symbols.
 // Status says honestly how far each course is: only "Ready to run" courses have their materials and labs written.
 
-import type { Price } from "./packages";
+import { formatPrice, type Price } from "./packages";
+import { site } from "./site";
 
 export type TrainingKind = "workshop" | "team" | "bootcamp";
 
@@ -328,4 +329,9 @@ export const training: TrainingItem[] = [
 
 export function trainingIn(kind: TrainingKind) {
   return training.filter((t) => t.kind === kind);
+}
+
+export function trainingPrice(t: TrainingItem) {
+  if (site.showPrices && t.from) return `${formatPrice(t.from)}, excl. VAT`;
+  return t.kind === "workshop" ? "Per seat" : "Priced in a written proposal";
 }

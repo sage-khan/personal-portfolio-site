@@ -1,4 +1,5 @@
-import { Card, CtaBand, GroundButton, PageHeader, Section, TextLink, ButtonLink } from "@/components/ui";
+import { FileText, MapPin, Scale, Users } from "lucide-react";
+import { ActionCard, Card, CtaBand, GroundButton, PageHeader, Section, ButtonLink } from "@/components/ui";
 import { mailto, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
 
@@ -64,14 +65,24 @@ export default function Partners() {
       </Section>
 
       <Section tint kicker="Deal" title="Terms">
-        <ul className="max-w-3xl list-disc space-y-2 pl-5 leading-relaxed">
-          <li>You own the client relationship. I work as your subcontractor, under your name or mine as you prefer.</li>
-          <li>Each module has a written scope and a fixed price, so you can put it in your own quote.</li>
-          <li>I do not resell hardware or licences, so I never compete with you for that margin.</li>
-          <li>Work is remote by default, with on-site days in Spain where the project needs them.</li>
-        </ul>
-        <p className="mt-6 text-sm">
-          The method behind the modules is on the <TextLink href="/work-with-me/sovereign-stack/">sovereign stack page</TextLink>.
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <ActionCard icon={Users} title="Your client">
+            You own the relationship. I work as your subcontractor, under your name or mine as you prefer.
+          </ActionCard>
+          <ActionCard icon={FileText} title="Fixed price">
+            Each module has a written scope and a fixed price, so you can put it in your own quote.
+          </ActionCard>
+          <ActionCard icon={Scale} title="Your margin">
+            I do not resell hardware or licences, so I never compete with you for it.
+          </ActionCard>
+          <ActionCard icon={MapPin} title="Remote first">
+            On-site days in Spain where the project needs them.
+          </ActionCard>
+        </div>
+        <p className="mt-8">
+          <ButtonLink href="/work-with-me/sovereign-stack/" tone="secondary">
+            See the method
+          </ButtonLink>
         </p>
       </Section>
 

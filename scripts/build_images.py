@@ -59,10 +59,10 @@ OG = {
     "open-source": ("Open source", ["Built", "in the open"]),
     "about": ("About", ["AI & CyS professional,", "researcher, author,", "rhetorician, podcaster"]),
     "support": ("Support", ["Keep the", "free work", "coming"]),
-    "contact": ("Contact", ["Get in touch"]),
+    "contact": ("Contact", ["Let’s Connect"]),
     "partners": ("Partners", ["The private AI", "and security layer", "for your deal"]),
     "thesis": ("The thesis", ["Own your stack.", "Own your data.", "Own your AI."]),
-    "es": ("Ingeniero de IA y ciberseguridad", ["IA y seguridad", "auditables, en", "infraestructura propia"]),
+    "es": ("MSCA PhD Scholar | Autor", ["IA y seguridad", "auditables, en", "infraestructura propia"]),
 }
 
 

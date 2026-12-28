@@ -1,4 +1,5 @@
-import { Card, CtaBand, GroundButton, PageHeader, Section, TextLink } from "@/components/ui";
+import { BellRing, Handshake, Share2, Star } from "lucide-react";
+import { ActionCard, Card, CtaBand, GroundButton, PageHeader, Section } from "@/components/ui";
 import { links, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
 
@@ -57,20 +58,27 @@ export default function Support() {
       </Section>
 
       <Section tint title="Other Ways">
-        <ul className="max-w-3xl list-disc space-y-2 pl-5 leading-relaxed">
-          <li>
-            Subscribe to the <TextLink href={`${links.substack}/subscribe`}>newsletter</TextLink> and the{" "}
-            <TextLink href={links.youtube}>YouTube channel</TextLink>.
-          </li>
-          <li>Share an article or an episode with one person who would find it useful.</li>
-          <li>
-            Star or contribute to <TextLink href={links.farocast}>FaroCast</TextLink> and the other{" "}
-            <TextLink href="/open-source/">open-source tools</TextLink>.
-          </li>
-          <li>
-            Hire me, or point someone my way. <TextLink href="/work-with-me/">Packages</TextLink>.
-          </li>
-        </ul>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <ActionCard
+            icon={BellRing}
+            title="Subscribe"
+            actions={[
+              { label: "Newsletter", href: `${links.substack}/subscribe` },
+              { label: "YouTube", href: links.youtube },
+            ]}
+          >
+            New articles and episodes as they come out.
+          </ActionCard>
+          <ActionCard icon={Share2} title="Share" actions={[{ label: "Articles", href: "/writing/" }]}>
+            Send an article or an episode to one person who would find it useful.
+          </ActionCard>
+          <ActionCard icon={Star} title="Contribute" actions={[{ label: "Tools", href: "/open-source/" }]}>
+            Star or contribute to FaroCast and the other open-source tools.
+          </ActionCard>
+          <ActionCard icon={Handshake} title="Work together" actions={[{ label: "Services", href: "/work-with-me/" }]}>
+            Hire me, or point someone my way.
+          </ActionCard>
+        </div>
       </Section>
 
       <CtaBand

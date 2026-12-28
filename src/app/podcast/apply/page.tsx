@@ -1,4 +1,5 @@
-import { ButtonLink, Card, GroundButton, PageHeader, Section, TextLink } from "@/components/ui";
+import { Check, X } from "lucide-react";
+import { ButtonLink, Card, CtaBand, GroundButton, PageHeader, Section, TextLink } from "@/components/ui";
 import { site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
 
@@ -20,6 +21,12 @@ const notFit = [
   "A product launch, a pitch or fundraising news",
   "An agency or PR team applying on someone else's behalf",
   "Talking points you would rather read than discuss",
+];
+
+const steps = [
+  { title: "Reading", text: "Sage reads every application." },
+  { title: "A short call", text: "If it fits, we shape the conversation together." },
+  { title: "Recording", text: "A date for the episode, remote or in Granada." },
 ];
 
 const ask = [
@@ -78,48 +85,61 @@ export default function Apply() {
             </Card>
           ))}
         </div>
-        <h3 className="mt-10 font-bold">Probably not a fit</h3>
-        <ul className="mt-3 max-w-3xl list-disc space-y-1 pl-5 text-muted">
-          {notFit.map((n) => (
-            <li key={n}>{n}</li>
-          ))}
-        </ul>
+        <div className="mt-6 rounded-lg border border-panel-border bg-soft p-6">
+          <h3 className="font-bold">Probably not a fit</h3>
+          <ul className="mt-3 grid gap-3 text-sm text-muted md:grid-cols-3">
+            {notFit.map((n) => (
+              <li key={n} className="flex gap-2">
+                <X size={16} className="mt-0.5 shrink-0" aria-hidden />
+                <span>{n}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </Section>
 
-      <Section tint kicker="How" title="The Email">
-        <div className="grid gap-10 md:grid-cols-[1.3fr_1fr]">
-          <div>
-            <p className="leading-relaxed">
-              The button opens an email to the SageQuest inbox with these questions already in it. Answer them the way you
-              would say them out loud.
-            </p>
-            <ul className="mt-4 list-disc space-y-2 pl-5">
-              {ask.map((a) => (
-                <li key={a}>{a}</li>
-              ))}
-            </ul>
-            <p className="mt-6">
-              <ButtonLink href={applyHref}>Apply</ButtonLink>
-            </p>
-            <p className="mt-4 text-sm text-muted">
+      <Section
+        tint
+        kicker="How"
+        title="The Email"
+        intro="The button opens an email to the SageQuest inbox with these questions already in it. Answer them the way you would say them out loud."
+      >
+        <Card>
+          <ul className="grid gap-x-8 gap-y-3 text-sm leading-relaxed md:grid-cols-2">
+            {ask.map((a) => (
+              <li key={a} className="flex gap-2">
+                <Check size={16} className="mt-1 shrink-0 text-accent" aria-hidden />
+                <span>{a}</span>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
+            <ButtonLink href={applyHref}>Apply</ButtonLink>
+            <p className="text-sm text-muted">
               No mail app on this device? Write to <TextLink href={`mailto:${site.email}`}>{site.email}</TextLink> with the
               same answers.
             </p>
           </div>
-          <div>
-            <h3 className="font-bold">What happens next</h3>
-            <ol className="mt-3 list-decimal space-y-3 pl-5 leading-relaxed text-muted">
-              <li>Sage reads every application himself.</li>
-              <li>If it fits, a short call follows to shape the conversation.</li>
-              <li>Then a recording date, remote or in Granada.</li>
-            </ol>
-            <p className="mt-6 text-sm text-muted">
-              Representing a company that wants to work with the show? The <TextLink href="/contact/">contact page</TextLink>{" "}
-              is the right door.
-            </p>
-          </div>
-        </div>
+        </Card>
       </Section>
+
+      <Section kicker="After" title="What Happens Next">
+        <ol className="grid gap-6 md:grid-cols-3">
+          {steps.map((s, i) => (
+            <li key={s.title} className="rounded-lg border border-panel-border bg-panel p-6">
+              <p className="display text-3xl text-accent">{String(i + 1).padStart(2, "0")}</p>
+              <h3 className="mt-1 font-bold">{s.title}</h3>
+              <p className="mt-1 text-sm leading-relaxed text-muted">{s.text}</p>
+            </li>
+          ))}
+        </ol>
+      </Section>
+
+      <CtaBand
+        title="Here for a Company?"
+        text="To sponsor an episode or make a series with the show, write through the contact page."
+        primary={{ href: "/contact/", label: "Contact" }}
+      />
     </>
   );
 }

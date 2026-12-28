@@ -1,4 +1,4 @@
-import { Card, GroundButton, PageHeader, Section, TextLink } from "@/components/ui";
+import { ActionCard, GroundButton, PageHeader, Section, TextLink } from "@/components/ui";
 import { links, mailto, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
 
@@ -48,37 +48,30 @@ export default function Contacto() {
     <div lang="es">
       <PageHeader
         kicker="Contacto"
-        title="Contacto directo"
-        intro={<p>Elija el motivo para que su mensaje llegue a la lista correcta. Leo todo personalmente.</p>}
+        title="Conectemos"
+        intro={<p>Comparta sus ideas, sus reflexiones y los problemas que tiene delante, y veamos juntos cómo colaborar.</p>}
       >
         <GroundButton href={site.calendly}>Reservar una llamada</GroundButton>
       </PageHeader>
       <Section>
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {motivos.map((m) => (
-            <Card key={m.titulo} className="flex flex-col">
-              <h2 className="text-lg font-bold">{m.titulo}</h2>
-              <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{m.texto}</p>
-              <p className="mt-5 text-sm">
-                <TextLink href={m.accion.href}>{m.accion.label}</TextLink>
-              </p>
-            </Card>
+            <ActionCard key={m.titulo} title={m.titulo} actions={[m.accion]}>
+              {m.texto}
+            </ActionCard>
           ))}
         </div>
       </Section>
       <Section tint title="Directo">
-        <dl className="grid max-w-3xl gap-4 sm:grid-cols-[10rem_1fr]">
-          <dt className="font-semibold">Correo</dt>
-          <dd>
-            <TextLink href={`mailto:${site.email}`}>{site.email}</TextLink>
-          </dd>
-          <dt className="font-semibold">LinkedIn</dt>
-          <dd>
-            <TextLink href={links.linkedin}>linkedin.com/in/sagekhan</TextLink>
-          </dd>
-          <dt className="font-semibold">Ubicación</dt>
-          <dd>Granada, España. Trabajo en español, inglés y urdu.</dd>
-        </dl>
+        <div className="grid gap-6 md:grid-cols-3">
+          <ActionCard title="Correo" actions={[{ label: "Escribir", href: `mailto:${site.email}` }]}>
+            <span className="break-words">{site.email}</span>
+          </ActionCard>
+          <ActionCard title="LinkedIn" actions={[{ label: "LinkedIn", href: links.linkedin }]}>
+            linkedin.com/in/sagekhan
+          </ActionCard>
+          <ActionCard title="Ubicación">Granada, España. Trabajo en español, inglés y urdu.</ActionCard>
+        </div>
         <p className="mt-6 max-w-3xl text-sm text-muted">
           Este sitio no tiene formulario ni cookies. Consulte el <TextLink href="/aviso-legal/">aviso legal</TextLink>.
         </p>

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/data/site";
+import { training } from "@/data/training";
 
 export const dynamic = "force-static";
 
@@ -31,5 +32,5 @@ const paths = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return paths.map((p) => ({ url: `${site.url}${p}` }));
+  return [...paths, ...training.map((t) => `/training/${t.id}/`)].map((p) => ({ url: `${site.url}${p}` }));
 }

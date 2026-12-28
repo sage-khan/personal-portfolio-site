@@ -45,7 +45,7 @@ export default function InicioEs() {
       <section className="ground ground-grain overflow-hidden">
         <div className="mx-auto grid max-w-6xl items-end gap-8 px-5 pt-14 md:grid-cols-[1.35fr_1fr] md:pt-20">
           <div className="pb-14 md:pb-20">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-line">Ingeniero de IA y ciberseguridad</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-line">MSCA PhD Scholar | Autor</p>
             <h1 className="display mt-4 text-5xl leading-[1.02] sm:text-6xl lg:text-7xl">
               Construyendo sistemas agénticos seguros, fiables y autónomos e infraestructura DataOps
             </h1>
@@ -124,7 +124,7 @@ export default function InicioEs() {
 
       <CtaBand
         title="¿No sabe por dónde empezar?"
-        text="Reserve una llamada gratuita de 20 minutos. Cuénteme qué sistemas usa y qué le preocupa. Le diré con franqueza si puedo ayudarle y qué miraría primero."
+        text="Una llamada breve de 20 minutos para explorar sus problemas y buscar juntos cómo resolverlos, con lógica, buenos procedimientos y las tácticas, técnicas, herramientas y tecnología adecuadas."
         primary={{ href: site.calendly, label: "Reservar una llamada" }}
         secondary={{ href: "/es/contacto/", label: "Contacto" }}
       />

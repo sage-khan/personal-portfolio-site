@@ -47,15 +47,7 @@ export default function Footer() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={asset("/images/brand/sagequest-strip.png")} alt="The SageQuest" width={220} height={75} className="h-14 w-auto" />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/80">
-              {site.tagline}. PhD research on{" "}
-              <a href={links.intelliwind} className="text-line hover:underline" target="_blank" rel="noreferrer">
-                IntelliWind EU
-              </a>{" "}
-              at{" "}
-              <a href={links.ugr} className="text-line hover:underline" target="_blank" rel="noreferrer">
-                UGR
-              </a>
-              . Host of SageQuest.
+              {site.tagline}. Host of SageQuest.
             </p>
             <SocialIcons size={18} className="mt-5 -ml-2" />
           </div>

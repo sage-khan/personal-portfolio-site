@@ -59,3 +59,16 @@ credentials, and used frames such as "Packages, not open-ended hours". Study how
 - Dark mode is grey with a light touch of the logo's mint green; dark green ground made text hard to read.
 - When Dan names a picture ("the green one I use as a thumbnail"), find that exact picture and show it to him by name;
   do not substitute a similar one.
+
+## Third review, 2026-12-28 (Dan)
+
+- The call is an invitation to think together: "A quick 20-minute call where we explore the problems in front of you and work
+  out how to solve them together, through logic, sound procedures and the right tactics, techniques, tools and technology."
+  Never "a free call", "tell me what worries you" or "an honest answer on whether I can help".
+- Contact opens with "Let's Connect" and an invitation to share thoughts, insights and problems. No instructions on how to
+  write, no reply times.
+- No "PhD research on IntelliWind EU at UGR" in the footer.
+- Anything a visitor can act on is a card with a button (`ActionCard` in `src/components/ui.tsx`), never a paragraph with a
+  bare link under it. Two or more paragraphs in a row outside a story or an article become cards.
+- Training cards are short and their button says "Learn more" and opens the course's own page.
+- Titles for Dan come from his LinkedIn headline, never "AI and cybersecurity engineer", in any language.

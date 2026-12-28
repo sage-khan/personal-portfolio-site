@@ -1,5 +1,6 @@
 import { Check } from "lucide-react";
-import { ButtonLink, CtaBand, GroundButton, PageHeader, Section, TextLink } from "@/components/ui";
+import { ButtonLink, CtaBand, GroundButton, PageHeader, Section } from "@/components/ui";
+import { ActionCard } from "@/components/ui";
 import { pkg } from "@/data/packages";
 import { mailto, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
@@ -185,7 +186,7 @@ export default function Servicios() {
             <p>
               Ayudo a las empresas a usar IA privada e infraestructura de código abierto en sus propios
               términos, a protegerlas y a formar a sus equipos para mantenerlas. Cada paquete tiene un alcance, una duración
-              y un resultado por escrito. ¿No sabe por dónde empezar? Una llamada gratuita de 20 minutos lo aclara.
+              y un resultado por escrito. ¿No sabe por dónde empezar? En una llamada breve de 20 minutos lo vemos juntos.
             </p>
             <p className="mt-3 text-white/70">Los precios no incluyen el IVA. Trabajo en español y en inglés.</p>
           </>
@@ -233,15 +234,15 @@ export default function Servicios() {
       ))}
 
       <Section tint>
-        <p className="max-w-3xl leading-relaxed">
-          ¿Es usted integrador, proveedor de alojamiento o partner de Nextcloud? Puedo aportar la capa de IA local, seguridad y
-          cumplimiento a su proyecto, bajo su contrato. <TextLink href="/partners/">Página para partners (en inglés)</TextLink>.
-        </p>
+        <ActionCard title="Integradores y proveedores de alojamiento" actions={[{ label: "Partners (en inglés)", href: "/partners/" }]}>
+          Si vende Nextcloud, hardware o alojamiento, puedo aportar la capa de IA local, seguridad y cumplimiento a su
+          proyecto, bajo su contrato.
+        </ActionCard>
       </Section>
 
       <CtaBand
         title="Hablemos"
-        text="Una llamada de 20 minutos basta para saber si puedo ayudarle."
+        text="Una llamada breve de 20 minutos para explorar sus problemas y buscar juntos cómo resolverlos, con lógica, buenos procedimientos y las tácticas, técnicas, herramientas y tecnología adecuadas."
         primary={{ href: site.calendly, label: "Reservar una llamada" }}
         secondary={{ href: "/es/contacto/", label: "Contacto" }}
       />

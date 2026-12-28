@@ -1,4 +1,5 @@
-import { ButtonLink, Card, CtaBand, GroundButton, PageHeader, Section, TextLink } from "@/components/ui";
+import { Handshake, Heart, Mic } from "lucide-react";
+import { ActionCard, ButtonLink, Card, CtaBand, GroundButton, PageHeader, Section } from "@/components/ui";
 import { SocialIcons } from "@/components/Social";
 import { links, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
@@ -87,35 +88,19 @@ export default function Podcast() {
         </p>
       </Section>
 
-      <Section kicker="Guests" title="Your Story">
-        <div className="grid gap-8 md:grid-cols-2">
-          <div>
-            <p className="leading-relaxed">
-              The show looks for people who do the work, in any field, and who hold one idea they would defend for an hour.
-              A big title matters less than something a listener can check.
-            </p>
-            <p className="mt-6">
-              <ButtonLink href="/podcast/apply/">Apply</ButtonLink>
-            </p>
-          </div>
-          <div>
-            <h3 className="font-bold">Partners</h3>
-            <p className="mt-2 leading-relaxed text-muted">
-              Companies that want to sponsor an episode or a season, or to make a series together, write through the
-              contact page.
-            </p>
-            <p className="mt-4">
-              <TextLink href="/contact/">Contact</TextLink>
-            </p>
-          </div>
+      <Section kicker="Join in" title="Be Part of the Show">
+        <div className="grid gap-6 md:grid-cols-3">
+          <ActionCard icon={Mic} title="Guests" actions={[{ label: "Apply", href: "/podcast/apply/" }]}>
+            You do the work, in any field, and you hold one idea you would defend for an hour. Bring your story and
+            something a listener can look up.
+          </ActionCard>
+          <ActionCard icon={Handshake} title="Partners" actions={[{ label: "Contact", href: "/contact/" }]}>
+            Sponsor an episode or a season, or make a series together with the show.
+          </ActionCard>
+          <ActionCard icon={Heart} title="Supporters" actions={[{ label: "Support", href: "/support/" }]}>
+            Episodes and courses stay free. If they help you, back the work and keep it that way.
+          </ActionCard>
         </div>
-      </Section>
-
-      <Section tint kicker="Support" title="Keep It Free">
-        <p className="max-w-3xl leading-relaxed">
-          Episodes and courses stay free. If they help you, you can back the work and keep it that way.{" "}
-          <TextLink href="/support/">Support</TextLink>
-        </p>
       </Section>
 
       <CtaBand

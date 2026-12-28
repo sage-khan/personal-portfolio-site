@@ -106,8 +106,9 @@ export default function Home() {
           ))}
         </div>
         <p className="mt-6 text-sm">
-          <TextLink href="/work-with-me/">All packages</TextLink>
-          <span className="text-muted">, from expert calls and writing to keynotes and fractional leadership.</span>
+          <ButtonLink href="/work-with-me/" tone="secondary">
+            All services
+          </ButtonLink>
         </p>
       </Section>
 
@@ -159,7 +160,9 @@ export default function Home() {
               the same questions come up in every company I work with.
             </p>
             <p className="mt-5">
-              <TextLink href="/research/">Research</TextLink>
+              <ButtonLink href="/research/" tone="secondary">
+                Research
+              </ButtonLink>
             </p>
           </div>
         </div>
@@ -196,7 +199,9 @@ export default function Home() {
               channel too.
             </p>
             <p className="mt-5">
-              <TextLink href="/podcast/">Podcast</TextLink>
+              <ButtonLink href="/podcast/" tone="secondary">
+                Podcast
+              </ButtonLink>
             </p>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -216,7 +221,9 @@ export default function Home() {
       <Section tint kicker="Media" title="Featured On">
         <FeaturedCards />
         <p className="mt-6 text-sm">
-          <TextLink href="/speaking/">Speaking</TextLink>
+          <ButtonLink href="/speaking/" tone="secondary">
+            Speaking
+          </ButtonLink>
         </p>
       </Section>
 

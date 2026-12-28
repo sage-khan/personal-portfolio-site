@@ -1,4 +1,5 @@
 import { ButtonLink, Card, CtaBand, Faq, GroundButton, PageHeader, Section, TextLink } from "@/components/ui";
+import { ActionCard } from "@/components/ui";
 import PackageCard from "@/components/PackageCard";
 import { EngagementPath, StackDiagram } from "@/components/Diagrams";
 import { pkg } from "@/data/packages";
@@ -68,20 +69,19 @@ export default function SovereignStack() {
       <Section tint kicker="Result" title="The Stack">
         <div className="grid items-start gap-10 lg:grid-cols-[1.2fr_1fr]">
           <StackDiagram />
-          <div className="prose-site">
-            <p>
-              Everything runs on your servers or on a host inside the EU that you pick. Staff sign in once. Files, office
-              documents, chat and passwords sit in tools whose code anyone can read and whose data format you can take
-              elsewhere.
-            </p>
-            <p>
-              The private AI module runs a language model on your own hardware. It searches your documents, cites the page
-              it used, and respects the same team permissions as the file server. Nothing goes to a public AI service.
-            </p>
-            <p>
-              Security monitoring, hardened servers and backups with tested restores come in the base package. An
-              admin runbook and two days of training mean your team can run it after I leave.
-            </p>
+          <div className="grid gap-4">
+            <ActionCard title="On your ground">
+              Your servers, or a host inside the EU that you pick. One sign-in for files, office documents, chat and
+              passwords, in tools whose code anyone can read and whose data you can take elsewhere.
+            </ActionCard>
+            <ActionCard title="Private AI">
+              A language model on your own hardware searches your documents, cites the page it used and respects the same
+              team permissions as the file server. Nothing goes to a public AI service.
+            </ActionCard>
+            <ActionCard title="Run by your team">
+              Monitoring, hardened servers and backups with tested restores come in the base package, with an admin runbook
+              and two days of training.
+            </ActionCard>
           </div>
         </div>
       </Section>
@@ -103,24 +103,29 @@ export default function SovereignStack() {
 
       <Section kicker="Origins" title="Book First">
         <div className="grid gap-8 md:grid-cols-2">
-          <div className="prose-site">
-            <p>
-              <em>{book?.title}</em>, which I wrote with my late mentor Rahim Ali for Taylor &amp; Francis, is about how a
-              company can run on open source and where corporate control of open projects has gone wrong. The assessment
-              follows its logic: licences, lock-in, total cost and governance before tools.
-            </p>
-            <p>
-              I have done this work for real. For a business-process outsourcing firm in Pakistan I set up a security
-              operations centre on Wazuh, an offline language model with document search on Ollama, ERPNext for HR and
-              training, password management and remote device management, all on their own machines. For a construction
-              group in the UAE I designed a set of AI agents, deployed self-hosted password management and attendance
-              tools, and trained their engineers to build agents themselves.
-            </p>
-            <p>
-              My own tools run the same way. <TextLink href={links.veritas}>Veritas AI DB</TextLink> keeps industrial data
-              and its history on infrastructure you own, and <TextLink href={links.farocast}>FaroCast</TextLink>, the publishing
-              desk I built, runs on my own machine.
-            </p>
+          <div className="grid gap-4">
+            <ActionCard title="The method">
+              The assessment follows the logic of the book, which I wrote with my late mentor Rahim Ali. Licences, lock-in,
+              total cost and governance come before tools.
+            </ActionCard>
+            <ActionCard title="Outsourcing firm, Pakistan">
+              A security operations centre on Wazuh, an offline language model with document search on Ollama, ERPNext for HR
+              and training, password management and remote device management, all on their own machines.
+            </ActionCard>
+            <ActionCard title="Construction group, UAE">
+              A set of AI agents, self-hosted password management and attendance tools, and training for their engineers to
+              build agents themselves.
+            </ActionCard>
+            <ActionCard
+              title="My own tools"
+              actions={[
+                { label: "Veritas AI DB", href: links.veritas },
+                { label: "FaroCast", href: links.farocast },
+              ]}
+            >
+              Veritas AI DB keeps industrial data and its history on infrastructure you own. FaroCast, the publishing desk I
+              built, runs on my own machine.
+            </ActionCard>
           </div>
           <Card>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">The book</p>
@@ -177,7 +182,7 @@ export default function SovereignStack() {
 
       <CtaBand
         title="See Your Numbers First"
-        text="A 20-minute call is enough to tell whether an assessment would pay for itself in your case."
+        text="A quick 20-minute call where we go through your setup together and work out what an assessment would bring you."
       />
     </>
   );
