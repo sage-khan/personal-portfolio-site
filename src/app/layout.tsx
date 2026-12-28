@@ -50,7 +50,12 @@ const personLd = {
   url: site.url,
   image: `${site.url}/images/headshot.webp`,
   affiliation: { "@type": "CollegeOrUniversity", name: "Universidad de Granada", url: links.ugr },
-  sameAs: [links.linkedin, links.github, links.orcid, links.youtube, links.substack, links.medium, links.x],
+  // Every profile of Dan's, so search engines tie them to one person; Vimeo and Rumble join once they hold public videos.
+  sameAs: [
+    links.linkedin, links.github, links.orcid, links.youtube, links.substack, links.medium, links.x,
+    links.instagram, links.tiktok, links.facebook, links.linkedinPage, links.linkedinNewsletter, links.ugr, links.intelliwind,
+    ...(site.mirrorsLive ? [links.vimeo, links.rumble] : []),
+  ],
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
