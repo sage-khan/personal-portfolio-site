@@ -1,5 +1,6 @@
-import { Bot, Database, GraduationCap, Workflow } from "lucide-react";
-import { ActionCard, Card, CtaBand, PageHeader, Section, TextLink } from "@/components/ui";
+import type { ReactNode } from "react";
+import { BookOpen, Bot, Code2, Database, FileText, GraduationCap, PenLine, Workflow } from "lucide-react";
+import { ActionCard, ButtonLink, Card, CtaBand, PageHeader, Section, Tag, TextLink } from "@/components/ui";
 import { publications } from "@/data/work";
 import { books } from "@/data/books";
 import { links, mailto } from "@/data/site";
@@ -104,45 +105,28 @@ export default function Research() {
 
       <Section kicker="Publications" title="Books and Papers">
         <h2 className="text-sm font-semibold uppercase tracking-[0.2em] text-muted">Books</h2>
-        <ul className="mt-3 divide-y divide-panel-border border-y border-panel-border">
+        <div className="mt-4 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {books.map((b) => (
-            <li key={b.id} className="py-4">
-              <p className="text-sm font-semibold text-accent">
-                {b.publisher}, {b.date}
-              </p>
-              <p className="mt-1 font-bold">
-                {b.url ? (
-                  <a href={b.url} target="_blank" rel="noreferrer" className="hover:text-accent hover:underline">
-                    {b.title}
-                  </a>
-                ) : (
-                  b.title
-                )}
-              </p>
-              {b.coAuthors && <p className="mt-1 text-sm text-muted">With {b.coAuthors.join(" and ")}</p>}
-            </li>
+            <PubCard
+              key={b.id}
+              status={b.status}
+              meta={`${b.publisher}, ${b.date}`}
+              title={b.title}
+              subtitle={b.subtitle}
+              byline={b.coAuthors && `With ${b.coAuthors.join(" and ")}`}
+              text={b.blurb}
+              links={b.url ? [{ label: b.status === "Published" ? "Get the book" : "Publisher page", url: b.url }] : []}
+              posts={b.posts}
+            />
           ))}
-        </ul>
+        </div>
 
-        <h2 className="mt-10 text-sm font-semibold uppercase tracking-[0.2em] text-muted">Papers</h2>
-        <ul className="mt-3 divide-y divide-panel-border border-y border-panel-border">
+        <h2 className="mt-12 text-sm font-semibold uppercase tracking-[0.2em] text-muted">Papers</h2>
+        <div className="mt-4 grid gap-6 md:grid-cols-2">
           {publications.map((p) => (
-            <li key={p.title} className="py-5">
-              <p className="text-sm font-semibold text-accent">
-                {p.venue}, {p.date}
-              </p>
-              <p className="mt-1 font-bold">{p.title}</p>
-              <p className="mt-1 text-sm leading-relaxed text-muted">{p.note}</p>
-              <p className="mt-2 flex flex-wrap gap-4 text-sm font-semibold">
-                {p.links.map((l) => (
-                  <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className="text-accent hover:underline">
-                    {l.label}
-                  </a>
-                ))}
-              </p>
-            </li>
+            <PubCard key={p.title} meta={`${p.venue}, ${p.date}`} title={p.title} text={p.note} links={p.links} posts={p.posts} />
           ))}
-        </ul>
+        </div>
       </Section>
 
       <CtaBand
@@ -151,5 +135,54 @@ export default function Research() {
         primary={{ href: mailto("Research collaboration"), label: "Email" }}
       />
     </>
+  );
+}
+
+type Item = { label: string; url: string };
+
+/** One book or paper: tags, title, abstract, then its links (paper, code, publisher) and the posts written about it. */
+function PubCard({ status, meta, title, subtitle, byline, text, links = [], posts = [] }: {
+  status?: string; meta: string; title: string; subtitle?: string; byline?: ReactNode; text: string; links?: Item[]; posts?: Item[];
+}) {
+  const icon = (l: Item) => (/^code$/i.test(l.label) || /github\.com/.test(l.url) ? Code2 : /book|publisher/i.test(l.label) ? BookOpen : FileText);
+  return (
+    <Card className="flex h-full flex-col">
+      {status && (
+        <div className="mb-3">
+          <Tag>{status}</Tag>
+        </div>
+      )}
+      <p className="text-sm font-semibold text-accent">{meta}</p>
+      <h3 className="mt-2 text-lg font-bold leading-snug">{title}</h3>
+      {subtitle && <p className="mt-1 text-sm text-muted">{subtitle}</p>}
+      {byline && <p className="mt-1 text-sm text-muted">{byline}</p>}
+      <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">{text}</p>
+      {links.length > 0 && (
+        <div className="mt-5 flex flex-wrap gap-3">
+          {links.map((l, i) => {
+            const Icon = icon(l);
+            return (
+              <ButtonLink key={l.url} href={l.url} tone={i === 0 ? "primary" : "secondary"} className="px-4 py-2">
+                <Icon size={16} aria-hidden />
+                {l.label}
+              </ButtonLink>
+            );
+          })}
+        </div>
+      )}
+      {posts.length > 0 && (
+        <div className="mt-5 border-t border-panel-border pt-4">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted">Posts</p>
+          <ul className="mt-2 space-y-1.5 text-sm">
+            {posts.map((x) => (
+              <li key={x.url} className="flex gap-2">
+                <PenLine size={14} className="mt-1 shrink-0 text-accent" aria-hidden />
+                <TextLink href={x.url}>{x.label}</TextLink>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </Card>
   );
 }

@@ -8,6 +8,7 @@ export type Book = {
   coAuthors?: string[];
   url?: string;
   blurb: string;
+  posts?: { label: string; url: string }[];
 };
 
 export const books: Book[] = [
@@ -22,6 +23,7 @@ export const books: Book[] = [
     url: "https://www.taylorfrancis.com/books/mono/10.1201/9781003536314/open-business-muhammad-danyal-khan-rahim-ali",
     blurb:
       "How a company can run on open source, from licensing history to the cases where corporate control went wrong. It is the base of my sovereign stack work.",
+    posts: [{ label: "How the book began", url: "https://sagequest.medium.com/open-for-business-harnessing-the-power-of-open-source-in-the-corporate-world-1ee402aa3d8b" }],
   },
   {
     id: "warrior-philosopher",
@@ -55,6 +57,7 @@ export const books: Book[] = [
     url: "https://www.taylorfrancis.com/books/mono/10.1201/9781003747574/coder-vibes-dan-sage-khan-rahim-ali-syeda-ayesha-zeeshan",
     blurb:
       "How to use AI coding assistants and still own, understand and answer for every line you ship.",
+    posts: [{ label: "AI Vibe Coding and Policy Enforcement", url: "https://sagequest.medium.com/ai-vibe-coding-and-policy-enforcement-9a241ef97926" }],
   },
   {
     id: "creative-capital",

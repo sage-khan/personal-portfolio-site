@@ -2,14 +2,18 @@ import { links } from "./site";
 
 export type LinkItem = { label: string; url: string };
 
-export const publications: { title: string; venue: string; date: string; note: string; links: LinkItem[] }[] = [
+export const publications: { title: string; venue: string; date: string; note: string; links: LinkItem[]; posts?: LinkItem[] }[] = [
   {
     title:
       "Enhancing LLM-Based Ontology and Knowledge Graph Creation via Formal Concept Analysis for Wind-Turbine Maintenance: From Class Recognition to Source-Grounded Construction",
     venue: "Complex Networks 2026, Granada",
     date: "December 2026",
     note: "Formal Concept Analysis guides a language model as it builds an ontology and a knowledge graph from wind-turbine maintenance documents, with every class traced to its source. Proceedings with Springer.",
-    links: [{ label: "The story behind it", url: "https://sagequest.substack.com/p/why-i-want-machines-to-build-meaning" }],
+    links: [],
+    posts: [
+      { label: "Why I Want Machines to Build Meaning", url: "https://sagequest.substack.com/p/why-i-want-machines-to-build-meaning" },
+      { label: "Before AI Builds the Graph, Give It the Shape", url: "https://sagequest.medium.com/before-ai-builds-the-graph-give-it-the-shape-c8021af6894f" },
+    ],
   },
   {
     title: "Code-Switched Urdu ASR for Noisy Telephonic Environment",
