@@ -52,6 +52,23 @@ export default function Privacy() {
             rules. Nothing from those services is embedded in this site.
           </p>
 
+          <h2 id="farocast-app">The FaroCast publishing app</h2>
+          <p>
+            FaroCast is the publishing desk I run on my own computer. Its Google app is used only by me, to upload my own
+            videos to my SageQuest YouTube channel and to read how those videos are doing. Nobody else signs in to it.
+          </p>
+          <p>
+            It reads only what YouTube reports about my own channel and videos (titles, upload status, views, likes and
+            comments). That data stays on my computer in private files, is never sold or shared, and is not used for
+            advertising. The access keys are deleted when the channel is disconnected, and access can be removed at any time
+            from your Google account&apos;s third-party connections page. The use of information received from Google APIs
+            follows the{" "}
+            <TextLink href="https://developers.google.com/terms/api-services-user-data-policy">
+              Google API Services User Data Policy
+            </TextLink>
+            , including its Limited Use requirements.
+          </p>
+
           <h2>Your rights</h2>
           <p>
             You can ask to see, correct or delete what I hold about you, or object to its use, by writing to{" "}
