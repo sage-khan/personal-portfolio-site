@@ -41,6 +41,39 @@ const lines = [
   },
 ];
 
+const secondments = [
+  {
+    kind: "Industry",
+    hosts: [
+      {
+        name: "Quantia Ingenier\u00eda y Consultor\u00eda",
+        meta: "Granada, Spain",
+        text: "Project Cogtwins: a cognitive digital twin for wind-farm operation and maintenance, built on an ontology, a knowledge graph and local language models.",
+      },
+    ],
+  },
+  {
+    kind: "Academia",
+    hosts: [
+      {
+        name: "University of Ljubljana",
+        meta: "Laboratory for Data Technologies, FRI \u00b7 Jan to Mar 2027",
+        text: "A trust layer that decides where each data record is kept, and how a blockchain can keep up with real-time SCADA data.",
+      },
+      {
+        name: "OST Eastern Switzerland University of Applied Sciences",
+        meta: "Wind Energy group, Rapperswil \u00b7 Jul to Aug 2027",
+        text: "Virtual knowledge graphs over open wind turbine SCADA data, built with language models and tested on the group's own use cases.",
+      },
+      {
+        name: "ETH Zurich",
+        meta: "Agentic Systems Lab \u00b7 Dec 2027 to Jan 2028",
+        text: "Agents that plan, use tools and retrieve from the knowledge graph to run data operations on wind-farm data, and how to evaluate them.",
+      },
+    ],
+  },
+];
+
 export default function Research() {
   return (
     <>
@@ -78,9 +111,8 @@ export default function Research() {
             Funded by the <TextLink href={links.msca}>Marie Sk&#322;odowska-Curie Actions</TextLink>, under Dr Juan
             Chiach&iacute;o Ruano and Dr Manuel Chiach&iacute;o Ruano at the Universidad de Granada.
           </ActionCard>
-          <ActionCard icon={Database} title="Secondments" actions={[{ label: "Veritas AI DB", href: links.veritas }]}>
-            Much of the engineering lives in Veritas AI DB. Secondments are at Quantia Ingenier&iacute;a y
-            Consultor&iacute;a, the University of Ljubljana and ETH Zurich.
+          <ActionCard icon={Database} title="Engineering" actions={[{ label: "Veritas AI DB", href: links.veritas }]}>
+            Much of the engineering lives in Veritas AI DB, the open data platform the research is built and tested on.
           </ActionCard>
         </div>
       </Section>
@@ -127,6 +159,27 @@ export default function Research() {
             <PubCard key={p.title} meta={`${p.venue}, ${p.date}`} title={p.title} text={p.note} links={p.links} posts={p.posts} />
           ))}
         </div>
+      </Section>
+
+      <Section tint kicker="Mobility" title="Secondments">
+        <Card>
+          <div className="grid gap-8 md:grid-cols-[1fr_2fr]">
+            {secondments.map((g) => (
+              <div key={g.kind}>
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted">{g.kind}</p>
+                <ul className="mt-4 space-y-5">
+                  {g.hosts.map((h) => (
+                    <li key={h.name}>
+                      <h3 className="text-lg font-bold leading-snug">{h.name}</h3>
+                      <p className="mt-1 text-sm font-semibold text-accent">{h.meta}</p>
+                      <p className="mt-2 text-sm leading-relaxed text-muted">{h.text}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </Card>
       </Section>
 
       <CtaBand
