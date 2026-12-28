@@ -39,7 +39,7 @@ export default async function Course({ params }: Props) {
         </ButtonLink>
       </PageHeader>
 
-      <Section kicker="Outcomes" title="What You Take Home">
+      <Section kicker="Outcomes" title="Takeaways">
         <ul className="grid gap-6 md:grid-cols-3">
           {t.outcomes.map((o) => (
             <li key={o}>

@@ -94,7 +94,7 @@ export const packages: Package[] = [
   {
     id: "private-ai",
     group: "sovereign",
-    title: "Private AI on your own servers",
+    title: "On-Premises Private AI",
     forWho: "Teams that want answers from their own documents without sending them to a public AI service.",
     includes: [
       "Model choice for your hardware and local serving (Ollama or vLLM)",
@@ -111,7 +111,7 @@ export const packages: Package[] = [
   {
     id: "support-retainer",
     group: "sovereign",
-    title: "Support after a rollout",
+    title: "Post-Rollout Support",
     forWho: "Clients who ran a pilot or rollout with me and want it kept patched and tested.",
     includes: [
       "Updates and security patches",
@@ -157,7 +157,7 @@ export const packages: Package[] = [
   {
     id: "iso-readiness",
     group: "security",
-    title: "ISO 27001 readiness to audit",
+    title: "ISO 27001 Audit Readiness",
     forWho: "Firms of 1 to 25 people going for certification.",
     includes: [
       "Risk register and Statement of Applicability",
@@ -254,7 +254,7 @@ export const packages: Package[] = [
   {
     id: "white-paper",
     group: "content",
-    title: "White paper or technical guide",
+    title: "White Papers and Guides",
     forWho: "Vendors and consultancies that need a long, sourced guide.",
     includes: ["4,000 to 8,000 words", "Diagrams and a review round with your experts"],
     length: "Per paper",
@@ -264,7 +264,7 @@ export const packages: Package[] = [
   {
     id: "talk",
     group: "content",
-    title: "Keynote or conference talk",
+    title: "Keynotes and Talks",
     forWho: "Conferences, companies and universities.",
     includes: ["A talk built for your audience", "Q&A or a panel seat", "Online or in person"],
     length: "Per talk",

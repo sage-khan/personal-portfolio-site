@@ -12,9 +12,9 @@ export const metadata = pageMeta({
 });
 
 const fit = [
-  { title: "You do the work", text: "You build, research, lead, teach, serve or make things. Commentary on other people's work is not enough." },
-  { title: "Something to show", text: "A product, a paper, a course, a body of work or a result someone can look up. One link will do." },
-  { title: "A point of view", text: "One idea you would defend for an hour, even if most of your field disagrees." },
+  { title: "Practitioner", text: "You build, research, lead, teach, serve or make things. Commentary on other people's work is not enough." },
+  { title: "Proven Work", text: "A product, a paper, a course, a body of work or a result someone can look up. One link will do." },
+  { title: "Point of View", text: "One idea you would defend for an hour, even if most of your field disagrees." },
 ];
 
 const notFit = [
@@ -25,7 +25,7 @@ const notFit = [
 
 const steps = [
   { title: "Reading", text: "Sage reads every application." },
-  { title: "A short call", text: "If it fits, we shape the conversation together." },
+  { title: "Short Call", text: "If it fits, we shape the conversation together." },
   { title: "Recording", text: "A date for the episode, remote or in Granada." },
 ];
 
@@ -123,7 +123,7 @@ export default function Apply() {
         </Card>
       </Section>
 
-      <Section kicker="After" title="What Happens Next">
+      <Section kicker="After" title="Next Steps">
         <ol className="grid gap-6 md:grid-cols-3">
           {steps.map((s, i) => (
             <li key={s.title} className="rounded-lg border border-panel-border bg-panel p-6">

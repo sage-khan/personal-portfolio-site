@@ -17,15 +17,15 @@ export const metadata = pageMeta({
 
 const reasons = [
   {
-    title: "Licences change under you",
+    title: "Licence Risk",
     text: "Vendors reprice at renewal, retire plans and change terms. When your files, chat and identity all sit with one vendor, you take what you are offered.",
   },
   {
-    title: "You cannot inspect what you rent",
+    title: "Black-Box Services",
     text: "If a regulator, a client or your own board asks where the data lives and who can reach it, you should be able to answer from your own records.",
   },
   {
-    title: "AI makes it sharper",
+    title: "AI Exposure",
     text: "Staff already paste contracts and customer data into public chatbots. A private model on your own servers gives them a safe place to do it.",
   },
 ];
@@ -70,7 +70,7 @@ export default function SovereignStack() {
         <div className="grid items-start gap-10 lg:grid-cols-[1.2fr_1fr]">
           <StackDiagram />
           <div className="grid gap-4">
-            <ActionCard title="On your ground">
+            <ActionCard title="On-Premises">
               Your servers, or a host inside the EU that you pick. One sign-in for files, office documents, chat and
               passwords, in tools whose code anyone can read and whose data you can take elsewhere.
             </ActionCard>
@@ -78,7 +78,7 @@ export default function SovereignStack() {
               A language model on your own hardware searches your documents, cites the page it used and respects the same
               team permissions as the file server. Nothing goes to a public AI service.
             </ActionCard>
-            <ActionCard title="Run by your team">
+            <ActionCard title="Team Ownership">
               Monitoring, hardened servers and backups with tested restores come in the base package, with an admin runbook
               and two days of training.
             </ActionCard>
@@ -104,7 +104,7 @@ export default function SovereignStack() {
       <Section kicker="Origins" title="Book First">
         <div className="grid gap-8 md:grid-cols-2">
           <div className="grid gap-4">
-            <ActionCard title="The method">
+            <ActionCard title="Method">
               The assessment follows the logic of the book, which I wrote with my late mentor Rahim Ali. Licences, lock-in,
               total cost and governance come before tools.
             </ActionCard>
@@ -117,7 +117,7 @@ export default function SovereignStack() {
               build agents themselves.
             </ActionCard>
             <ActionCard
-              title="My own tools"
+              title="Tools"
               actions={[
                 { label: "Veritas AI DB", href: links.veritas },
                 { label: "FaroCast", href: links.farocast },

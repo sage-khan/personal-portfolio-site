@@ -16,27 +16,27 @@ export const metadata = pageMeta({
 
 const lines = [
   {
-    title: "Meaning for machine data",
+    title: "Semantic Data",
     text: "Ontologies and knowledge graphs that give sensor data, inspection reports and maintenance records one shared meaning, and language models that help build them from documents.",
   },
   {
-    title: "Agents you can check",
+    title: "Transparent Agents",
     text: "Agents that reason over the graph and show the record behind each answer. Small local models where the data must stay on site.",
   },
   {
-    title: "Trust and provenance",
+    title: "Provenance and Traceability",
     text: "Who changed what, and when. Ledgers and smart contracts where they earn their cost, and plain audit trails where they do not.",
   },
   {
-    title: "Securing agentic systems",
+    title: "Agentic AI Security",
     text: "Threat models for agents, their tools and their knowledge graphs. How these systems get attacked, and which controls hold.",
   },
   {
-    title: "DataOps for industry",
+    title: "Industrial DataOps",
     text: "Data platforms that store each kind of data in the engine that suits it, and delivery pipelines for data and models.",
   },
   {
-    title: "Wind energy",
+    title: "Wind Energy",
     text: "The test bed. Operation and maintenance of wind farms, where SCADA data and a wrong repair call both cost real money.",
   },
 ];
@@ -68,7 +68,7 @@ export default function Research() {
         <div className="mt-6 grid gap-6 md:grid-cols-2">
           <ActionCard
             icon={GraduationCap}
-            title="The doctorate"
+            title="Doctorate"
             actions={[
               { label: "IntelliWind EU", href: links.intelliwind },
               { label: "UGR", href: links.ugr },
@@ -78,7 +78,7 @@ export default function Research() {
             Funded by the <TextLink href={links.msca}>Marie Sk&#322;odowska-Curie Actions</TextLink>, under Dr Juan
             Chiach&iacute;o Ruano and Dr Manuel Chiach&iacute;o Ruano at the Universidad de Granada.
           </ActionCard>
-          <ActionCard icon={Database} title="Engineering and secondments" actions={[{ label: "Veritas AI DB", href: links.veritas }]}>
+          <ActionCard icon={Database} title="Secondments" actions={[{ label: "Veritas AI DB", href: links.veritas }]}>
             Much of the engineering lives in Veritas AI DB. Secondments are at Quantia Ingenier&iacute;a y
             Consultor&iacute;a, the University of Ljubljana and ETH Zurich.
           </ActionCard>

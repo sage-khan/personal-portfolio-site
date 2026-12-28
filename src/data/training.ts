@@ -190,7 +190,7 @@ export const training: TrainingItem[] = [
   {
     id: "team-private-ai",
     kind: "team",
-    title: "Private AI on your own servers",
+    title: "On-Premises Private AI",
     editions: ["1 day", "2 days"],
     audience: "For IT teams that want language models in-house.",
     outcomes: [

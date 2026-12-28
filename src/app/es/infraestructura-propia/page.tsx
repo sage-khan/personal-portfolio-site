@@ -15,15 +15,15 @@ export const metadata = pageMeta({
 
 const motivos = [
   {
-    titulo: "Las licencias cambian",
+    titulo: "Riesgo de licencias",
     texto: "Los proveedores suben precios en la renovación, retiran planes y cambian condiciones. Si sus archivos, su chat y su identidad dependen de uno solo, acepta lo que le ofrezcan.",
   },
   {
-    titulo: "No puede inspeccionar lo que alquila",
+    titulo: "Cajas negras",
     texto: "Si un regulador, un cliente o su consejo pregunta dónde están los datos y quién accede a ellos, debería poder responder con sus propios registros.",
   },
   {
-    titulo: "La IA lo agrava",
+    titulo: "Exposición a la IA",
     texto: "Su personal ya pega contratos y datos de clientes en chatbots públicos. Un modelo en sus propios servidores les da un lugar seguro para hacerlo.",
   },
 ];
@@ -74,7 +74,7 @@ export default function InfraestructuraPropia() {
         <div className="grid items-start gap-10 lg:grid-cols-[1.2fr_1fr]">
           <StackDiagram lang="es" />
           <div className="grid gap-4">
-            <ActionCard title="En su terreno">
+            <ActionCard title="En sus instalaciones">
               En sus servidores o en un proveedor de la UE que usted elige. Un solo inicio de sesión para archivos,
               documentos, chat y contraseñas, con código que se puede leer y datos que se pueden llevar a otro sitio.
             </ActionCard>
@@ -82,7 +82,7 @@ export default function InfraestructuraPropia() {
               Un modelo de lenguaje en su propio hardware busca en sus documentos, cita la página que usó y respeta los
               permisos del servidor de archivos. Nada sale hacia un servicio de IA público.
             </ActionCard>
-            <ActionCard title="En manos de su equipo">
+            <ActionCard title="Equipo propio">
               Monitorización, bastionado y copias con restauración probada, con un manual de operación y dos días de
               formación.
             </ActionCard>
@@ -121,7 +121,7 @@ export default function InfraestructuraPropia() {
             Ollama, ERPNext, gestión de contraseñas y gestión remota de equipos, todo en sus propias máquinas.
           </ActionCard>
           <ActionCard
-            title="Mis herramientas"
+            title="Herramientas"
             actions={[
               { label: "Veritas AI DB", href: links.veritas },
               { label: "FaroCast", href: links.farocast },
