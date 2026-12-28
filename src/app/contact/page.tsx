@@ -62,7 +62,7 @@ export default function Contact() {
             usually come within three working days.
           </p>
         }
-        image={{ src: "/images/headshot.webp", alt: "Portrait of Sage Khan smiling" }}
+        image={{ src: "/images/contact-talk.webp", alt: "Sage Khan in conversation with two people at a university event" }}
       >
         <GroundButton href={site.calendly}>Book a call</GroundButton>
         <SocialIcons />

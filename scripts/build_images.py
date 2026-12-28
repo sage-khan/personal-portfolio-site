@@ -32,6 +32,8 @@ PHOTOS = {
     "research-thinking": ("2021-04-05-studio-thinking-IMG_0927-2.jpg", (0.38, 0.0, 0.90, 0.92), 1100),
     "looking-up": ("2021-04-05-studio-long-coat-looking-up-IMG_0945-2.jpg", (0.0, 0.04, 1.0, 0.66), 1400),
     "looking-back": ("2021-04-05-studio-long-coat-looking-back-IMG_0940-2.jpg", (0.06, 0.20, 1.0, 0.90), 1100),
+    # Dan's choice of 2026-12-28 for Contact; the crop leaves out the event strip at the bottom
+    "contact-talk": ("11102968_10203868561049909_6542458067281562666_o.jpg", (0.085, 0.006, 0.992, 0.872), 1200),
     "writing-laptop": ("2015-xx-laptop-whiteboard-11173413.jpg", (0.0, 0.0, 1.0, 0.94), 960),
 }
 
