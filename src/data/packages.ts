@@ -58,7 +58,7 @@ export const packages: Package[] = [
   {
     id: "sovereign-assessment",
     group: "sovereign",
-    title: "Sovereign Stack Assessment",
+    title: "Sovereign stack assessment",
     forWho:
       "Firms of 20 to 300 people that want to cut licence spend, leave risky SaaS, or keep data and AI under their own control for GDPR, NIS2 or AI Act reasons.",
     includes: [
@@ -77,7 +77,7 @@ export const packages: Package[] = [
   {
     id: "sovereign-pilot",
     group: "sovereign",
-    title: "Sovereign Stack Pilot",
+    title: "Sovereign stack pilot",
     forWho: "One department or up to 50 users, moved to a self-hosted base on your servers or an EU host.",
     includes: [
       "Identity and single sign-on, files and office, chat and passwords",

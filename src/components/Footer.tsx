@@ -47,7 +47,7 @@ export default function Footer() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={asset("/images/brand/sagequest-strip.png")} alt="The SageQuest" width={220} height={75} className="h-14 w-auto" />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/80">
-              {site.role}. Marie Sk&#322;odowska-Curie PhD researcher on{" "}
+              {site.tagline}. PhD research on{" "}
               <a href={links.intelliwind} className="text-line hover:underline" target="_blank" rel="noreferrer">
                 IntelliWind EU
               </a>{" "}
@@ -77,8 +77,8 @@ export default function Footer() {
 
         <div className="mt-10 grid gap-4 rounded-lg border border-white/15 p-5 sm:grid-cols-[1fr_auto] sm:items-center">
           <div>
-            <p className="font-semibold">The SageQuest newsletter</p>
-            <p className="mt-1 text-sm text-white/75">Essays on AI, security, open source and the people who build them. Free.</p>
+            <p className="font-semibold">The SageQuest</p>
+            <p className="mt-1 text-sm text-white/75">Thoughts and insights on AI, security, open-source technology and the people who build them.</p>
           </div>
           <div className="flex flex-wrap gap-3">
             <PlatformButton icon="substack" href={`${links.substack}/subscribe`}>

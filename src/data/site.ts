@@ -5,7 +5,12 @@ export const site = {
   fullName: "Muhammad Danyal \u201cSage\u201d Khan",
   role: "AI and Cybersecurity Professional",
   // The intro line under the name (Dan, 2026-12-27). Real roles only.
-  roles: ["AI & CyS Professional", "MSCA PhD Researcher", "Published Author", "Rhetorician", "Podcaster"],
+  roles: ["AI & CyS Professional", "MSCA PhD Scholar", "Published Author", "Rhetorician"],
+  // Dan's LinkedIn headline (read 2026-12-28), used as the tagline in the footer and on About.
+  tagline: "Secure Trustworthy Autonomous Semantic AI | Ontology, KG | DataOps, Blockchain & IoT | Author | Rhetorician",
+  // The full LinkedIn headline, shown on About.
+  headline:
+    "Coder with Vibes developing Veritas, Symphysis & FaroCast | MSCA PhD Scholar | Author | Secure Trustworthy Autonomous Semantic AI | Ontology, KG | DataOps Blockchain & IoT | Polymath | Polyglot | Rhetorician | Ex-Navy",
   // Public address, used for canonical links, the sitemap and Open Graph cards. No trailing slash.
   // GitHub Pages is the default. A build for Cloudflare Pages or a custom domain sets SITE_URL (see DEPLOY.md).
   url: process.env.SITE_URL || "https://sage-khan.github.io/personal-portfolio-site",
@@ -18,8 +23,9 @@ export const site = {
   showPrices: true,
   priceNote: "Prices exclude VAT. Fixed prices are agreed in writing before work starts.",
 
-  // Patreon. TODO(Dan): put the page URL here and set live to true once the Patreon page is published.
-  patreon: { url: "https://www.patreon.com/", live: false },
+  // Patreon page (Dan, 2026-12-28: show its logo with the other writing platforms).
+  // live turns on the Join button and tiers of /support once the membership tiers are published.
+  patreon: { url: "https://www.patreon.com/c/SageKhan", live: false },
 
   // Vimeo and Rumble are linked only once they hold videos. Set to true when the first mirror is up.
   mirrorsLive: false,

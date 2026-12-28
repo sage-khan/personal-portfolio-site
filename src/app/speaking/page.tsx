@@ -18,7 +18,7 @@ export default function Speaking() {
     <>
       <PageHeader
         kicker="Speaking and media"
-        title="Talks, panels and interviews"
+        title="Talks, Panels and Interviews"
         intro={
           <p>
             I speak to conferences, companies and universities about AI, security and open source, in English, Urdu and
@@ -76,7 +76,7 @@ export default function Speaking() {
       </Section>
 
       <CtaBand
-        title="Invite me to speak"
+        title="Invite Me to Speak"
         text="Send the date, the audience and what you want them to leave with. I reply with a talk outline."
         primary={{ href: mailto("Speaking enquiry"), label: "Invite" }}
       />

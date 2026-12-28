@@ -21,6 +21,7 @@ Before ending a work session (or before any operation that could discard context
 | `project-details.md` | Personal Portfolio Site: Project Details |
 | `software-directory-structure-guide.md` | Devin Standard Project Structure & Architecture Ruleset |
 | `writing-style.md` | Writing Style and Authorship Rules |
+| `web-writing.md` | Writing for the website: headlines, no internal process on pages, credentials once, card titles, photos (Dan, 2026-12-28) |
 
 ### On-demand rules (path-scoped, outside the 150k always-on budget)
 

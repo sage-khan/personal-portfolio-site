@@ -10,7 +10,7 @@ import { asset } from "@/lib/asset";
 export const metadata = pageMeta({
   title: "About",
   description:
-    "Sage Khan (Muhammad Danyal Khan): AI and cybersecurity professional, Marie Skłodowska-Curie PhD researcher on IntelliWind EU at UGR, published author, rhetorician and host of the SageQuest podcast.",
+    "Dan \u201cSage\u201d Khan: polyglot and polymath working where agentic AI, the semantic web, blockchain and cyber security meet. Author, rhetorician and host of the SageQuest podcast.",
   path: "/about/",
   og: "about",
 });
@@ -20,14 +20,19 @@ export default function About() {
     <>
       <PageHeader
         kicker="About"
-        title="Sage Khan"
+        title="Dan &ldquo;Sage&rdquo; Khan"
         intro={
           <>
             <RoleLine className="mb-5" />
             <p>
-              Muhammad Danyal Khan on paper. Sage to most people, Dan to friends. A sailor who became a security engineer,
-              then a researcher, an author and, most recently, a podcaster.
+              Polyglot and polymath, with a professional life that has rarely stayed in one lane. My career ran from naval
+              operations to communication security, then infrastructure and cyber security, and then AI.
             </p>
+            <p className="mt-4">
+              Today I work where agentic AI, the semantic web, blockchain and cyber security meet. Through the SageQuest
+              podcast I also dabble in education and philosophy.
+            </p>
+            <p className="mt-4 text-sm text-white/70">{site.headline}</p>
           </>
         }
         image={{ src: "/images/headshot-white.webp", alt: "Portrait of Sage Khan in a white T-shirt" }}
@@ -36,64 +41,52 @@ export default function About() {
         <SocialIcons />
       </PageHeader>
 
-      <Section kicker="Story" title="From the Bridge to the Lab">
+      <Section kicker="Story" title="The Roller Coaster of Life">
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr]">
           <div className="prose-site">
             <p>
-              Thirteen years of my life went to the Navy. Those years taught me the basics of seafaring and the ways of the
-              maritime domain, and with them came operations, warfare, supply chain, communication and the infrastructure
-              that keeps a ship alive at sea.
+              In 2011 I finished my A Levels with a university offer in hand and a family that needed me close. A friend
+              from the naval academy put it simply. I could go abroad at any point in life, he said, but I would never get
+              another father or mother. I chose the Navy and reported in January 2012.
             </p>
             <p>
-              Communications security came next, and it pulled me into cybersecurity proper. Incident response, digital
-              forensics and security governance became the daily work, and ISO 27001 audit followed later. A master&apos;s
-              in cyber security at NUST is where AI entered the picture. The thesis taught a machine to transcribe noisy
-              Urdu phone calls, and my mentor Rahim Ali opened the door to Linux and open source along the way.
+              The Navy taught me that grades are the smallest part of a person. I stood bridge watches through the night,
+              sailed to Aqaba, Algiers, Portsmouth, St Petersburg and Hamburg, and later served as second in command of a
+              maritime security unit. A fall from a wall on a special forces course left me with a back injury and a lesson
+              in starting again.
             </p>
             <p>
-              Teaching ran alongside the industry work. Students at Iqra University and Bahria University in Karachi learned
-              generative AI, incident response and forensics, while companies got open-source infrastructure and private AI
-              that kept their data at home.
+              Communications security pulled me toward cyber security, and a master&apos;s at NUST-PNEC followed. There I
+              met Rahim Ali, who became my mentor, my co-author and a true friend. He put me through Linux, networks, data
+              centres and the cloud, then AI. My thesis taught a machine to transcribe noisy Urdu phone calls.
             </p>
             <p>
-              The books started with Rahim. We wrote <em>Open for Business</em>{" "}for Taylor &amp; Francis while he worked
-              between surgery and chemotherapy sessions, and we lost him in December 2025. Three more books are on the way,
-              and the same habit of explaining things properly turned into courses for EC-Council Learning and corporate
-              training.
+              The next stretch was hard. I taught part-time, consulted for small firms abroad and wrote books at night. PhD
+              applications came back with &ldquo;your profile is too diverse&rdquo;, so I kept thirty minutes a day for
+              applications, every single day.
             </p>
             <p>
-              Granada has been home since 2025. The Marie Sk&#322;odowska-Curie PhD on{" "}
-              <TextLink href={links.intelliwind}>IntelliWind EU</TextLink> at <TextLink href={links.ugr}>UGR</TextLink>{" "}
-              asks how the data behind autonomous wind farms can be trusted enough to act on. Outside the thesis, I am part
-              of the CD Foundation&apos;s DataOps Initiative and its AI SIG.
+              It paid off. In July 2025 I moved to Granada for a doctorate on{" "}
+              <TextLink href={links.intelliwind}>IntelliWind EU</TextLink> at <TextLink href={links.ugr}>UGR</TextLink>.
+              Rahim, already ill, told me to go. We lost him in December 2025, and the free Linux course on the channel
+              carries his name.
             </p>
             <p>
-              SageQuest is where all of it meets the public. The podcast, the YouTube channel and the newsletter explore the
-              digital and the physical world, from AI and security to philosophy and psychology. The free Linux course in
-              Rahim&apos;s name lives there too.
+              A year after learning to introduce myself in Spanish, I presented my thesis plan to the doctoral committee in
+              Spanish. I build open-source tools, teach whenever I can, and SageQuest is the next ride. Call it my quest to
+              become a sage, if I can manage it in this lifetime.
             </p>
           </div>
-          <div className="space-y-6">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={asset("/images/portrait-bw.webp")}
-              alt="Black and white portrait of Sage Khan in a dark coat"
-              width={832}
-              height={1000}
-              className="w-full rounded-lg object-cover"
-            />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={asset("/images/naval-dress.webp")}
-              alt="Sage Khan in black naval dress uniform on the deck of a museum ship in Portsmouth, 2018"
-              className="w-full rounded-lg object-cover"
-            />
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={asset("/images/naval-dress.webp")}
+            alt="Sage Khan in black naval dress uniform on the deck of a museum ship in Portsmouth, 2018"
+            className="w-full self-start rounded-lg object-cover"
+          />
         </div>
       </Section>
 
-      <Section tint kicker="Record" title="Achievements">
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <Section tint kicker="Record" title="Professional Domains">        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {achievements.map((a) => (
             <Card key={a.title} className="flex flex-col">
               <h3 className="display text-2xl text-accent">{a.title}</h3>

@@ -16,7 +16,7 @@ export default function Courses() {
     <>
       <PageHeader
         kicker="Courses"
-        title="Learn at your own pace"
+        title="Learn at Your Own Pace"
         intro={
           <p>
             Recorded courses I have written and taught, and free material for anyone starting out. For live training for a
@@ -44,7 +44,7 @@ export default function Courses() {
         </div>
       </Section>
       <CtaBand
-        title="New lessons on the channel"
+        title="New Lessons on the Channel"
         text="Free lessons and explainers go up on the SageQuest YouTube channel first."
         primary={{ href: links.youtube, label: "Open the channel" }}
       />

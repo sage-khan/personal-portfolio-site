@@ -35,7 +35,7 @@ export default function SovereignStack() {
     <>
       <PageHeader
         kicker="Sovereign stack"
-        title="Run the company on open source. Keep data and AI on your own ground."
+        title="Run the Company on Open Source, With Data and AI on Your Own Ground"
         intro={
           <p>
             I move companies onto open-source tools they host and control: identity, files, office, chat, passwords, ERP,
@@ -79,7 +79,7 @@ export default function SovereignStack() {
               it used, and respects the same team permissions as the file server. Nothing goes to a public AI service.
             </p>
             <p>
-              Security monitoring, hardened servers and backups with tested restores are part of the base, not extras. An
+              Security monitoring, hardened servers and backups with tested restores come in the base package. An
               admin runbook and two days of training mean your team can run it after I leave.
             </p>
           </div>
@@ -176,7 +176,7 @@ export default function SovereignStack() {
       </Section>
 
       <CtaBand
-        title="See your numbers first"
+        title="See Your Numbers First"
         text="A 20-minute call is enough to tell whether an assessment would pay for itself in your case."
       />
     </>

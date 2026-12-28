@@ -12,7 +12,7 @@ export type Appearance = {
 export const appearances: Appearance[] = [
   {
     id: "tbt",
-    title: "Thought Behind Things",
+    title: "AI, open source and Pakistan's technology choices",
     outlet: "TBT podcast with Syed Muzamil Hasan Zaidi",
     date: "Dec 2026",
     kind: "Podcast",
@@ -134,13 +134,14 @@ export const appearances: Appearance[] = [
   },
 ];
 
-export const featuredOutlets = [
-  "Frontline with Tazmeen Javed (News 99)",
-  "NTN News",
-  "Cloud Native FM",
-  "TBT podcast with Syed Muzamil Hasan Zaidi",
-  "Marketing e IA podcast",
-  "CD Foundation",
+// "Featured On" cards (Dan, 2026-12-28: a visual card for each, with links). ids point into appearances.
+export const featured: { name: string; show: string; kind: string; icon: string; channel: string; ids: string[] }[] = [
+  { name: "News 99", show: "Frontline with Tazmeen Javed", kind: "TV", icon: "youtube", channel: "https://www.youtube.com/@News99HD1", ids: ["wind", "brain-drain", "ai-jobs", "deepseek", "internet"] },
+  { name: "NTN News", show: "Interview", kind: "TV", icon: "youtube", channel: "https://www.youtube.com/@NTNNewsHD", ids: ["ntn"] },
+  { name: "Thought Behind Things", show: "With Syed Muzamil Hasan Zaidi", kind: "Podcast", icon: "youtube", channel: "https://www.youtube.com/@ThoughtBehindThings", ids: ["tbt"] },
+  { name: "Cloud Native FM", show: "With Saim Safder", kind: "Podcast", icon: "youtube", channel: "https://www.youtube.com/@cloudnativefm", ids: ["linux-kernel", "mcp"] },
+  { name: "Marketing e IA", show: "Bilingual podcast", kind: "Podcast", icon: "spotify", channel: "https://open.spotify.com/episode/4nV5vZcevivcBffxeZefTi", ids: ["marketing-ia"] },
+  { name: "CD Foundation", show: "Linux Foundation webinar", kind: "Webinar", icon: "youtube", channel: "https://www.youtube.com/watch?v=SkJ33xHNQMQ", ids: ["cdf-webinar"] },
 ];
 
 export const talkTopics = [

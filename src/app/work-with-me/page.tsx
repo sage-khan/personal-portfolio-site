@@ -17,12 +17,16 @@ export default function WorkWithMe() {
     <>
       <PageHeader
         kicker="Work with me"
-        title="Packages, not open-ended hours"
+        title="AI and Infrastructure You Own and Trust"
         intro={
           <>
             <p>
-              Each package has a clear scope, a length and a written result. Small work has a fixed price. Larger work starts
-              with a short call and a written proposal.
+              Welcome. I help companies run private AI and open-source infrastructure on their own terms, secure it, and
+              train their teams to keep it running.
+            </p>
+            <p className="mt-3">
+              Each package below has a clear scope, a length and a written result. Not sure where to start? A free
+              20-minute call will tell us both.
             </p>
             <p className="mt-3 text-white/70">{site.priceNote}</p>
           </>
@@ -57,37 +61,37 @@ export default function WorkWithMe() {
         </Section>
       ))}
 
-      <Section title="FAQ">
+      <Section title="Questions">
         <Faq
           items={[
             {
-              q: "Where do you work?",
-              a: "From Granada, Spain. Most work is remote. Training days and workshops can be on site; travel is agreed in the proposal.",
+              q: "Where are you based?",
+              a: "I am based in Granada, Spain, and most of my work is remote. Training days and workshops can be held on site, with travel agreed in the proposal.",
             },
             {
               q: "Do you work in Spanish?",
               a: (
                 <>
-                  Yes, at a working level (B2), and my proposals and reports can be in Spanish. See the{" "}
-                  <TextLink href="/es/servicios/">Spanish pages</TextLink>.
+                  Yes. I work in Spanish at a professional level (B2), and proposals and reports can be written in Spanish.
+                  The <TextLink href="/es/servicios/">Spanish pages</TextLink> have the details.
                 </>
               ),
             },
             {
-              q: "How do I pay?",
-              a: "By bank transfer against an invoice, in the stages set out in the proposal. Prices exclude VAT.",
+              q: "How does payment work?",
+              a: "You pay by bank transfer against an invoice, in the stages set out in the proposal. All prices exclude VAT.",
             },
             {
-              q: "Can you sign an NDA?",
-              a: "Yes. I also keep client names off this site unless a client asks to be named.",
+              q: "Will you sign an NDA?",
+              a: "Yes, gladly. Client names also stay off this site unless a client asks to be named.",
             },
             {
-              q: "What if I only need one hour?",
-              a: "Book the expert call. I read your material first, we talk for an hour, and you get a one-page note with next steps.",
+              q: "What if I only need an hour?",
+              a: "Book an expert call. I read your material beforehand, we talk for an hour, and you receive a one-page note with the next steps.",
             },
             {
               q: "Do you resell software or hardware?",
-              a: "No. You buy any subscriptions and hardware straight from the vendor, so my advice is not tied to a margin.",
+              a: "No. You buy subscriptions and hardware directly from the vendor, so my advice is never tied to a margin.",
             },
           ]}
         />

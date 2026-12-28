@@ -8,14 +8,14 @@ import { asset } from "@/lib/asset";
 
 export const metadata = {
   ...pageMeta({
-    title: "Ingeniero de IA y ciberseguridad",
+    title: "Sistemas agénticos y DataOps seguros, fiables y autónomos",
     description:
-      "Sistemas de IA y seguridad auditables, en infraestructura propia. Consultoría, formación y redacción técnica desde Granada.",
+      "Infraestructura e IA con prioridad local y privacidad desde el diseño. Consultoría, formación y redacción técnica desde Granada.",
     path: "/es/",
     og: "es",
     locale: "es_ES",
   }),
-  title: { absolute: "Sage Khan | Ingeniero de IA y ciberseguridad" },
+  title: { absolute: "Sage Khan | Sistemas agénticos y DataOps seguros, fiables y autónomos" },
 };
 
 const servicios = [
@@ -47,19 +47,11 @@ export default function InicioEs() {
           <div className="pb-14 md:pb-20">
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-line">Ingeniero de IA y ciberseguridad</p>
             <h1 className="display mt-4 text-5xl leading-[1.02] sm:text-6xl lg:text-7xl">
-              IA y seguridad auditables, en infraestructura propia.
+              Construyendo sistemas agénticos y DataOps seguros, fiables y autónomos
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">
-              Ayudo a las empresas a usar la IA y sus herramientas de trabajo en sistemas que controlan, y compruebo que esos
-              sistemas son seguros. Investigador doctoral Marie Sk&#322;odowska-Curie en{" "}
-              <a className="text-line hover:underline" href={links.intelliwind} target="_blank" rel="noreferrer">
-                IntelliWind
-              </a>
-              , en la{" "}
-              <a className="text-line hover:underline" href={links.ugr} target="_blank" rel="noreferrer">
-                Universidad de Granada
-              </a>
-              . Coautor de <em>Open for Business</em>{" "}(Taylor &amp; Francis).
+              Infraestructura e IA con prioridad local y privacidad desde el diseño, en equipos que usted controla y con
+              datos que siguen siendo suyos.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <GroundButton href={site.calendly}>Reservar una llamada</GroundButton>
@@ -70,10 +62,10 @@ export default function InicioEs() {
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={asset("/images/hero-portrait.webp")}
-            alt="Sage Khan con traje oscuro, mirando a la cámara"
-            width={853}
-            height={1100}
+            src={asset("/images/hero-halfsuit.webp")}
+            alt="Sage Khan con chaleco y corbata, mirando a la cámara"
+            width={600}
+            height={752}
             className="mx-auto w-64 self-end rounded-t-xl border-x-4 border-t-4 border-line/50 object-cover sm:w-80 md:w-full md:max-w-sm"
           />
         </div>
@@ -118,13 +110,15 @@ export default function InicioEs() {
         </div>
       </Section>
 
-      <Section kicker="Investigación" title="IA segura para parques eólicos">
+      <Section kicker="Investigación" title="Línea de investigación">
         <p className="max-w-3xl leading-relaxed">
-          Mi tesis doctoral desarrolla un marco de seguridad inform&aacute;tica para la operaci&oacute;n y el mantenimiento
-          de parques e&oacute;licos aut&oacute;nomos, con IA, grafos de conocimiento descentralizados, blockchain y contratos
-          inteligentes. Soy investigador Marie Sk&#322;odowska-Curie en la red{" "}
-          <TextLink href={links.intelliwind}>IntelliWind</TextLink>, en la{" "}
-          <TextLink href={links.ugr}>Universidad de Granada</TextLink>.
+          Los agentes de IA ya leen, modifican y actúan sobre los datos de las empresas. Mi investigación estudia cómo
+          hacerlo de forma segura y verificable, con ontologías y grafos de conocimiento que dan a los datos un significado
+          común, agentes que razonan sobre ellos y respuestas que se pueden rastrear hasta el registro de origen.
+        </p>
+        <p className="mt-4 max-w-3xl leading-relaxed">
+          El banco de pruebas es la energía eólica, dentro de <TextLink href={links.intelliwind}>IntelliWind EU</TextLink>{" "}
+          en la <TextLink href={links.ugr}>UGR</TextLink>.
         </p>
       </Section>
 

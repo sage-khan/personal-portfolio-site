@@ -38,7 +38,7 @@ export default function Partners() {
     <>
       <PageHeader
         kicker="Partners"
-        title="The private AI and security layer for your deal"
+        title="The Private AI and Security Layer for Your Deal"
         intro={
           <p>
             You sell the servers, the hosting or the collaboration platform. Your client also asks about AI, security and
@@ -76,7 +76,7 @@ export default function Partners() {
       </Section>
 
       <CtaBand
-        title="Have a deal on the table?"
+        title="Have a Deal on the Table?"
         text="Send me the client's size, sector and what they asked for. I will tell you within a few days which modules fit and what they cost."
         primary={{ href: mailto("Partner enquiry"), label: "Enquire" }}
       />

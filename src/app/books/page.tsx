@@ -52,7 +52,7 @@ export default function Books() {
         </Section>
       ))}
       <CtaBand
-        title="Book talks and workshops"
+        title="Book Talks and Workshops"
         text="Open for Business and Coder with Vibes work well as a talk or a half-day workshop for engineering and leadership teams."
         primary={{ href: "/speaking/", label: "Speaking" }}
       />

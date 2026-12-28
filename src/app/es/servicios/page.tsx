@@ -179,12 +179,13 @@ export default function Servicios() {
     <div lang="es">
       <PageHeader
         kicker="Servicios"
-        title="Paquetes cerrados, no horas sin fin"
+        title="IA e infraestructura propias y de confianza"
         intro={
           <>
             <p>
-              Cada paquete tiene un alcance, una duración y un resultado por escrito. Los trabajos pequeños tienen precio
-              cerrado. Los grandes empiezan con una llamada y una propuesta escrita.
+              Ayudo a las empresas a usar IA privada e infraestructura de código abierto en sus propios
+              términos, a protegerlas y a formar a sus equipos para mantenerlas. Cada paquete tiene un alcance, una duración
+              y un resultado por escrito. ¿No sabe por dónde empezar? Una llamada gratuita de 20 minutos lo aclara.
             </p>
             <p className="mt-3 text-white/70">Los precios no incluyen el IVA. Trabajo en español y en inglés.</p>
           </>

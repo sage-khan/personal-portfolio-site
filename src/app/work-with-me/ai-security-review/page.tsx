@@ -26,12 +26,12 @@ export default function AiSecurityReview() {
     <>
       <PageHeader
         kicker="AI security review"
-        title="Threat-model your agents before someone else does"
+        title="Threat-Model Your Agents Before Someone Else Does"
         intro={
           <p>
             Agents and chatbots now read your email, search your files and call your systems. I review how they are built,
-            find the ways they can be turned against you, and give your engineers a ranked list of fixes. This is a design
-            review with targeted tests, not a red-team exercise.
+            find the ways they can be turned against you, and give your engineers a ranked list of fixes. It is a design
+            review with targeted tests. Red-teaming is out of scope.
           </p>
         }
       >
@@ -41,7 +41,7 @@ export default function AiSecurityReview() {
         </ButtonLink>
       </PageHeader>
 
-      <Section kicker="Method" title="Five steps">
+      <Section kicker="Method" title="Five Steps">
         <ReviewDiagram />
       </Section>
 
@@ -69,7 +69,7 @@ export default function AiSecurityReview() {
         </div>
       </Section>
 
-      <Section id="package" kicker="Package" title="The review">
+      <Section id="package" kicker="Package" title="The Review">
         <div className="grid gap-6 md:grid-cols-2">
           <PackageCard p={pkg("ai-security-review")} hideDetails />
           <PackageCard p={pkg("ai-governance")} />

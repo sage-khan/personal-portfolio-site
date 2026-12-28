@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/meta";
 export const metadata = pageMeta({
   title: "The SageQuest Podcast",
   description:
-    "The SageQuest Podcast: exploring and understanding the digital and physical world. AI, security, open source, philosophy, psychology and science, on YouTube with clips on Instagram, TikTok and Facebook.",
+    "The SageQuest Podcast with Sage Khan: navigating human experience and excellence in the physical, mental, spiritual and digital realm. Technology, philosophy, psychology and science.",
   path: "/podcast/",
   og: "podcast",
 });
@@ -46,14 +46,14 @@ export default function Podcast() {
     <>
       <PageHeader
         kicker="The SageQuest Podcast"
-        title="Exploring and understanding the digital and physical world"
+        title="Navigating Human Experience and Excellence"
         intro={
           <p>
-            Technology next to philosophy, psychology and science, with the people who work on them. Every episode goes up
-            on several platforms, so nothing disappears when one of them changes its rules.
+            Conversations on the physical, mental, spiritual and digital sides of life. Technology sits next to philosophy,
+            psychology and science, so you leave each episode with one idea you can use and a few questions worth keeping.
           </p>
         }
-        image={{ src: "/images/looking-back.webp", alt: "Sage Khan in a long black coat, looking back over his shoulder" }}
+        image={{ src: "/images/podcast-cover.webp", alt: "The SageQuest podcast cover, Sage Khan in a black jacket, deep in thought" }}
       >
         <GroundButton href={links.youtube}>Watch</GroundButton>
         <ButtonLink href="/podcast/apply/" tone="ghost-light">
@@ -102,7 +102,7 @@ export default function Podcast() {
             <h3 className="font-bold">Partners</h3>
             <p className="mt-2 leading-relaxed text-muted">
               Companies that want to sponsor an episode or a season, or to make a series together, write through the
-              contact page. The guest form is for guests only.
+              contact page.
             </p>
             <p className="mt-4">
               <TextLink href="/contact/">Contact</TextLink>
@@ -113,7 +113,7 @@ export default function Podcast() {
 
       <Section tint kicker="Support" title="Keep It Free">
         <p className="max-w-3xl leading-relaxed">
-          Episodes and courses stay free. For those who want to back the work, a membership with early videos and live Q&amp;A is on its way.{" "}
+          Episodes and courses stay free. If they help you, you can back the work and keep it that way.{" "}
           <TextLink href="/support/">Support</TextLink>
         </p>
       </Section>

@@ -23,7 +23,7 @@ export default function Support() {
     <>
       <PageHeader
         kicker="Support"
-        title="Keep the free work coming"
+        title="Keep the Free Work Coming"
         intro={
           <p>
             The essays, episodes and the Linux course are free and will stay free. If they help you, a small monthly
@@ -74,7 +74,7 @@ export default function Support() {
       </Section>
 
       <CtaBand
-        title="Hear when it opens"
+        title="Hear When It Opens"
         text="The newsletter is the first place I announce new courses, episodes and the Patreon page."
         primary={{ href: `${links.substack}/subscribe`, label: "Subscribe" }}
       />

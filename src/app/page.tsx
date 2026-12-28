@@ -1,30 +1,39 @@
 import Link from "next/link";
 import { ArrowRight, Server, ShieldCheck, GraduationCap } from "lucide-react";
 import { ButtonLink, Card, CtaBand, GroundButton, RoleLine, Section, TextLink } from "@/components/ui";
-import { PlatformButton, SocialIcons } from "@/components/Social";
+import { SocialIcons } from "@/components/Social";
+import Highlights from "@/components/Highlights";
+import { FeaturedCards, PlatformCards } from "@/components/Showcase";
+import { highlights } from "@/data/highlights";
 import ArticleList from "@/components/ArticleList";
 import { StackDiagram } from "@/components/Diagrams";
 import { links, site } from "@/data/site";
-import { featuredOutlets } from "@/data/media";
 import { pkg, formatPrice } from "@/data/packages";
 import { pageMeta } from "@/lib/meta";
 import { asset } from "@/lib/asset";
 
 export const metadata = {
   ...pageMeta({
-    title: "AI & CyS Professional, MSCA PhD Researcher, Author",
+    title: "Secure, Trustworthy, Autonomous Agentic and DataOps Systems",
     description:
-      "AI and security you can audit, on infrastructure you own. Consulting, corporate training, research, books and the SageQuest podcast by Sage Khan in Granada, Spain.",
+      "Local-first, privacy-first infrastructure and AI systems. Consulting, training, research, books and the SageQuest podcast by Sage Khan in Granada, Spain.",
     path: "/",
   }),
-  title: { absolute: "Sage Khan | AI & CyS Professional, MSCA PhD Researcher, Author" },
+  title: { absolute: "Sage Khan | Secure, Trustworthy, Autonomous Agentic and DataOps Systems" },
 };
 
-const proof = [
-  { value: "2", label: "books published, three more on the way with Taylor & Francis, Routledge and Business Expert Press" },
-  { value: "1", label: "video course live with EC-Council Learning, three more in production" },
-  { value: "50+", label: "published essays on AI, security and open source" },
-  { value: "2", label: "open-source packages on PyPI, plus FaroCast and Veritas AI DB" },
+const essayPlatforms = [
+  { icon: "substack", name: "Substack", text: "Essays and subscriber notes.", href: links.substack },
+  { icon: "linkedin", name: "LinkedIn", text: "The SageQuest newsletter.", href: links.linkedinNewsletter },
+  { icon: "medium", name: "Medium", text: "Essays open to every reader.", href: links.medium },
+  { icon: "patreon", name: "Patreon", text: "Members' notes and early episodes.", href: site.patreon.url },
+];
+
+const sagequestPlatforms = [
+  { icon: "youtube", name: "YouTube", text: "Full episodes and courses.", href: links.youtube },
+  { icon: "linkedin", name: "LinkedIn", text: "The SageQuest page.", href: links.linkedinPage },
+  { icon: "instagram", name: "Instagram", text: "Clips and short takes.", href: links.instagram },
+  { icon: "tiktok", name: "TikTok", text: "Clips.", href: links.tiktok },
 ];
 
 const offers = [
@@ -60,19 +69,10 @@ export default function Home() {
           <div className="pb-14 md:pb-20">
             <RoleLine />
             <h1 className="display mt-4 text-5xl leading-[1.02] sm:text-6xl lg:text-7xl">
-              AI and security you can audit, on infrastructure you own.
+              Building Secure, Trustworthy, Autonomous Agentic and DataOps Systems
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">
-              Private AI, open-source infrastructure and security reviews for companies that want to own their stack. Behind
-              that work sit years in the Navy, a Marie Sk&#322;odowska-Curie PhD on{" "}
-              <a className="text-line underline-offset-4 hover:underline" href={links.intelliwind} target="_blank" rel="noreferrer">
-                IntelliWind EU
-              </a>{" "}
-              at{" "}
-              <a className="text-line underline-offset-4 hover:underline" href={links.ugr} target="_blank" rel="noreferrer">
-                UGR
-              </a>
-              , <em>Open for Business</em>{" "}(Taylor &amp; Francis) and the SageQuest podcast.
+              Local-first, privacy-first infrastructure and AI that runs on hardware you own, with data that stays yours.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <GroundButton href={site.calendly}>Book a call</GroundButton>
@@ -81,25 +81,16 @@ export default function Home() {
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={asset("/images/hero-portrait.webp")}
-            alt="Sage Khan in a dark suit, looking at the camera"
-            width={853}
-            height={1100}
+            src={asset("/images/hero-halfsuit.webp")}
+            alt="Sage Khan in a waistcoat and tie, looking at the camera"
+            width={600}
+            height={752}
             className="mx-auto w-64 self-end rounded-t-xl border-x-4 border-t-4 border-line/50 object-cover sm:w-80 md:w-full md:max-w-sm"
           />
         </div>
       </section>
 
-      <section className="border-b border-panel-border bg-panel">
-        <dl className="mx-auto grid max-w-6xl gap-6 px-5 py-10 sm:grid-cols-2 lg:grid-cols-4">
-          {proof.map((p) => (
-            <div key={p.label}>
-              <dt className="display text-4xl text-accent">{p.value}</dt>
-              <dd className="mt-1 text-sm leading-relaxed text-muted">{p.label}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
+      <Highlights items={highlights} />
 
       <Section kicker="Work with me" title="Services" intro="Most clients start with a short call or a fixed-price assessment. Bigger work follows only if the first step proves useful.">
         <div className="grid gap-6 md:grid-cols-3">
@@ -147,25 +138,25 @@ export default function Home() {
       </Section>
 
       <Section kicker="Research" title="Line of Research">
-        <div className="grid items-center gap-10 md:grid-cols-[1fr_1.2fr]">
+        <div className="grid items-center gap-10 md:grid-cols-[1fr_1.4fr]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={asset("/images/looking-up.webp")}
-            alt="Sage Khan in a long black coat, looking up"
-            width={1400}
-            height={868}
-            className="w-full rounded-lg object-cover"
+            src={asset("/images/research-desk.webp")}
+            alt="Sage Khan at a desk with papers, pen to his chin, thinking"
+            width={292}
+            height={545}
+            className="mx-auto w-full max-w-xs rounded-lg object-cover"
           />
           <div>
             <p className="leading-relaxed">
-              The doctorate builds a secure IT framework for running autonomous wind farms. AI, decentralised knowledge graphs,
-              blockchain and smart contracts work together so that operators can trust the data behind each maintenance
-              decision. The project sits in the Marie Sk&#322;odowska-Curie network{" "}
-              <TextLink href={links.intelliwind}>IntelliWind EU</TextLink>, at <TextLink href={links.ugr}>UGR</TextLink>.
+              AI agents now read company data, change it and act on it. My research asks how to make that safe and
+              checkable. Ontologies and knowledge graphs give the data one shared meaning, agents reason over it, and every
+              answer can be traced back to the record it came from.
             </p>
             <p className="mt-4 leading-relaxed">
-              The same questions come up in every company I work with. Where did this data come from, who changed it, and can
-              we prove it? Research and client work feed each other.
+              The test bed is wind energy, where a wrong maintenance call on a turbine is expensive. The work is part of{" "}
+              <TextLink href={links.intelliwind}>IntelliWind EU</TextLink> at <TextLink href={links.ugr}>UGR</TextLink>, and
+              the same questions come up in every company I work with.
             </p>
             <p className="mt-5">
               <TextLink href="/research/">Research</TextLink>
@@ -174,60 +165,60 @@ export default function Home() {
         </div>
       </Section>
 
-      <Section tint kicker="Writing" title="Essays" intro="The full version goes out on Substack first. Medium gets a shorter cut.">
-        <ArticleList limit={3} compact source="Substack" />
+      <Section
+        tint
+        kicker="Writing"
+        title="Essays"
+        intro="Thoughts and insights on AI, security, open-source technology and the people who build them."
+      >
+        <PlatformCards items={essayPlatforms} />
+        <h3 className="mt-10 text-sm font-semibold uppercase tracking-[0.2em] text-muted">Latest</h3>
+        <div className="mt-4">
+          <ArticleList limit={3} compact source="Substack" />
+        </div>
         <div className="mt-6 flex flex-wrap gap-3">
           <ButtonLink href={`${links.substack}/subscribe`}>Subscribe</ButtonLink>
           <ButtonLink href="/writing/" tone="secondary">
-            Archive
+            All Essays
           </ButtonLink>
         </div>
       </Section>
 
-      <Section kicker="SageQuest" title="Exploring and understanding the digital and physical world">
-        <div className="grid items-center gap-10 md:grid-cols-[1.2fr_1fr]">
+      <Section kicker="SageQuest" title="The SageQuest Podcast">
+        <div className="grid items-center gap-10 md:grid-cols-[1fr_1.2fr]">
           <div>
             <p className="leading-relaxed">
-              SageQuest is the podcast, the YouTube channel and the newsletter in one. Technology sits next to philosophy,
-              psychology and science, in long conversations, solo explainers and free courses. Clips follow on Instagram,
-              TikTok and Facebook.
+              Conversations on the physical, mental, spiritual and digital sides of life. Technology sits next to
+              philosophy, psychology and science, with guests who build things and think hard about them.
             </p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <PlatformButton icon="youtube" href={links.youtube} tone="default">
-                Watch
-              </PlatformButton>
-              <PlatformButton icon="substack" href={`${links.substack}/subscribe`} tone="default">
-                Read
-              </PlatformButton>
-              <ButtonLink href="/podcast/" tone="secondary">
-                Podcast
-              </ButtonLink>
-            </div>
+            <p className="mt-4 leading-relaxed">
+              You come away with one idea you can use and a few questions worth keeping. The full courses are free on the
+              channel too.
+            </p>
+            <p className="mt-5">
+              <TextLink href="/podcast/">Podcast</TextLink>
+            </p>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={asset("/images/speaking-podium.webp")}
-            alt="Sage Khan speaking at a podium"
-            width={1400}
-            height={891}
+            src={asset("/images/sagequest-banner.webp")}
+            alt="The SageQuest Podcast with Sage Khan"
+            width={1600}
+            height={900}
             className="w-full rounded-lg object-cover"
           />
         </div>
+        <div className="mt-8">
+          <PlatformCards items={sagequestPlatforms} />
+        </div>
       </Section>
 
-      <section className="border-y border-panel-border bg-panel">
-        <div className="mx-auto max-w-6xl px-5 py-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted">Featured on</p>
-          <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-3 text-sm font-semibold">
-            {featuredOutlets.map((o) => (
-              <li key={o}>{o}</li>
-            ))}
-          </ul>
-          <p className="mt-4 text-sm">
-            <TextLink href="/speaking/">Speaking</TextLink>
-          </p>
-        </div>
-      </section>
+      <Section tint kicker="Media" title="Featured On">
+        <FeaturedCards />
+        <p className="mt-6 text-sm">
+          <TextLink href="/speaking/">Speaking</TextLink>
+        </p>
+      </Section>
 
       <CtaBand />
     </>

@@ -4,6 +4,14 @@ export type LinkItem = { label: string; url: string };
 
 export const publications: { title: string; venue: string; date: string; note: string; links: LinkItem[] }[] = [
   {
+    title:
+      "Enhancing LLM-Based Ontology and Knowledge Graph Creation via Formal Concept Analysis for Wind-Turbine Maintenance: From Class Recognition to Source-Grounded Construction",
+    venue: "Complex Networks 2026, Granada",
+    date: "December 2026",
+    note: "Formal Concept Analysis guides a language model as it builds an ontology and a knowledge graph from wind-turbine maintenance documents, with every class traced to its source. Proceedings with Springer.",
+    links: [{ label: "The story behind it", url: "https://sagequest.substack.com/p/why-i-want-machines-to-build-meaning" }],
+  },
+  {
     title: "Code-Switched Urdu ASR for Noisy Telephonic Environment",
     venue: "arXiv",
     date: "2023",
@@ -119,26 +127,26 @@ export const courses: { title: string; who: string; status: string; text: string
   {
     title: "NetOps Demystified",
     who: "EC-Council Learning",
-    status: "In production",
+    status: "Coming soon",
     text: "From manual network administration to automated, tested network operations: software-defined networking, infrastructure as code with Ansible and Terraform, and observability.",
   },
   {
     title: "Hands-On Blockchain Forensics",
     who: "EC-Council Learning",
-    status: "In production",
+    status: "Coming soon",
     text: "Tracing transactions, attributing wallets and investigating smart-contract exploits with open-source tools and public chain data.",
   },
   {
     title: "Build Enterprise Private Blockchain Apps with Hyperledger Besu",
     who: "EC-Council Learning",
-    status: "In production",
+    status: "Coming soon",
     text: "A permissioned Ethereum network on Besu with QBFT consensus, privacy groups, smart contracts, hardening and monitoring, ending in a supply-chain provenance network.",
   },
   {
     title: "Learn Linux with Rahim Ali",
     who: "SageQuest, free",
     status: "Free",
-    text: "Linux from the first command upwards, from the classes of my late mentor Rahim Ali. Lesson notes and labs are on GitHub; videos go up on the SageQuest channel.",
+    text: "Linux from the first command upwards, from the classes of my late mentor Rahim Ali. Lesson notes and labs are on GitHub, and the videos are on the SageQuest channel.",
     url: links.linuxCourse,
     cta: "Open the course",
   },
@@ -147,11 +155,11 @@ export const courses: { title: string; who: string; status: string; text: string
 // Achievement cards on the About page (Dan, 2026-12-27: cards instead of a timeline). Facts only, two or three each.
 export const achievements: { title: string; points: string[]; link?: LinkItem }[] = [
   {
-    title: "Navy",
+    title: "Naval operations",
     points: [
-      "Thirteen years at sea and ashore, from bridge watches to maritime security patrols",
-      "Operations, warfare, supply chain, communication and infrastructure, learned on the job",
-      "Cyber and information warfare doctrine in the final years",
+      "More than a decade at sea and ashore, from bridge watches to maritime security patrols",
+      "Operations, communication and the infrastructure that keeps a ship running",
+      "Cyber and information warfare doctrine",
     ],
   },
   {
@@ -174,8 +182,9 @@ export const achievements: { title: string; points: string[]; link?: LinkItem }[
   {
     title: "Research",
     points: [
-      "Marie Sk\u0142odowska-Curie doctoral researcher on IntelliWind EU at the Universidad de Granada",
-      "Industry secondment with Quantia Ingenier\u00eda y Consultor\u00eda on a cognitive digital twin",
+      "Doctoral research on IntelliWind EU at the Universidad de Granada, funded by Marie Sk\u0142odowska-Curie Actions",
+      "Industrial secondment at Quantia Ingenier\u00eda y Consultor\u00eda",
+      "Academic secondments at the University of Ljubljana and ETH Zurich",
       "Founder of Veritas AI DB, an ontology-driven data platform with provenance on every record",
     ],
     link: { label: "Research", url: "/research/" },
@@ -185,15 +194,16 @@ export const achievements: { title: string; points: string[]; link?: LinkItem }[
     points: [
       "Open for Business with the late Rahim Ali, Taylor & Francis, 2025",
       "Warrior | Philosopher: Rise of Reyes, a novel, 2025",
-      "Three more on the way with Routledge, Taylor & Francis and Business Expert Press",
+      "Third-Party Risk Assessment with AI, Routledge, 2026",
+      "Coder with Vibes, Not a Vibe Coder, Taylor & Francis, 2027",
     ],
     link: { label: "Books", url: "/books/" },
   },
   {
     title: "Educator",
     points: [
-      "Taught generative AI, incident response and digital forensics at Iqra University and Bahria University",
-      "AI Algorithmic Auditing in Action, live with EC-Council Learning on CodeRed, three more courses in production",
+      "Taught at various universities and institutes including NUST-PNEC, IU and BUKC",
+      "Four courses for EC-Council Learning, starting with AI Algorithmic Auditing in Action on CodeRed",
       "Corporate workshops on AI, security and open source",
     ],
     link: { label: "Training", url: "/training/" },
@@ -210,9 +220,9 @@ export const achievements: { title: string; points: string[]; link?: LinkItem }[
   {
     title: "SageQuest",
     points: [
-      "Podcast and YouTube channel, live since December 2026",
-      "Newsletter on Substack and LinkedIn",
-      "Free course: Learn Linux with Rahim Ali",
+      "Long conversations that join technology with philosophy, psychology and science",
+      "Plain explainers for people who want to understand AI, not just talk about it",
+      "Free courses, starting with Learn Linux with Rahim Ali",
     ],
     link: { label: "Podcast", url: "/podcast/" },
   },
@@ -220,7 +230,7 @@ export const achievements: { title: string; points: string[]; link?: LinkItem }[
     title: "Open source",
     points: [
       "Symphysis and Text2OfficeProcessor on PyPI, FaroCast on GitHub",
-      "Part of the CD Foundation DataOps Initiative and AI SIG",
+      "Active member of the CDF DataOps Initiative and AI SIG",
       "Local-first, open-source-first stacks for companies that want their data at home",
     ],
     link: { label: "Projects", url: "/open-source/" },

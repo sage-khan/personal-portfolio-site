@@ -21,12 +21,6 @@ const formats = [
   { title: "Built for you", text: "Your sector, your tools and your own projects or incidents as the worked examples." },
 ];
 
-const statusText: { s: TrainingItem["status"]; text: string }[] = [
-  { s: "Ready to run", text: "Materials, labs and assessments are written, and the course can be booked for the next free dates." },
-  { s: "Ready to plan", text: "Built from work I do for clients. The outline is fitted to your group before booking, so allow two to three weeks." },
-  { s: "Designed, labs in build", text: "Outline and brochure are done. The labs are being finished, and first dates are agreed with you." },
-];
-
 function priceLine(t: TrainingItem) {
   if (site.showPrices && t.from) return `${formatPrice(t.from)}, excl. VAT`;
   return t.kind === "workshop" ? "Per seat" : "Priced in a written proposal";
@@ -41,7 +35,7 @@ function TrainingCard({ t }: { t: TrainingItem }) {
     <article className="flex h-full flex-col rounded-lg border border-panel-border bg-panel p-6">
       <div className="flex flex-wrap items-start justify-between gap-2">
         <h3 className="text-lg font-bold leading-snug">{t.title}</h3>
-        <Tag>{t.status}</Tag>
+        {t.status === "Ready to run" && <Tag>Open for booking</Tag>}
       </div>
       <p className="mt-2 text-sm leading-relaxed text-muted">{t.audience}</p>
       <ul className="mt-4 space-y-2 text-sm">
@@ -56,8 +50,8 @@ function TrainingCard({ t }: { t: TrainingItem }) {
       <div className="mt-auto pt-5">
         <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm">
           <dt className="font-semibold">Length</dt>
-          <dd className="text-muted">{t.editions.join("; ")}</dd>
-          <dt className="font-semibold">Delivery</dt>
+          <dd className="text-muted">{t.editions.join(", ")}</dd>
+          <dt className="font-semibold">Format</dt>
           <dd className="text-muted">{t.delivery}</dd>
           <dt className="font-semibold">Price</dt>
           <dd className="text-muted">{priceLine(t)}</dd>
@@ -77,12 +71,11 @@ export default function Training() {
     <>
       <PageHeader
         kicker="Training"
-        title="Courses where people practise, not just listen"
+        title="Hands-On Training in AI, Security and Open Source"
         intro={
           <p>
-            I have taught at universities, trained officers and engineers, and written video courses for EC-Council
-            Learning. Every course here has labs, and each one is built around the work your people do on Monday morning.
-            Open workshops are sold per seat, while team courses and bootcamps are priced for the group.
+            Workshops, team courses and bootcamps with real labs. Your people leave able to do the work, on the tools they
+            use every day.
           </p>
         }
         image={{ src: "/images/teaching-lectern.webp", alt: "Sage Khan teaching a class from a lectern" }}
@@ -167,27 +160,21 @@ export default function Training() {
             </Card>
           ))}
         </div>
-        <h3 className="mt-10 font-bold">Status Key</h3>
-        <dl className="mt-3 grid max-w-3xl gap-3 text-sm">
-          {statusText.map((x) => (
-            <div key={x.s}>
-              <dt className="font-semibold">{x.s}</dt>
-              <dd className="text-muted">{x.text}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted">
+        <p className="mt-8 max-w-3xl text-sm leading-relaxed text-muted">
+          Each course is fitted to your group before booking, so allow two to three weeks for the outline.
+        </p>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted">
           Each participant gets a certificate of attendance with the dates, hours and topics. These are not vendor
           certifications. Companies in Spain can often fund training through their FUNDAE credit, so ask me about the
           course documents the scheme needs. {site.priceNote}
         </p>
         <p className="mt-3 text-sm">
-          Looking for a recorded course? <TextLink href="/courses/">See my published courses</TextLink>.
+          Recorded courses are on the <TextLink href="/courses/">courses</TextLink> page.
         </p>
       </Section>
 
       <CtaBand
-        title="Plan a course for your team"
+        title="Plan a Course for Your Team"
         text="Tell me who will attend, what they do day to day and what should change after the course. I will send an outline and a proposal."
         primary={{ href: mailto("Training proposal request"), label: "Proposal" }}
         secondary={{ href: site.calendly, label: "Book a call" }}

@@ -15,8 +15,8 @@ export default function Thesis() {
     <>
       <PageHeader
         kicker="The thesis"
-        title="Own your stack. Own your data. Own your AI."
-        intro={<p>The idea behind everything I sell, teach and write. It is short on purpose.</p>}
+        title="Own Your Stack, Your Data and Your AI"
+        intro={<p>The idea behind my consulting, teaching and writing.</p>}
       />
       <Section>
         <article className="prose-site mx-auto max-w-3xl text-[1.05rem]">
@@ -76,7 +76,7 @@ export default function Thesis() {
             <li>Own the layers that hold your identity, your documents and your AI. Rent the rest on purpose.</li>
             <li>Move in small, reversible steps. A pilot with tested backups beats a big-bang migration.</li>
             <li>Train your own people to run it. Independence from one vendor should not become dependence on one consultant.</li>
-            <li>Keep logs and evidence by default, so the audit is a printout rather than a project.</li>
+            <li>Keep logs and evidence by default, so the audit becomes a printout.</li>
           </ul>
           <p>
             None of this is new. It is how navies, banks and power grids have thought about critical systems for a long
@@ -89,7 +89,7 @@ export default function Thesis() {
         </article>
       </Section>
       <CtaBand
-        title="Want to see what this means for your company?"
+        title="What Would This Mean for Your Company?"
         text="Start with a 20-minute call. If an assessment makes sense, you will get a fixed price before anything starts."
       />
     </>

@@ -18,7 +18,7 @@ export default function Iso27001() {
     <>
       <PageHeader
         kicker="ISO 27001"
-        title="From gap assessment to certification audit"
+        title="From Gap Assessment to Certification Audit"
         intro={
           <p>
             A security management system that your staff actually follow, and the evidence to show it. The policies are
@@ -32,7 +32,7 @@ export default function Iso27001() {
         </ButtonLink>
       </PageHeader>
 
-      <Section kicker="The path" title="Four rungs">
+      <Section kicker="The path" title="Four Rungs">
         <IsoLadder />
       </Section>
 

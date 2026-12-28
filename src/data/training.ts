@@ -28,19 +28,19 @@ export const kinds: { id: TrainingKind; title: string; intro: string }[] = [
     id: "workshop",
     title: "Public workshops",
     intro:
-      "Live online sessions of half a day or a day, open to anyone, priced per seat. A workshop runs once eight seats are booked; dates go out on the newsletter first.",
+      "Live online sessions of half a day or a day, open to anyone and priced per seat. Dates go out on the newsletter.",
   },
   {
     id: "team",
     title: "Team training",
     intro:
-      "In-house courses of one to seven days for one organisation, on site or online, priced for the group (up to 15 people unless the course says otherwise). Examples and exercises use your sector and your tools.",
+      "Courses of one to seven days for one organisation, on site or online, for up to 15 people. The examples use your sector and your tools.",
   },
   {
     id: "bootcamp",
     title: "Bootcamps",
     intro:
-      "Longer programmes for people changing role or for a new team. Work is done in small teams, with a capstone at the end.",
+      "Longer programmes for people changing role or for a new team, worked in small groups with a capstone at the end.",
   },
 ];
 
@@ -51,7 +51,7 @@ export const training: TrainingItem[] = [
     kind: "workshop",
     title: "Private AI on your own computer",
     editions: ["Half day, online"],
-    audience: "Anyone who wants to ask an AI about their own documents without uploading them to a public service.",
+    audience: "For anyone who wants AI on their own documents without uploading them.",
     outcomes: [
       "A local model running on your laptop with Ollama",
       "A small document chatbot that cites the page each answer came from",
@@ -64,9 +64,9 @@ export const training: TrainingItem[] = [
   {
     id: "ws-coding-agents",
     kind: "workshop",
-    title: "Coding with AI agents without losing your judgement",
+    title: "Coding with AI agents",
     editions: ["Half day, online"],
-    audience: "Developers and students who use Claude Code, Cursor or a similar agent and want to stay in charge of what gets built.",
+    audience: "For developers who use Claude Code, Cursor or similar agents.",
     outcomes: [
       "A rule file and review routine you can reuse in your own repository",
       "A habit of reading the agent's plan and diff before you accept it",
@@ -79,9 +79,9 @@ export const training: TrainingItem[] = [
   {
     id: "ws-n8n",
     kind: "workshop",
-    title: "Automate office work with n8n on your own server",
+    title: "Office automation with n8n",
     editions: ["Half day, online"],
-    audience: "Small business owners, office managers and freelancers who repeat the same steps across email, sheets and forms.",
+    audience: "For small firms and freelancers who repeat the same steps every week.",
     outcomes: [
       "Two working workflows, built during the session",
       "A self-hosted n8n instance you control, with its credentials kept out of the workflows",
@@ -94,9 +94,9 @@ export const training: TrainingItem[] = [
   {
     id: "ws-spark-k8s",
     kind: "workshop",
-    title: "DevOps for data: Spark on Kubernetes",
+    title: "Spark on Kubernetes for data teams",
     editions: ["Half day, online"],
-    audience: "Data engineers and platform teams whose Spark jobs still run outside their delivery pipeline.",
+    audience: "For data engineers and platform teams.",
     outcomes: [
       "A Spark job packaged as a container and run on a local Kubernetes cluster",
       "A pipeline that checks code and dependencies before a job ships",
@@ -110,8 +110,8 @@ export const training: TrainingItem[] = [
     id: "ws-first-24h",
     kind: "workshop",
     title: "The first 24 hours of an incident",
-    editions: ["One day, online"],
-    audience: "IT, operations and security staff who may be first on scene, and the managers they report to.",
+    editions: ["1 day, online"],
+    audience: "For IT and security staff who may be first on scene, and their managers.",
     outcomes: [
       "A severity matrix and a custody form ready for your own team",
       "A first-hour command card for Linux systems",
@@ -126,14 +126,13 @@ export const training: TrainingItem[] = [
   {
     id: "team-ai-pm",
     kind: "team",
-    title: "Grounded AI for Project Managers",
-    editions: ["Executive day (1 day, no installs)", "Two-day accelerator", "Three-day practitioner"],
-    audience: "Project, programme and PMO professionals. No programming needed.",
+    title: "Grounded AI for project managers",
+    editions: ["1 day, no installs", "2 days", "3 days"],
+    audience: "For project and PMO professionals. No programming needed.",
     outcomes: [
       "A project folder under version control with a tested prompt library",
       "A status-report skill and a one-page AI use policy for your project",
       "A private chatbot over your project documents, with citations you can check",
-      "A plan for automating one of your own recurring tasks",
     ],
     delivery: "On site or live online. Every exercise is done by hand first, then with AI.",
     from: { eur: 1500, unit: "for the group (1 day)", unitEs: "para el grupo (1 día)" },
@@ -143,14 +142,13 @@ export const training: TrainingItem[] = [
   {
     id: "team-evidence-first",
     kind: "team",
-    title: "Evidence First: incident response on Linux",
-    editions: ["The First 24 Hours (1 day)", "Incident Handler Essentials (2 days)", "Linux DFIR Practitioner (3 days)", "Incident Response in Depth (5 days)", "The DFIR Intensive (7 days)"],
-    audience: "Incident handlers, system administrators, SOC analysts and new response teams.",
+    title: "Incident response on Linux",
+    editions: ["1, 2, 3, 5 or 7 days"],
+    audience: "For incident handlers, system administrators and SOC analysts.",
     outcomes: [
       "One fictional intrusion followed from alert to report, on open-source tools",
       "Evidence collected and kept so that it holds up (ISO/IEC 27037)",
       "Memory, disk, logs and network traces merged into one timeline (3 days and up)",
-      "A tested view of where an AI agent helps an investigation and where it can be misled",
     ],
     delivery: "On site or live online, at least 70% hands-on. Synthetic evidence only, no client data.",
     from: { eur: 1500, unit: "for the group (1 day)", unitEs: "para el grupo (1 día)" },
@@ -160,9 +158,9 @@ export const training: TrainingItem[] = [
   {
     id: "team-forensics",
     kind: "team",
-    title: "Digital forensics on a Linux bench",
-    editions: ["Digital Forensics Examiner (3 days)", "Digital Forensics in Depth (5 days, with a mock cross-examination)"],
-    audience: "Investigators, analysts and IT staff who examine devices for internal, civil or criminal cases. Up to 16 people.",
+    title: "Digital forensics with open-source tools",
+    editions: ["3 days", "5 days, with a mock cross-examination"],
+    audience: "For investigators, analysts and IT staff. Up to 16 people.",
     outcomes: [
       "A complete examination done with open-source tools, from imaging to report",
       "Tools tested before they are trusted, and their limits written down",
@@ -175,9 +173,9 @@ export const training: TrainingItem[] = [
   {
     id: "team-linux",
     kind: "team",
-    title: "Linux from the first command to your own server",
-    editions: ["Three days", "Five days, with an incident response thread"],
-    audience: "Windows administrators, junior engineers and analysts who need to work on Linux servers.",
+    title: "Linux for administrators",
+    editions: ["3 days", "5 days"],
+    audience: "For Windows administrators, junior engineers and analysts.",
     outcomes: [
       "Users, permissions, packages, services, logs and networking on Ubuntu",
       "A small server set up and locked down by each participant",
@@ -192,8 +190,8 @@ export const training: TrainingItem[] = [
     id: "team-private-ai",
     kind: "team",
     title: "Private AI on your own servers",
-    editions: ["One day", "Two days"],
-    audience: "IT teams that want language models and document search in-house.",
+    editions: ["1 day", "2 days"],
+    audience: "For IT teams that want language models in-house.",
     outcomes: [
       "A model chosen for your hardware and served with Ollama or vLLM",
       "Search over your documents with cited answers and access per team",
@@ -207,8 +205,8 @@ export const training: TrainingItem[] = [
     id: "team-own-stack",
     kind: "team",
     title: "Run your company on open source",
-    editions: ["Two days for IT administrators"],
-    audience: "IT administrators of firms moving files, office, chat, identity or passwords off licensed SaaS.",
+    editions: ["2 days"],
+    audience: "For IT administrators moving off licensed SaaS.",
     outcomes: [
       "A lab stack with single sign-on, files and office, chat and a password manager",
       "Backups with a restore that has actually been tested",
@@ -222,8 +220,8 @@ export const training: TrainingItem[] = [
     id: "team-agent-security",
     kind: "team",
     title: "Security for AI agents and LLM apps",
-    editions: ["One day", "Two days"],
-    audience: "Developers and architects building agents, chatbots or retrieval systems that touch real data or real tools.",
+    editions: ["1 day", "2 days"],
+    audience: "For developers and architects building agents and chatbots.",
     outcomes: [
       "A threat model (STRIDE) of one agent pipeline, done in class",
       "Prompt injection, tool misuse and data leakage seen in a safe lab",
@@ -236,9 +234,9 @@ export const training: TrainingItem[] = [
   {
     id: "team-iso-supplier",
     kind: "team",
-    title: "ISO 27001 and supplier risk in practice",
-    editions: ["One day", "Two days"],
-    audience: "Security, compliance and procurement staff building or running an ISMS.",
+    title: "ISO 27001 and supplier risk",
+    editions: ["1 day", "2 days"],
+    audience: "For security, compliance and procurement staff.",
     outcomes: [
       "A risk assessment and a Statement of Applicability drafted on a sample firm",
       "An internal audit walked through clause by clause",
@@ -252,9 +250,9 @@ export const training: TrainingItem[] = [
   {
     id: "team-ai-governance",
     kind: "team",
-    title: "AI governance and audit for your own systems",
-    editions: ["One day"],
-    audience: "Risk, compliance and product teams in firms that use or sell AI in the EU.",
+    title: "AI governance and audit",
+    editions: ["1 day"],
+    audience: "For risk, compliance and product teams that use AI in the EU.",
     outcomes: [
       "An inventory of your AI systems with a first EU AI Act risk view",
       "A map of your controls to NIST AI RMF and ISO/IEC 42001",
@@ -267,9 +265,9 @@ export const training: TrainingItem[] = [
   {
     id: "team-coding-agents",
     kind: "team",
-    title: "Coding with AI agents, team edition",
-    editions: ["One day", "Two days"],
-    audience: "Software teams rolling out Claude Code, Cursor or Codex.",
+    title: "Coding with AI agents for teams",
+    editions: ["1 day", "2 days"],
+    audience: "For software teams rolling out coding agents.",
     outcomes: [
       "Shared rule and skill files for your repositories",
       "Review gates that keep a human decision on every merge",
@@ -283,8 +281,8 @@ export const training: TrainingItem[] = [
     id: "team-dataops",
     kind: "team",
     title: "Open-source DataOps",
-    editions: ["Two days"],
-    audience: "Data engineers and platform teams.",
+    editions: ["2 days"],
+    audience: "For data engineers and platform teams.",
     outcomes: [
       "A pipeline in Dagster with data checks, lineage and alerts",
       "Spark jobs delivered through the same pipeline on Kubernetes",
@@ -299,9 +297,9 @@ export const training: TrainingItem[] = [
   {
     id: "boot-ai-pm",
     kind: "bootcamp",
-    title: "Grounded AI for Project Managers: the six-week bootcamp",
-    editions: ["Six weeks, 15 live sessions of 3 hours (45 hours)"],
-    audience: "Working project, programme and PMO professionals, any sector.",
+    title: "AI for project managers bootcamp",
+    editions: ["6 weeks, 15 live sessions (45 hours)"],
+    audience: "For working project, programme and PMO professionals.",
     outcomes: [
       "Minutes, decision logs, RAID logs and status reports produced with an agent and checked by you",
       "One real recurring task of yours automated and run live for two weeks",
@@ -314,9 +312,9 @@ export const training: TrainingItem[] = [
   {
     id: "boot-evidence-first",
     kind: "bootcamp",
-    title: "Evidence First bootcamp",
-    editions: ["One month, 20 training days (140 hours)"],
-    audience: "Career changers into incident response, new CERT and CSIRT teams, corporate security academies. Up to 16 people in teams of four.",
+    title: "Incident response bootcamp",
+    editions: ["1 month, 20 training days (140 hours)"],
+    audience: "For career changers into incident response and new CSIRT teams. Up to 16 people.",
     outcomes: [
       "The full Linux evidence chain practised every day on synthetic cases",
       "A two-day team capstone and a post-incident review",
