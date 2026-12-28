@@ -94,7 +94,7 @@ export default function Contact() {
           </dd>
           <dt className="font-semibold">Calls</dt>
           <dd>
-            <TextLink href={site.calendly}>calendly.com/sagekhan</TextLink>
+            <TextLink href={site.calendly}>Book a 20-minute call</TextLink>
           </dd>
           <dt className="font-semibold">Based in</dt>
           <dd>{site.location}</dd>

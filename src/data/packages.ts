@@ -44,13 +44,13 @@ export const groups: { id: GroupId; title: string; intro: string }[] = [
   },
   {
     id: "content",
-    title: "Writing and speaking",
-    intro: "Sourced articles, white papers and talks on AI, security and open source.",
+    title: "Rhetoric",
+    intro: "Keynotes, panels, articles and white papers on AI, security and open source, written and delivered for your audience.",
   },
   {
     id: "ongoing",
-    title: "Ongoing roles",
-    intro: "A few days a month as your AI and security architect.",
+    title: "Fractional Leadership",
+    intro: "Senior AI and security leadership for a few days a month, for teams not ready for a full-time hire. I sit with the founders or the C-suite, own the architecture and risk decisions, and report to them.",
   },
 ];
 

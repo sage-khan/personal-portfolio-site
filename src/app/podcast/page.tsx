@@ -38,7 +38,7 @@ const themes = [
 const formats = [
   { title: "Conversations", text: "Long, unhurried talks with engineers, researchers, founders, officers and teachers." },
   { title: "Solo", text: "Short explainers on one idea, one paper or one piece of news, with the sources on screen." },
-  { title: "Lessons", text: "Free courses, starting with Learn Linux with Rahim Ali, with notes and labs on GitHub." },
+  { title: "Lessons", text: "Learn Linux as taught by Rahim Ali, my late mentor, with notes and labs on GitHub." },
 ];
 
 export default function Podcast() {
@@ -53,7 +53,7 @@ export default function Podcast() {
             psychology and science, so you leave each episode with one idea you can use and a few questions worth keeping.
           </p>
         }
-        image={{ src: "/images/podcast-cover.webp", alt: "The SageQuest podcast cover, Sage Khan in a black jacket, deep in thought" }}
+        image={{ src: "/images/sagequest-podcast-thinking.webp", alt: "The SageQuest Podcast with Sage Khan, hand on chin, deep in thought" }}
       >
         <GroundButton href={links.youtube}>Watch</GroundButton>
         <ButtonLink href="/podcast/apply/" tone="ghost-light">

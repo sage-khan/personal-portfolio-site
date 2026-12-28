@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/meta";
 export const metadata = pageMeta({
   title: "Support my work",
   description:
-    "Support the free SageQuest episodes, essays and courses on Patreon, and get early videos, live Q&A sessions and behind-the-scenes notes.",
+    "Support the free SageQuest episodes, articles and courses on Patreon, and get early videos, live Q&A sessions and behind-the-scenes notes.",
   path: "/support/",
   og: "support",
 });
@@ -26,7 +26,7 @@ export default function Support() {
         title="Keep the Free Work Coming"
         intro={
           <p>
-            The essays, episodes and the Linux course are free and will stay free. If they help you, a small monthly
+            The articles, episodes and the Linux course are free and will stay free. If they help you, a small monthly
             contribution pays for the hosting, the editing and the time it takes to get the facts right.
           </p>
         }
@@ -62,7 +62,7 @@ export default function Support() {
             Subscribe to the <TextLink href={`${links.substack}/subscribe`}>newsletter</TextLink> and the{" "}
             <TextLink href={links.youtube}>YouTube channel</TextLink>.
           </li>
-          <li>Share an essay or an episode with one person who would find it useful.</li>
+          <li>Share an article or an episode with one person who would find it useful.</li>
           <li>
             Star or contribute to <TextLink href={links.farocast}>FaroCast</TextLink> and the other{" "}
             <TextLink href="/open-source/">open-source tools</TextLink>.

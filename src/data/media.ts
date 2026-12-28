@@ -159,7 +159,7 @@ export const talkTopics = [
   },
   {
     title: "AI for wind energy",
-    text: "Digital twins, knowledge graphs and trustworthy data for autonomous wind farms, from my MSCA research.",
+    text: "Digital twins, knowledge graphs and trustworthy data for autonomous wind farms, from my doctoral research.",
   },
   {
     title: "Coder with vibes",

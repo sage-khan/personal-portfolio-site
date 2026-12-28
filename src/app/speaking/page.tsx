@@ -45,7 +45,7 @@ export default function Speaking() {
         </div>
       </Section>
 
-      <Section tint kicker="Appearances" title="On Air">
+      <Section tint kicker="Appearances" title="Appeared On">
         <ul className="divide-y divide-panel-border border-y border-panel-border">
           {appearances.map((a) => (
             <li key={a.id} className="grid gap-2 py-5 md:grid-cols-[8rem_1fr_auto] md:items-start md:gap-6">

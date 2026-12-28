@@ -8,14 +8,14 @@ import { asset } from "@/lib/asset";
 
 export const metadata = {
   ...pageMeta({
-    title: "Sistemas agénticos y DataOps seguros, fiables y autónomos",
+    title: "Sistemas agénticos seguros, fiables y autónomos e infraestructura DataOps",
     description:
       "Infraestructura e IA con prioridad local y privacidad desde el diseño. Consultoría, formación y redacción técnica desde Granada.",
     path: "/es/",
     og: "es",
     locale: "es_ES",
   }),
-  title: { absolute: "Sage Khan | Sistemas agénticos y DataOps seguros, fiables y autónomos" },
+  title: { absolute: "Sage Khan | Sistemas agénticos seguros, fiables y autónomos e infraestructura DataOps" },
 };
 
 const servicios = [
@@ -47,7 +47,7 @@ export default function InicioEs() {
           <div className="pb-14 md:pb-20">
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-line">Ingeniero de IA y ciberseguridad</p>
             <h1 className="display mt-4 text-5xl leading-[1.02] sm:text-6xl lg:text-7xl">
-              Construyendo sistemas agénticos y DataOps seguros, fiables y autónomos
+              Construyendo sistemas agénticos seguros, fiables y autónomos e infraestructura DataOps
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">
               Infraestructura e IA con prioridad local y privacidad desde el diseño, en equipos que usted controla y con

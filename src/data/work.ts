@@ -157,7 +157,7 @@ export const achievements: { title: string; points: string[]; link?: LinkItem }[
   {
     title: "Naval operations",
     points: [
-      "More than a decade at sea and ashore, from bridge watches to maritime security patrols",
+      "Naval officer and seafarer for more than a decade, from bridge watches to maritime security patrols",
       "Operations, communication and the infrastructure that keeps a ship running",
       "Cyber and information warfare doctrine",
     ],
@@ -165,16 +165,16 @@ export const achievements: { title: string; points: string[]; link?: LinkItem }[
   {
     title: "Cybersecurity",
     points: [
-      "MSc in Cyber Security from NUST with a 4.0 CGPA",
+      "MSc in Cyber Security from NUST",
       "ISO/IEC 27001 Lead Auditor",
-      "Security operations on Wazuh, private AI and open-source IT built for a business-process outsourcing firm",
+      "Security monitoring, private AI and open-source IT for a business-process outsourcing firm",
     ],
   },
   {
     title: "AI",
     points: [
       "Speech recognition for code-switched Urdu on noisy phone lines, published on arXiv",
-      "Senior AI developer for a US AI start-up, on image and voice pipelines",
+      "Senior AI engineer at a US start-up, on image and voice pipelines",
       "Private language models and retrieval over company documents, on the client's own machines",
     ],
     link: { label: "arXiv", url: "https://arxiv.org/abs/2307.12759" },
@@ -192,10 +192,9 @@ export const achievements: { title: string; points: string[]; link?: LinkItem }[
   {
     title: "Author",
     points: [
-      "Open for Business with the late Rahim Ali, Taylor & Francis, 2025",
-      "Warrior | Philosopher: Rise of Reyes, a novel, 2025",
-      "Third-Party Risk Assessment with AI, Routledge, 2026",
-      "Coder with Vibes, Not a Vibe Coder, Taylor & Francis, 2027",
+      "Technical books with Taylor & Francis and Routledge on open source, third-party risk and coding with AI",
+      "Creative Capital, on the art and business of cinema, with Business Expert Press",
+      "Warrior | Philosopher: Rise of Reyes, an action novel",
     ],
     link: { label: "Books", url: "/books/" },
   },
@@ -203,7 +202,7 @@ export const achievements: { title: string; points: string[]; link?: LinkItem }[
     title: "Educator",
     points: [
       "Taught at various universities and institutes including NUST-PNEC, IU and BUKC",
-      "Four courses for EC-Council Learning, starting with AI Algorithmic Auditing in Action on CodeRed",
+      "Developed courses for EC-Council on AI auditing, blockchain and NetOps",
       "Corporate workshops on AI, security and open source",
     ],
     link: { label: "Training", url: "/training/" },
@@ -211,8 +210,8 @@ export const achievements: { title: string; points: string[]; link?: LinkItem }[
   {
     title: "Rhetorician",
     points: [
-      "Director General of the MUNINP II Model United Nations conference, about 500 delegates",
-      "On air with Frontline (News 99), NTN News, Cloud Native FM and the TBT podcast",
+      "Led MUNINP II, a national Model United Nations conference, as Director General",
+      "Appeared on Frontline (News 99), NTN News, Cloud Native FM and Thought Behind Things",
       "Talks and webinars for the CD Foundation, AI Indus Week and the AI Center of Pakistan",
     ],
     link: { label: "Speaking", url: "/speaking/" },
@@ -221,15 +220,15 @@ export const achievements: { title: string; points: string[]; link?: LinkItem }[
     title: "SageQuest",
     points: [
       "Long conversations that join technology with philosophy, psychology and science",
-      "Plain explainers for people who want to understand AI, not just talk about it",
-      "Free courses, starting with Learn Linux with Rahim Ali",
+      "Plain explainers for people who want to understand how AI works",
+      "Learn Linux as taught by Rahim Ali, my late mentor",
     ],
     link: { label: "Podcast", url: "/podcast/" },
   },
   {
     title: "Open source",
     points: [
-      "Symphysis and Text2OfficeProcessor on PyPI, FaroCast on GitHub",
+      "Veritas AI DB, Symphysis, FaroCast and Text2OfficeProcessor",
       "Active member of the CDF DataOps Initiative and AI SIG",
       "Local-first, open-source-first stacks for companies that want their data at home",
     ],

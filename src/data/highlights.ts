@@ -1,5 +1,5 @@
-// The four numbers on the home page (Dan, 2026-12-28: "4 Books Published, 4 Courses Developed, 54 Published Essays,
-// 3 Tools"). Each opens a small box with the items and their links. Update the counts here when they change.
+// The four numbers on the home page (Dan, 2026-12-28). Each opens a small box with the items and their links.
+// Creative Capital and Text2OfficeProcessor added on Dan's word of 2026-12-28. Update the counts when they change.
 
 import { links, site } from "./site";
 
@@ -9,7 +9,7 @@ export type Highlight = { id: string; value: string; label: string; items: Highl
 export const highlights: Highlight[] = [
   {
     id: "books",
-    value: "4",
+    value: "5",
     label: "Books",
     items: [
       {
@@ -28,6 +28,7 @@ export const highlights: Highlight[] = [
         note: "Taylor & Francis, April 2027",
         url: "https://www.taylorfrancis.com/books/mono/10.1201/9781003747574/coder-vibes-dan-sage-khan-rahim-ali-syeda-ayesha-zeeshan",
       },
+      { name: "Creative Capital", note: "Business Expert Press, January 2027" },
     ],
     more: { label: "Books", href: "/books/" },
   },
@@ -44,9 +45,9 @@ export const highlights: Highlight[] = [
     more: { label: "Courses", href: "/courses/" },
   },
   {
-    id: "essays",
+    id: "articles",
     value: "54",
-    label: "Essays",
+    label: "Articles",
     items: [
       { name: "Substack", note: "The SageQuest", url: links.substack },
       { name: "Medium", note: "SageQuest on Medium", url: links.medium },
@@ -57,12 +58,13 @@ export const highlights: Highlight[] = [
   },
   {
     id: "tools",
-    value: "3",
+    value: "4",
     label: "Tools",
     items: [
       { name: "Veritas AI DB", note: "Ontology-driven data platform for industrial AI", url: links.veritas },
       { name: "Symphysis", note: "Research-survey engine with a panel of AI agents", url: links.symphysis },
       { name: "FaroCast", note: "Local-first publishing desk that waits for your yes", url: links.farocast },
+      { name: "Text2OfficeProcessor", note: "Markdown to Word, Excel and PowerPoint", url: links.text2office },
     ],
     more: { label: "Open Source", href: "/open-source/" },
   },

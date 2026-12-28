@@ -60,7 +60,7 @@ export default function SovereignStack() {
           ))}
         </div>
         <p className="mt-6 max-w-3xl leading-relaxed">
-          This is not a crusade against every paid service. Some tools are worth their price and stay. The point is to make
+          Some tools are worth their price and stay. The point is to make
           that choice yourself, with the numbers in front of you, instead of drifting into it.
         </p>
       </Section>
@@ -152,7 +152,7 @@ export default function SovereignStack() {
             },
             {
               q: "Is open source secure enough for a company?",
-              a: "It can be, when it is patched, monitored and configured with care. That is why hardening, monitoring and restore tests are in every pilot. Being able to read the code is a help, not a guarantee.",
+              a: "It can be, when it is patched, monitored and configured with care. That is why hardening, monitoring and restore tests are in every pilot. Being able to read the code helps, though it guarantees nothing on its own.",
             },
             {
               q: "Who supports it after you leave?",

@@ -5,7 +5,7 @@ import { mailto, site } from "@/data/site";
 import { pageMeta } from "@/lib/meta";
 
 export const metadata = pageMeta({
-  title: "Work with me",
+  title: "Services",
   description:
     "Fixed packages for open-source company infrastructure, private AI, AI security reviews, ISO 27001, corporate training, writing and talks.",
   path: "/work-with-me/",
@@ -16,7 +16,7 @@ export default function WorkWithMe() {
   return (
     <>
       <PageHeader
-        kicker="Work with me"
+        kicker="Services"
         title="AI and Infrastructure You Own and Trust"
         intro={
           <>

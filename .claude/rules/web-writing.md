@@ -47,3 +47,15 @@ credentials, and used frames such as "Packages, not open-ended hours". Study how
     names, professors and seniors by title.
 12. **Before publishing**, read every page as a stranger: does each heading tell me what I get, is any sentence about the
     process rather than the visitor, does anything boast?
+
+## Second review, 2026-12-28 (Dan)
+
+- Words for Dan: Naval Officer, Seafarer or Maritime Domain Professional, never "sailor". His writing is "writing" and
+  "newsletters" with thoughts, insights and research, never "essays".
+- No counting show-off in lines ("Four courses for X, starting with Y"). Say what was done: "Developed courses for
+  EC-Council on AI auditing, blockchain and NetOps".
+- No text dumps: the LinkedIn headline belongs on LinkedIn, not pasted under an intro.
+- Menu order: About, Services, Training, Research, Writing, Podcast, Contact.
+- Dark mode is grey with a light touch of the logo's mint green; dark green ground made text hard to read.
+- When Dan names a picture ("the green one I use as a thumbnail"), find that exact picture and show it to him by name;
+  do not substitute a similar one.

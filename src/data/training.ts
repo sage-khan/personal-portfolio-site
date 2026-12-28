@@ -227,7 +227,7 @@ export const training: TrainingItem[] = [
       "Prompt injection, tool misuse and data leakage seen in a safe lab",
       "A control list for agent identity, policy gates and logging",
     ],
-    delivery: "On site or live online. Defensive design only, not red-teaming.",
+    delivery: "On site or live online. Defensive design only. Red-teaming is out of scope.",
     from: { eur: 1500, unit: "for the group (1 day)", unitEs: "para el grupo (1 día)" },
     status: "Ready to plan",
   },

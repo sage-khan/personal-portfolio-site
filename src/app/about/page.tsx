@@ -25,14 +25,14 @@ export default function About() {
           <>
             <RoleLine className="mb-5" />
             <p>
-              Polyglot and polymath, with a professional life that has rarely stayed in one lane. My career ran from naval
-              operations to communication security, then infrastructure and cyber security, and then AI.
+              A polyglot and polymath with a wide mix of skills and experience. My career started in naval operations,
+              moved through security for communications and infrastructure, then cyber security, and from there to AI.
             </p>
             <p className="mt-4">
-              Today I work where agentic AI, the semantic web, blockchain and cyber security meet. Through the SageQuest
-              podcast I also dabble in education and philosophy.
+              Today I work where cyber security, agentic AI, the semantic web, blockchain and explainable AI meet. I started
+              SageQuest to go deeper into the digital and physical worlds, and to bring education, psychology and philosophy
+              into the conversation.
             </p>
-            <p className="mt-4 text-sm text-white/70">{site.headline}</p>
           </>
         }
         image={{ src: "/images/headshot-white.webp", alt: "Portrait of Sage Khan in a white T-shirt" }}
@@ -45,36 +45,42 @@ export default function About() {
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr]">
           <div className="prose-site">
             <p>
-              In 2011 I finished my A Levels with a university offer in hand and a family that needed me close. A friend
-              from the naval academy put it simply. I could go abroad at any point in life, he said, but I would never get
-              another father or mother. I chose the Navy and reported in January 2012.
+              In the summer of 2011 I had my A Level results, a place at a good university and a father in hospital after
+              his first heart attack. An old school friend, home from the naval academy for a day, sat with me over bun
+              kebabs and fries. &ldquo;You can always go abroad later,&rdquo; he said. &ldquo;You won&apos;t get another
+              father or mother.&rdquo; I hardly slept that night. By morning the university offer was in a drawer, and in
+              January 2012 I reported to the academy.
             </p>
             <p>
-              The Navy taught me that grades are the smallest part of a person. I stood bridge watches through the night,
-              sailed to Aqaba, Algiers, Portsmouth, St Petersburg and Hamburg, and later served as second in command of a
-              maritime security unit. A fall from a wall on a special forces course left me with a back injury and a lesson
-              in starting again.
+              The sea taught me what books alone could not. Coming alongside in Karachi once, the officer on the fo&apos;c&apos;sle stayed
+              calm while ropes flew and the bridge shouted, because as a midshipman he had been made to pull every rope
+              himself. Know the work with your own hands before you give orders about it. I have carried that into every
+              server room, boardroom and classroom since.
             </p>
             <p>
-              Communications security pulled me toward cyber security, and a master&apos;s at NUST-PNEC followed. There I
-              met Rahim Ali, who became my mentor, my co-author and a true friend. He put me through Linux, networks, data
-              centres and the cloud, then AI. My thesis taught a machine to transcribe noisy Urdu phone calls.
+              I stood night watches on the bridge and in the ops room, and one long summer took me to Petra, Algiers,
+              Portsmouth, St Petersburg and Hamburg. I tried for special forces, as my father had done before me, until a
+              fall from a wall more than twenty feet high hurt my back and ended the course. Back at sea I served as second
+              in command of patrol ships, boarding merchant vessels and chasing smugglers, and learned from a frightened
+              fisherman that the real criminal usually sits at home counting the cash.
             </p>
             <p>
-              The next stretch was hard. I taught part-time, consulted for small firms abroad and wrote books at night. PhD
-              applications came back with &ldquo;your profile is too diverse&rdquo;, so I kept thirty minutes a day for
-              applications, every single day.
+              A master&apos;s in cyber security brought me to Rahim Ali. I could not afford his time, so I turned up at his
+              house with my thesis ideas. He agreed to teach me, warning that one missed assignment would be my last. Linux
+              came first, then networks, data centres, the cloud and AI. He became my mentor, my co-author and a true
+              friend, and our first book, <em>Open for Business</em>, carries his belief that a company can run on open
+              source.
             </p>
             <p>
-              It paid off. In July 2025 I moved to Granada for a doctorate on{" "}
+              The years that followed tested me. I taught at universities, consulted for firms abroad and wrote at night.
+              PhD panels kept telling me my profile was too diverse, and I kept thirty minutes a day for applications
+              anyway. In July 2025 Granada said yes, and I moved there for a doctorate on{" "}
               <TextLink href={links.intelliwind}>IntelliWind EU</TextLink> at <TextLink href={links.ugr}>UGR</TextLink>.
-              Rahim, already ill, told me to go. We lost him in December 2025, and the free Linux course on the channel
-              carries his name.
             </p>
             <p>
-              A year after learning to introduce myself in Spanish, I presented my thesis plan to the doctoral committee in
-              Spanish. I build open-source tools, teach whenever I can, and SageQuest is the next ride. Call it my quest to
-              become a sage, if I can manage it in this lifetime.
+              Rahim was already ill when he told me to go. We lost him in December 2025. His name is first on{" "}
+              <em>Coder with Vibes</em>, and the Linux course on SageQuest is taught the way he taught me. Sage is the pen
+              name. Becoming one is the quest, and SageQuest is where I share the ride.
             </p>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}

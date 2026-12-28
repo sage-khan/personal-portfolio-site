@@ -9,12 +9,13 @@ import { site } from "@/data/site";
 import { asset } from "@/lib/asset";
 
 const EN = [
-  { href: "/work-with-me/", label: "Work with me" },
+  { href: "/about/", label: "About" },
+  { href: "/work-with-me/", label: "Services" },
   { href: "/training/", label: "Training" },
+  { href: "/research/", label: "Research" },
   { href: "/writing/", label: "Writing" },
   { href: "/podcast/", label: "Podcast" },
-  { href: "/research/", label: "Research" },
-  { href: "/about/", label: "About" },
+  { href: "/contact/", label: "Contact" },
 ];
 
 const ES = [

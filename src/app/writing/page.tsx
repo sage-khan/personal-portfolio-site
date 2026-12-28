@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/meta";
 export const metadata = pageMeta({
   title: "Authoring",
   description:
-    "Essays by Sage Khan on AI, security, open-source technology, and the choices countries and companies make about them. Articles, white papers and technical writing for companies.",
+    "Writing by Sage Khan on AI, security, open-source technology, and the choices countries and companies make about them. Articles, white papers and technical writing for companies.",
   path: "/writing/",
   og: "writing",
 });
@@ -23,7 +23,7 @@ function from(id: string) {
 const services = [
   {
     title: "Articles",
-    points: ["Thought leadership", "Reviews of books, products and papers", "Personal and opinion essays", "Bylined or ghostwritten"],
+    points: ["Thought leadership", "Reviews of books, products and papers", "Personal and opinion pieces", "Bylined or ghostwritten"],
     price: from("article"),
   },
   {
@@ -67,7 +67,7 @@ export default function Writing() {
         </PlatformButton>
       </PageHeader>
 
-      <Section kicker="Essays" title="Where to Read">
+      <Section kicker="Newsletters" title="Where to Read">
         <PlatformShelves linkedin={newsletter} />
       </Section>
 

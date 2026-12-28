@@ -14,18 +14,18 @@ import { asset } from "@/lib/asset";
 
 export const metadata = {
   ...pageMeta({
-    title: "Secure, Trustworthy, Autonomous Agentic and DataOps Systems",
+    title: "Secure, Trustworthy, Autonomous Agentic Systems and DataOps Infrastructure",
     description:
       "Local-first, privacy-first infrastructure and AI systems. Consulting, training, research, books and the SageQuest podcast by Sage Khan in Granada, Spain.",
     path: "/",
   }),
-  title: { absolute: "Sage Khan | Secure, Trustworthy, Autonomous Agentic and DataOps Systems" },
+  title: { absolute: "Sage Khan | Secure, Trustworthy, Autonomous Agentic Systems and DataOps Infrastructure" },
 };
 
-const essayPlatforms = [
-  { icon: "substack", name: "Substack", text: "Essays and subscriber notes.", href: links.substack },
+const writingPlatforms = [
+  { icon: "substack", name: "Substack", text: "The full pieces, with notes for subscribers.", href: links.substack },
   { icon: "linkedin", name: "LinkedIn", text: "The SageQuest newsletter.", href: links.linkedinNewsletter },
-  { icon: "medium", name: "Medium", text: "Essays open to every reader.", href: links.medium },
+  { icon: "medium", name: "Medium", text: "Thoughts and research, open to every reader.", href: links.medium },
   { icon: "patreon", name: "Patreon", text: "Members' notes and early episodes.", href: site.patreon.url },
 ];
 
@@ -69,7 +69,7 @@ export default function Home() {
           <div className="pb-14 md:pb-20">
             <RoleLine />
             <h1 className="display mt-4 text-5xl leading-[1.02] sm:text-6xl lg:text-7xl">
-              Building Secure, Trustworthy, Autonomous Agentic and DataOps Systems
+              Building Secure, Trustworthy, Autonomous Agentic Systems and DataOps Infrastructure
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">
               Local-first, privacy-first infrastructure and AI that runs on hardware you own, with data that stays yours.
@@ -107,7 +107,7 @@ export default function Home() {
         </div>
         <p className="mt-6 text-sm">
           <TextLink href="/work-with-me/">All packages</TextLink>
-          <span className="text-muted">, from expert calls and writing to talks and a fractional architect role.</span>
+          <span className="text-muted">, from expert calls and writing to keynotes and fractional leadership.</span>
         </p>
       </Section>
 
@@ -168,10 +168,10 @@ export default function Home() {
       <Section
         tint
         kicker="Writing"
-        title="Essays"
-        intro="Thoughts and insights on AI, security, open-source technology and the people who build them."
+        title="Newsletters"
+        intro="Thoughts, insights and research on AI, security, open-source technology and the people who build them."
       >
-        <PlatformCards items={essayPlatforms} />
+        <PlatformCards items={writingPlatforms} />
         <h3 className="mt-10 text-sm font-semibold uppercase tracking-[0.2em] text-muted">Latest</h3>
         <div className="mt-4">
           <ArticleList limit={3} compact source="Substack" />
@@ -179,13 +179,13 @@ export default function Home() {
         <div className="mt-6 flex flex-wrap gap-3">
           <ButtonLink href={`${links.substack}/subscribe`}>Subscribe</ButtonLink>
           <ButtonLink href="/writing/" tone="secondary">
-            All Essays
+            All Writing
           </ButtonLink>
         </div>
       </Section>
 
       <Section kicker="SageQuest" title="The SageQuest Podcast">
-        <div className="grid items-center gap-10 md:grid-cols-[1fr_1.2fr]">
+        <div className="grid items-center gap-10 md:grid-cols-[1.3fr_1fr]">
           <div>
             <p className="leading-relaxed">
               Conversations on the physical, mental, spiritual and digital sides of life. Technology sits next to
@@ -201,11 +201,11 @@ export default function Home() {
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={asset("/images/sagequest-banner.webp")}
-            alt="The SageQuest Podcast with Sage Khan"
-            width={1600}
+            src={asset("/images/sagequest-podcast-thinking.webp")}
+            alt="The SageQuest Podcast with Sage Khan, hand on chin, deep in thought"
+            width={900}
             height={900}
-            className="w-full rounded-lg object-cover"
+            className="mx-auto w-full max-w-sm rounded-lg object-cover shadow-md"
           />
         </div>
         <div className="mt-8">
