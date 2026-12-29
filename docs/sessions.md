@@ -6,6 +6,7 @@ Standing rules (Dan, 2026-12-04): keep sessions, memory and TODO up to date; wri
 
 - Asked (Dan): show the book as published on the site.
 - Done: moved to Published on the Books page (three published, two on the way), and the training note no longer says forthcoming. Lint and build clean.
+- Live: uploaded to Cloudflare Pages (production) on 2026-12-29 after Dan's ok; all 43 live pages match the build.
 - Open: nothing for this item.
 
 ## 2026-12-27 (site rework after Dan's review)
