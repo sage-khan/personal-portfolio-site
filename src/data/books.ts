@@ -39,7 +39,7 @@ export const books: Book[] = [
     id: "third-party-risk",
     title: "Third-Party Risk Assessment with AI",
     subtitle: "A Comprehensive Guide for the Digital Age",
-    status: "Forthcoming",
+    status: "Published",
     publisher: "Routledge (Auerbach Publications)",
     date: "December 2026",
     coAuthors: ["Hameed Afzal", "Haq Nawaz Khan"],

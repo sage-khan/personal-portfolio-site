@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/meta";
 export const metadata = pageMeta({
   title: "Books",
   description:
-    "Books by Sage Khan: Open for Business (Taylor & Francis), Warrior | Philosopher, and the forthcoming Third-Party Risk Assessment with AI, Coder with Vibes and Creative Capital.",
+    "Books by Sage Khan: Open for Business (Taylor & Francis), Third-Party Risk Assessment with AI (Routledge), Warrior | Philosopher, and the forthcoming Coder with Vibes and Creative Capital.",
   path: "/books/",
   og: "books",
 });
@@ -20,7 +20,7 @@ export default function Books() {
         title="Books"
         intro={
           <p>
-            Two published, three on the way. Most are about technology and how companies use it. One is a novel about a
+            Three published, two on the way. Most are about technology and how companies use it. One is a novel about a
             fighter and his family.
           </p>
         }

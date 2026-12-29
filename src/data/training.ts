@@ -246,7 +246,7 @@ export const training: TrainingItem[] = [
     delivery: "On site or live online. Not an accredited Lead Auditor or Lead Implementer course.",
     from: { eur: 1500, unit: "for the group (1 day)", unitEs: "para el grupo (1 día)" },
     status: "Ready to plan",
-    note: "Supplier risk follows my forthcoming book Third-Party Risk Assessment with AI (Routledge).",
+    note: "Supplier risk follows my book Third-Party Risk Assessment with AI (Routledge).",
   },
   {
     id: "team-ai-governance",

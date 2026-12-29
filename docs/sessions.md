@@ -2,6 +2,12 @@
 
 Standing rules (Dan, 2026-12-04): keep sessions, memory and TODO up to date; write Dan's words shortened and without swearing; edit logs before anything goes public; save every source in this repo's `references/` before reading it.
 
+## 2026-12-29 Third-Party Risk Assessment with AI is published
+
+- Asked (Dan): show the book as published on the site.
+- Done: moved to Published on the Books page (three published, two on the way), and the training note no longer says forthcoming. Lint and build clean.
+- Open: nothing for this item.
+
 ## 2026-12-27 (site rework after Dan's review)
 
 - Asked (shortened): no recent photos; a serious suit photo on home, a writing or laptop photo on Writing, a better photoshoot photo on Research; About rewritten in his own framing with achievement cards instead of a timeline and no languages; a catchier role line; short punchy headings everywhere; part of the CDF DataOps Initiative and AI SIG, not leading it; plain link names (IntelliWind EU, UGR, ORCID); platform icons instead of wordy buttons; SageQuest on home and about; podcast tagline "Exploring and understanding the digital and physical world"; a guest application page modelled on what the TBT podcast pages do; contact to the SageQuest inbox; a DESIGN.md.
